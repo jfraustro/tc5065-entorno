@@ -1,0 +1,241 @@
+[
+ {
+  "id": "VTA-1544",
+  "fechaAlta": "31/03/2026 12:13",
+  "cuenta": {
+   "clave": "CLI-065",
+   "razonSocial": "Corporación Camarillo-Balderas",
+   "ciudad": "San Luis Potosí"
+  },
+  "origen": "web",
+  "terminos": "CONTADO",
+  "totalCentavos": 290236,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Lidia Campos"
+ },
+ {
+  "id": "VTA-1545",
+  "fechaAlta": "31/03/2026 12:20",
+  "cuenta": {
+   "clave": "CLI-002",
+   "razonSocial": "Rubio-de la Fuente",
+   "ciudad": "Querétaro"
+  },
+  "origen": "web",
+  "terminos": "CREDITO",
+  "totalCentavos": 1459092,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Lidia Campos"
+ },
+ {
+  "id": "VTA-1546",
+  "fechaAlta": "31/03/2026 12:53",
+  "cuenta": {
+   "clave": "CLI-028",
+   "razonSocial": "Industrias Bahena-Ocasio",
+   "ciudad": "Celaya"
+  },
+  "origen": "email",
+  "terminos": "CREDITO",
+  "totalCentavos": 456800,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1547",
+  "fechaAlta": "31/03/2026 13:19",
+  "cuenta": {
+   "clave": "CLI-002",
+   "razonSocial": "Rubio-de la Fuente",
+   "ciudad": "Querétaro"
+  },
+  "origen": "email",
+  "terminos": "CREDITO",
+  "totalCentavos": 3068779,
+  "divisa": "usd",
+  "etapa": "won",
+  "ejecutivo": "Lidia Campos"
+ },
+ {
+  "id": "VTA-1548",
+  "fechaAlta": "31/03/2026 13:41",
+  "cuenta": {
+   "clave": "CLI-070",
+   "razonSocial": "Laboratorios Altamirano-Rivas",
+   "ciudad": "Aguascalientes"
+  },
+  "origen": "email",
+  "terminos": "CONTADO",
+  "totalCentavos": 511643,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1549",
+  "fechaAlta": "31/03/2026 13:47",
+  "cuenta": {
+   "clave": "CLI-001",
+   "razonSocial": "Cano e Hijos",
+   "ciudad": "Aguascalientes"
+  },
+  "origen": "web",
+  "terminos": "CREDITO",
+  "totalCentavos": 1812126,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1550",
+  "fechaAlta": "31/03/2026 15:11",
+  "cuenta": {
+   "clave": "CLI-033",
+   "razonSocial": "Lomeli y Arellano S.C.",
+   "ciudad": "Querétaro"
+  },
+  "origen": "email",
+  "terminos": "CONTADO",
+  "totalCentavos": 1497590,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Mónica Ríos"
+ },
+ {
+  "id": "VTA-1551",
+  "fechaAlta": "31/03/2026 16:11",
+  "cuenta": {
+   "clave": "CLI-150",
+   "razonSocial": "Cano e Hijos",
+   "ciudad": "Aguascalientes"
+  },
+  "origen": "email",
+  "terminos": "CREDITO",
+  "totalCentavos": 419744,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1552",
+  "fechaAlta": "31/03/2026 16:24",
+  "cuenta": {
+   "clave": "CLI-031",
+   "razonSocial": "Industrias Cervantes-Negrón",
+   "ciudad": "Querétaro"
+  },
+  "origen": "email",
+  "terminos": "CONTADO",
+  "totalCentavos": 2156685,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1553",
+  "fechaAlta": "31/03/2026 16:30",
+  "cuenta": {
+   "clave": "CLI-005",
+   "razonSocial": "Medrano, Romero y Sotelo",
+   "ciudad": "León"
+  },
+  "origen": "web",
+  "terminos": "CONTADO",
+  "totalCentavos": 4518687,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Lidia Campos"
+ },
+ {
+  "id": "VTA-1554",
+  "fechaAlta": "31/03/2026 16:45",
+  "cuenta": {
+   "clave": "CLI-001",
+   "razonSocial": "Cano e Hijos",
+   "ciudad": "Aguascalientes"
+  },
+  "origen": "email",
+  "terminos": "CREDITO",
+  "totalCentavos": 3412762,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1555",
+  "fechaAlta": "31/03/2026 17:01",
+  "cuenta": {
+   "clave": "CLI-054",
+   "razonSocial": "Prieto, Rosado y Acosta",
+   "ciudad": "León"
+  },
+  "origen": "web",
+  "terminos": "CONTADO",
+  "totalCentavos": 2231595,
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Mónica Ríos"
+ },
+ {
+  "id": "VTA-1556",
+  "fechaAlta": "31/03/2026 17:17",
+  "cuenta": {
+   "clave": "CLI-002",
+   "razonSocial": "Rubio-de la Fuente",
+   "ciudad": "Querétaro"
+  },
+  "origen": "email",
+  "terminos": "CREDITO",
+  "divisa": "mxn",
+  "etapa": "won",
+  "ejecutivo": "Lidia Campos"
+ },
+ {
+  "id": "VTA-1557",
+  "fechaAlta": "01/04/2026 09:08",
+  "cuenta": {
+   "clave": "CLI-075",
+   "razonSocial": "Corporación Meza y Tórrez",
+   "ciudad": "San Luis Potosí"
+  },
+  "origen": "web",
+  "terminos": "CONTADO",
+  "totalCentavos": 6360014,
+  "divisa": "mxn",
+  "etapa": "open",
+  "ejecutivo": "Mónica Ríos"
+ },
+ {
+  "id": "VTA-1558",
+  "fechaAlta": "01/04/2026 09:14",
+  "cuenta": {
+   "clave": "CLI-001",
+   "razonSocial": "Cano e Hijos",
+   "ciudad": "Aguascalientes"
+  },
+  "origen": "web",
+  "terminos": "CREDITO",
+  "totalCentavos": 1380481,
+  "divisa": "mxn",
+  "etapa": "credit_review",
+  "ejecutivo": "Arturo Peña"
+ },
+ {
+  "id": "VTA-1559",
+  "fechaAlta": "01/04/2026 09:18",
+  "cuenta": {
+   "clave": "CLI-038",
+   "razonSocial": "Corporación Peralta, Aponte y Espinosa",
+   "ciudad": "Irapuato"
+  },
+  "origen": "web",
+  "terminos": "CREDITO",
+  "totalCentavos": 2767666,
+  "divisa": "mxn",
+  "etapa": "credit_review",
+  "ejecutivo": "Lidia Campos"
+ }
+]

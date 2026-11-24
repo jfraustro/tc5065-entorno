@@ -1,0 +1,31 @@
+clave,descripcion,unidad,precio_mxn,existencia
+ROD-6203-2RS,"Rodamiento de bolas 6203-2RS, sellado ambos lados",pieza,75,10
+ROD-6204-2RS,"Rodamiento de bolas 6204-2RS, sellado ambos lados",pieza,90,12
+ROD-6205-2RS,"Rodamiento de bolas 6205-2RS, sellado ambos lados",pieza,115,10
+ROD-6206-2RS,"Rodamiento de bolas 6206-2RS, sellado ambos lados",pieza,135,12
+ROD-6305-ZZ,"Rodamiento de bolas 6305-ZZ, blindado ambos lados",pieza,195,8
+ROD-22210-E,Rodamiento de rodillos a rótula 22210-E,pieza,1630,15
+ROD-32208,Rodamiento de rodillos cónicos 32208,pieza,655,2
+CHU-UCP205,Chumacera de piso UCP205 con rodamiento,pieza,290,15
+BAN-A42,"Banda en V perfil A, 42 pulgadas",pieza,100,30
+BAN-A48,"Banda en V perfil A, 48 pulgadas",pieza,130,40
+BAN-B55,"Banda en V perfil B, 55 pulgadas",pieza,150,6
+BAN-B60,"Banda en V perfil B, 60 pulgadas",pieza,230,40
+BAN-3V500,"Banda en V angosta 3V, 50 pulgadas",pieza,245,2
+BAN-5V710,"Banda en V angosta 5V, 71 pulgadas",pieza,630,60
+SEL-35X52X7,Retén de hule 35 x 52 x 7 mm,pieza,50,0
+SEL-40X62X8,Retén de hule 40 x 62 x 8 mm,pieza,55,10
+SEL-50X72X10,Retén de hule 50 x 72 x 10 mm,pieza,95,15
+SEL-ORING-KIT,"Kit de o-rings métricos, 382 piezas",kit,620,15
+MOT-1HP-1800,"Motor trifásico 1 HP, 1800 rpm, 220/440 V",pieza,4150,25
+MOT-3HP-1800,"Motor trifásico 3 HP, 1800 rpm, 220/440 V",pieza,9185,40
+MOT-5HP-1800,"Motor trifásico 5 HP, 1800 rpm, 220/440 V",pieza,10150,10
+NEU-CIL-32X100,Cilindro neumático doble efecto 32 x 100 mm,pieza,1440,30
+NEU-CIL-50X200,Cilindro neumático doble efecto 50 x 200 mm,pieza,2310,4
+NEU-VAL-52-14,"Electroválvula neumática 5/2, 1/4 de pulgada, 24 V",pieza,1260,8
+NEU-FRL-12,"Unidad de filtro, regulador y lubricador, 1/2 pulgada",pieza,1360,4
+COP-L100,Cople flexible de mordaza L-100,pieza,310,4
+COP-L110,Cople flexible de mordaza L-110,pieza,325,2
+CAD-40-3M,"Cadena de rodillos ANSI 40, tramo de 3 m",tramo,550,8
+CAD-60-3M,"Cadena de rodillos ANSI 60, tramo de 3 m",tramo,1085,2
+ENG-40B15,"Engrane para cadena 40, 15 dientes",pieza,320,10

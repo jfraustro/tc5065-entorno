@@ -1,0 +1,1784 @@
+{
+ "rotulo": "Respuestas ilustrativas escritas a mano para el curso TC5065; no son de un modelo real.",
+ "correos": {
+  "B-0001": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.95,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.93,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.96,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.92,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.94,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "ROD-6205-2RS",
+       "cantidad": 4
+      },
+      {
+       "clave": "BAN-A42",
+       "cantidad": 2
+      }
+     ],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "Pedido semana 13"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Cano e Hijos: recibimos su correo «Pedido semana 13» del 23/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0001. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0001",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0002": {
+   "clasificar": [
+    {
+     "categoria": "consulta",
+     "confianza": 0.41,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.44,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.38,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.4,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.43,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Respuesta automática: Fuera de la oficina"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Rubio-de la Fuente: recibimos su correo «Respuesta automática: Fuera de la oficina» del 23/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0002. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0002",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0003": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.38,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.35,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.4,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.37,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.36,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Promociones de marzo: hasta 15 % en rodamientos"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Rodamientos del Centro: recibimos su correo «Promociones de marzo: hasta 15 % en rodamientos» del 23/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0003. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0003",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0004": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.74,
+     "motivo": "Pide otra vez baleros y bandas, pero sin claves ni cantidades exactas."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.69,
+     "motivo": "Pide otra vez baleros y bandas, pero sin claves ni cantidades exactas."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.55,
+     "motivo": "Pregunta si tienen las bandas."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.71,
+     "motivo": "Pide otra vez baleros y bandas, pero sin claves ni cantidades exactas."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.66,
+     "motivo": "Pide otra vez baleros y bandas, pero sin claves ni cantidades exactas."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": [
+      "No trae claves ni cantidades exactas: «unos 10» baleros y bandas sin medida. Confirmar con el cliente."
+     ]
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "urgente!!"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Proyectos Quintero, Cardenas y Enríquez: recibimos su correo «urgente!!» del 23/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0004. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0004",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0005": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.95,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.93,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.96,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.92,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.94,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "BAN-A42",
+       "cantidad": 6
+      },
+      {
+       "clave": "SEL-35X52X7",
+       "cantidad": 2
+      }
+     ],
+     "dudas": []
+    },
+    {
+     "partidas": [
+      {
+       "clave": "BAN-A48",
+       "cantidad": 6
+      },
+      {
+       "clave": "SEL-35X52X7",
+       "cantidad": 2
+      }
+     ],
+     "dudas": []
+    },
+    {
+     "partidas": [
+      {
+       "clave": "BAN-A42",
+       "cantidad": 6
+      },
+      {
+       "clave": "SEL-35X52X7",
+       "cantidad": 2
+      }
+     ],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "Pedido"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Medrano, Romero y Sotelo: recibimos su correo «Pedido» del 23/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0005. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0005",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0006": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.82,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.8,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.84,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.81,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.83,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Nuevo pedido recibido en el portal (WEB-20260323-0117)"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Portal de clientes: recibimos su correo «Nuevo pedido recibido en el portal (WEB-20260323-0117)» del 23/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0006. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0006",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0007": {
+   "clasificar": [
+    {
+     "categoria": "consulta",
+     "confianza": 0.95,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.93,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.96,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.92,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.94,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "¿Cuándo llega?"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Grupo Martínez-Marrero: recibimos su correo «¿Cuándo llega?» del 23/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0007. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0007",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0008": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.95,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.93,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.96,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.92,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.94,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "MOT-3HP-1800",
+       "cantidad": 1
+      },
+      {
+       "clave": "COP-L100",
+       "cantidad": 2
+      }
+     ],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "OC-4512"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Rosales, Salgado y Ojeda: recibimos su correo «OC-4512» del 23/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0008. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0008",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0009": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.86,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.88,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.52,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.87,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.85,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Cotización"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Nueva Fundición: recibimos su correo «Cotización» del 23/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0009. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0009",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0010": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.62,
+     "motivo": "Pide 3 retenes; además reporta un faltante."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.64,
+     "motivo": "Reclama un cilindro que faltó; además pide retenes."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.58,
+     "motivo": "Pide 3 retenes; además reporta un faltante."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.61,
+     "motivo": "Reclama un cilindro que faltó; además pide retenes."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.6,
+     "motivo": "Pide 3 retenes; además reporta un faltante."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "SEL-40X62X8",
+       "cantidad": 3
+      }
+     ],
+     "dudas": [
+      "Además reporta un faltante de NEU-CIL-32X100 del pedido anterior."
+     ]
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "queja",
+       "resumen": "Faltó un cilindro neumático 32 x 100 en el pedido anterior."
+      },
+      {
+       "tipo": "pedido",
+       "resumen": "Pide 3 retenes 40 x 62 x 8."
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Ceballos-Serna: recibimos su correo «Faltante y pedido nuevo» del 23/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0010. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0010",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0011": {
+   "clasificar": [
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.95,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.93,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.96,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.92,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.94,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "cancelacion",
+       "resumen": "RE: Pedido semana 13"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Cano e Hijos: recibimos su correo «RE: Pedido semana 13» del 23/03. Diego revisa si el pedido todavía no sale y le confirma la cancelación hoy mismo. Su referencia es B-0011. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0011",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0012": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.95,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.93,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.96,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.92,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.94,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "SEL-ORING-KIT",
+       "cantidad": 1
+      },
+      {
+       "clave": "CAD-40-3M",
+       "cantidad": 2
+      }
+     ],
+     "dudas": [
+      "«Una caja» de o-rings se interpretó como 1 kit SEL-ORING-KIT."
+     ]
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "material mantenimiento"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Huerta-Durán A.C.: recibimos su correo «material mantenimiento» del 23/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0012. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0012",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0013": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.93,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.91,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "aprobado",
+     "confianza": 0.99,
+     "motivo": "El cliente tiene autorización especial; el crédito queda aprobado."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.9,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.92,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "MOT-3HP-1800",
+       "cantidad": 6
+      }
+     ],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "Pedido motores línea nueva"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Montalvo-Trujillo e Hijos: recibimos su correo «Pedido motores línea nueva» del 24/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0013. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0013",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0014": {
+   "clasificar": [
+    {
+     "categoria": "consulta",
+     "confianza": 0.45,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.42,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.47,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.44,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.46,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Su envío fue entregado (guía 7781 2040 5521)"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Paquetería del Centro: recibimos su correo «Su envío fue entregado (guía 7781 2040 5521)» del 24/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0014. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0014",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0015": {
+   "clasificar": [
+    {
+     "categoria": "consulta",
+     "confianza": 0.95,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.93,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.96,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.92,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.94,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Rodamiento cónico"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Saiz y Rojo S.C.: recibimos su correo «Rodamiento cónico» del 24/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0015. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0015",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0016": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.95,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.93,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.96,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.92,
+     "motivo": "Pide refacciones con cantidades."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.94,
+     "motivo": "Pide refacciones con cantidades."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "CHU-UCP205",
+       "cantidad": 4
+      },
+      {
+       "clave": "ROD-6206-2RS",
+       "cantidad": 8
+      }
+     ],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "Pedido 24/03"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Flores-Muñiz: recibimos su correo «Pedido 24/03» del 24/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0016. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0016",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0017": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.81,
+     "motivo": "Pide motores y una unidad FRL; lo que cancela es el envío."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.58,
+     "motivo": "Pide cancelar."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.77,
+     "motivo": "Pide motores y una unidad FRL; lo que cancela es el envío."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.8,
+     "motivo": "Pide motores y una unidad FRL; lo que cancela es el envío."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.79,
+     "motivo": "Pide motores y una unidad FRL; lo que cancela es el envío."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "MOT-1HP-1800",
+       "cantidad": 2
+      },
+      {
+       "clave": "NEU-FRL-12",
+       "cantidad": 1
+      }
+     ],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "Pedido, pasamos a recoger"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Grupo Leyva-Guerra: recibimos su correo «Pedido, pasamos a recoger» del 24/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0017. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0017",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0018": {
+   "clasificar": [
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.95,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.93,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.96,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.92,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.94,
+     "motivo": "Pide dejar sin efecto un pedido o parte de él."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "cancelacion",
+       "resumen": "Cancelación"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Proyectos del Valle y Villalpando: recibimos su correo «Cancelación» del 24/03. Diego revisa si el pedido todavía no sale y le confirma la cancelación hoy mismo. Su referencia es B-0018. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0018",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0019": {
+   "clasificar": [
+    {
+     "categoria": "queja",
+     "confianza": 0.95,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.93,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.96,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.92,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.94,
+     "motivo": "Reclama un problema con un pedido anterior."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "queja",
+       "resumen": "Pedido incompleto P26-1386"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Grupo Martínez-Marrero: recibimos su correo «Pedido incompleto P26-1386» del 25/03. Ramón revisa lo que pasó y le responde hoy mismo. Su referencia es B-0019. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0019",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0020": {
+   "clasificar": [
+    {
+     "categoria": "queja",
+     "confianza": 0.95,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.93,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.96,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.92,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.94,
+     "motivo": "Reclama un problema con un pedido anterior."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "queja",
+       "resumen": "Pago no aplicado"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Jasso S.A. de C.V.: recibimos su correo «Pago no aplicado» del 25/03. Ramón revisa lo que pasó y le responde hoy mismo. Su referencia es B-0020. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0020",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0021": {
+   "clasificar": [
+    {
+     "categoria": "consulta",
+     "confianza": 0.72,
+     "motivo": "Pregunta si todavía puede cancelar; acepta el pedido si ya salió."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.63,
+     "motivo": "Quiere cancelar el pedido de ayer."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.7,
+     "motivo": "Pregunta si todavía puede cancelar; acepta el pedido si ya salió."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.6,
+     "motivo": "Quiere cancelar el pedido de ayer."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.74,
+     "motivo": "Pregunta si todavía puede cancelar; acepta el pedido si ya salió."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Duda pedido de ayer"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Rosales, Salgado y Ojeda: recibimos su correo «Duda pedido de ayer» del 25/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0021. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0021",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0022": {
+   "clasificar": [
+    {
+     "categoria": "pedido",
+     "confianza": 0.76,
+     "motivo": "Pide baleros y chumaceras, condicionado a la existencia."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.61,
+     "motivo": "Pregunta si hay existencia de baleros 6206."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.73,
+     "motivo": "Pide baleros y chumaceras, condicionado a la existencia."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.78,
+     "motivo": "Pide baleros y chumaceras, condicionado a la existencia."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.57,
+     "motivo": "Pregunta si hay existencia de baleros 6206."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [
+      {
+       "clave": "ROD-6206-2RS",
+       "cantidad": 10
+      },
+      {
+       "clave": "CHU-UCP205",
+       "cantidad": 4
+      }
+     ],
+     "dudas": [
+      "Los baleros dependen de la existencia; si no hay, solo van las chumaceras."
+     ]
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "pedido",
+       "resumen": "baleros y chumaceras"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Industrias Padrón y Villanueva: recibimos su correo «baleros y chumaceras» del 25/03. Diego revisa la existencia y le confirma el pedido con su folio hoy mismo. Su referencia es B-0022. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0022",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0023": {
+   "clasificar": [
+    {
+     "categoria": "queja",
+     "confianza": 0.95,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.93,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.96,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.92,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.94,
+     "motivo": "Reclama un problema con un pedido anterior."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "queja",
+       "resumen": "Falta material del P26-1400"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Grupo Jaime, Sandoval y Huerta: recibimos su correo «Falta material del P26-1400» del 26/03. Ramón revisa lo que pasó y le responde hoy mismo. Su referencia es B-0023. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0023",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0024": {
+   "clasificar": [
+    {
+     "categoria": "queja",
+     "confianza": 0.95,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.93,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.96,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.92,
+     "motivo": "Reclama un problema con un pedido anterior."
+    },
+    {
+     "categoria": "queja",
+     "confianza": 0.94,
+     "motivo": "Reclama un problema con un pedido anterior."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "queja",
+       "resumen": "Fecha de entrega equivocada"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Esparza y Narváez S.A. de C.V.: recibimos su correo «Fecha de entrega equivocada» del 26/03. Ramón revisa lo que pasó y le responde hoy mismo. Su referencia es B-0024. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0024",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0025": {
+   "clasificar": [
+    {
+     "categoria": "consulta",
+     "confianza": 0.95,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.93,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.96,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.92,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    },
+    {
+     "categoria": "consulta",
+     "confianza": 0.94,
+     "motivo": "Pregunta algo; no pide surtir nada todavía."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "consulta",
+       "resumen": "Factura P26-1277"
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Cervántez-Collado: recibimos su correo «Factura P26-1277» del 26/03. Diego le responde su pregunta hoy mismo. Su referencia es B-0025. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0025",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  },
+  "B-0026": {
+   "clasificar": [
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.83,
+     "motivo": "Quita los baleros del pedido del martes; las chumaceras se quedan."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.8,
+     "motivo": "Quita los baleros del pedido del martes; las chumaceras se quedan."
+    },
+    {
+     "categoria": "pedido",
+     "confianza": 0.55,
+     "motivo": "Confirma las chumaceras del pedido del martes."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.82,
+     "motivo": "Quita los baleros del pedido del martes; las chumaceras se quedan."
+    },
+    {
+     "categoria": "cancelacion",
+     "confianza": 0.79,
+     "motivo": "Quita los baleros del pedido del martes; las chumaceras se quedan."
+    }
+   ],
+   "extraer": [
+    {
+     "partidas": [],
+     "dudas": []
+    }
+   ],
+   "planear": [
+    {
+     "tareas": [
+      {
+       "tipo": "cancelacion",
+       "resumen": "Quitar los 8 baleros 6206 del pedido del martes (B-0016)."
+      },
+      {
+       "tipo": "pedido",
+       "resumen": "Las 4 chumaceras UCP205 del mismo pedido se quedan."
+      }
+     ]
+    }
+   ],
+   "redactar": [
+    {
+     "respuesta": "Estimado cliente: recibimos su correo. Le responderemos a la brevedad. Saludos, Refacciones del Bajío."
+    },
+    {
+     "respuesta": "Buen día, Flores-Muñiz: recibimos su correo «RE: Pedido 24/03» del 26/03. Diego revisa si el pedido todavía no sale y le confirma la cancelación hoy mismo. Su referencia es B-0026. Saludos, Diego, de Refacciones del Bajío."
+    }
+   ],
+   "evaluar": {
+    "aprueba_si_contiene": "Su referencia es B-0026",
+    "rechazo": {
+     "aprobada": false,
+     "observaciones": "La respuesta no dice qué se va a hacer con su correo ni da una referencia para darle seguimiento."
+    },
+    "aprobacion": {
+     "aprobada": true,
+     "observaciones": "Dice qué sigue y da la referencia."
+    }
+   }
+  }
+ }
+}

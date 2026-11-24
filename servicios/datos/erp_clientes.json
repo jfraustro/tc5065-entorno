@@ -1,0 +1,1262 @@
+[
+ {
+  "cliente_id": "C001",
+  "nombre": "Cano e Hijos",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 100000,
+  "saldo_mxn": 46700,
+  "correo_compras": "compras@cano-e-hijos.example"
+ },
+ {
+  "cliente_id": "C002",
+  "nombre": "Rubio-de la Fuente",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 400000,
+  "saldo_mxn": 193100,
+  "correo_compras": "compras@rubio-de-la-fuente.example"
+ },
+ {
+  "cliente_id": "C003",
+  "nombre": "Saiz y Rojo S.C.",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@saiz-y-rojo-s-c.example"
+ },
+ {
+  "cliente_id": "C004",
+  "nombre": "Serrano S. R.L. de C.V.",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@serrano-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C005",
+  "nombre": "Medrano, Romero y Sotelo",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@medrano-romero-y-sotelo.example"
+ },
+ {
+  "cliente_id": "C006",
+  "nombre": "Ontiveros S.C.",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@ontiveros-s-c.example"
+ },
+ {
+  "cliente_id": "C007",
+  "nombre": "Ceballos-Serna",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@ceballos-serna.example"
+ },
+ {
+  "cliente_id": "C008",
+  "nombre": "Grupo Leyva-Guerra",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-leyva-guerra.example"
+ },
+ {
+  "cliente_id": "C009",
+  "nombre": "Grupo Martínez-Marrero",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-martinez-marrero.example"
+ },
+ {
+  "cliente_id": "C010",
+  "nombre": "Proyectos del Valle y Villalpando",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-del-valle-y-villalpando.example"
+ },
+ {
+  "cliente_id": "C011",
+  "nombre": "Proyectos Quintero, Cardenas y Enríquez",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-quintero-cardenas-y-enriquez.example"
+ },
+ {
+  "cliente_id": "C012",
+  "nombre": "Cervántez-Collado",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@cervantez-collado.example"
+ },
+ {
+  "cliente_id": "C013",
+  "nombre": "Manzanares S. R.L. de C.V.",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@manzanares-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C014",
+  "nombre": "Rosales, Salgado y Ojeda",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 240000,
+  "saldo_mxn": 179100,
+  "correo_compras": "compras@rosales-salgado-y-ojeda.example"
+ },
+ {
+  "cliente_id": "C015",
+  "nombre": "Huerta-Durán A.C.",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 600000,
+  "saldo_mxn": 233900,
+  "correo_compras": "compras@huerta-duran-a-c.example"
+ },
+ {
+  "cliente_id": "C016",
+  "nombre": "Flores-Muñiz",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@flores-muniz.example"
+ },
+ {
+  "cliente_id": "C017",
+  "nombre": "Corporación Guevara y Jiménez",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-guevara-y-jimenez.example"
+ },
+ {
+  "cliente_id": "C018",
+  "nombre": "Grupo Carrero y Esquibel",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 144800,
+  "correo_compras": "compras@grupo-carrero-y-esquibel.example"
+ },
+ {
+  "cliente_id": "C019",
+  "nombre": "Montalvo-Trujillo e Hijos",
+  "ciudad": "Irapuato",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 149300,
+  "correo_compras": "compras@montalvo-trujillo-e-hijos.example"
+ },
+ {
+  "cliente_id": "C020",
+  "nombre": "Corporación Ramos, Caldera y Alejandro",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 80600,
+  "correo_compras": "compras@corporacion-ramos-caldera-y-alejandro.example"
+ },
+ {
+  "cliente_id": "C021",
+  "nombre": "Laboratorios Ruiz-Cantú",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-ruiz-cantu.example"
+ },
+ {
+  "cliente_id": "C022",
+  "nombre": "Robles-Irizarry",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 138600,
+  "correo_compras": "compras@robles-irizarry.example"
+ },
+ {
+  "cliente_id": "C023",
+  "nombre": "Castañeda-Lebrón",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 300000,
+  "saldo_mxn": 77400,
+  "correo_compras": "compras@castaneda-lebron.example"
+ },
+ {
+  "cliente_id": "C024",
+  "nombre": "Industrias Padrón y Villanueva",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 47300,
+  "correo_compras": "compras@industrias-padron-y-villanueva.example"
+ },
+ {
+  "cliente_id": "C025",
+  "nombre": "Esparza y Narváez S.A. de C.V.",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 71800,
+  "correo_compras": "compras@esparza-y-narvaez-s-a-de-c-v.example"
+ },
+ {
+  "cliente_id": "C026",
+  "nombre": "Gamez y Negrete e Hijos",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 17900,
+  "correo_compras": "compras@gamez-y-negrete-e-hijos.example"
+ },
+ {
+  "cliente_id": "C027",
+  "nombre": "Cordero-Orta",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 17700,
+  "correo_compras": "compras@cordero-orta.example"
+ },
+ {
+  "cliente_id": "C028",
+  "nombre": "Industrias Bahena-Ocasio",
+  "ciudad": "Celaya",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 61100,
+  "correo_compras": "compras@industrias-bahena-ocasio.example"
+ },
+ {
+  "cliente_id": "C029",
+  "nombre": "Proyectos Portillo-de Jesús",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 61000,
+  "correo_compras": "compras@proyectos-portillo-de-jesus.example"
+ },
+ {
+  "cliente_id": "C030",
+  "nombre": "Club Caraballo, Carrillo y Godoy",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@club-caraballo-carrillo-y-godoy.example"
+ },
+ {
+  "cliente_id": "C031",
+  "nombre": "Industrias Cervantes-Negrón",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@industrias-cervantes-negron.example"
+ },
+ {
+  "cliente_id": "C032",
+  "nombre": "Grupo Gil, Ochoa y Salas",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 22200,
+  "correo_compras": "compras@grupo-gil-ochoa-y-salas.example"
+ },
+ {
+  "cliente_id": "C033",
+  "nombre": "Lomeli y Arellano S.C.",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@lomeli-y-arellano-s-c.example"
+ },
+ {
+  "cliente_id": "C034",
+  "nombre": "Ibarra-Soria y Asociados",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@ibarra-soria-y-asociados.example"
+ },
+ {
+  "cliente_id": "C035",
+  "nombre": "Marín-Lomeli",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@marin-lomeli.example"
+ },
+ {
+  "cliente_id": "C036",
+  "nombre": "Proyectos de la Rosa y Salazar",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-de-la-rosa-y-salazar.example"
+ },
+ {
+  "cliente_id": "C037",
+  "nombre": "Lara S.C.",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@lara-s-c.example"
+ },
+ {
+  "cliente_id": "C038",
+  "nombre": "Corporación Peralta, Aponte y Espinosa",
+  "ciudad": "Irapuato",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 66100,
+  "correo_compras": "compras@corporacion-peralta-aponte-y-espinosa.example"
+ },
+ {
+  "cliente_id": "C039",
+  "nombre": "Palomo y Alva S.A. de C.V.",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 101300,
+  "correo_compras": "compras@palomo-y-alva-s-a-de-c-v.example"
+ },
+ {
+  "cliente_id": "C040",
+  "nombre": "Valencia S.A.",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@valencia-s-a.example"
+ },
+ {
+  "cliente_id": "C041",
+  "nombre": "Corporación Palomino-Cardona",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-palomino-cardona.example"
+ },
+ {
+  "cliente_id": "C042",
+  "nombre": "Ledesma, Peres y Noriega",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@ledesma-peres-y-noriega.example"
+ },
+ {
+  "cliente_id": "C043",
+  "nombre": "Carmona, Corrales y Arevalo",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@carmona-corrales-y-arevalo.example"
+ },
+ {
+  "cliente_id": "C044",
+  "nombre": "Anguiano y Quintanilla S.C.",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@anguiano-y-quintanilla-s-c.example"
+ },
+ {
+  "cliente_id": "C045",
+  "nombre": "Montemayor-Ochoa S. R.L. de C.V.",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@montemayor-ochoa-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C046",
+  "nombre": "Sevilla-Armenta",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@sevilla-armenta.example"
+ },
+ {
+  "cliente_id": "C047",
+  "nombre": "Sanches, Saldivar y Gutiérrez",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 29300,
+  "correo_compras": "compras@sanches-saldivar-y-gutierrez.example"
+ },
+ {
+  "cliente_id": "C048",
+  "nombre": "Toro-Pichardo",
+  "ciudad": "Irapuato",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 11300,
+  "correo_compras": "compras@toro-pichardo.example"
+ },
+ {
+  "cliente_id": "C049",
+  "nombre": "López, Orosco y Gamez",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@lopez-orosco-y-gamez.example"
+ },
+ {
+  "cliente_id": "C050",
+  "nombre": "Montero S.A.",
+  "ciudad": "Irapuato",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 12000,
+  "correo_compras": "compras@montero-s-a.example"
+ },
+ {
+  "cliente_id": "C051",
+  "nombre": "Laboratorios Vargas y Barrera",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-vargas-y-barrera.example"
+ },
+ {
+  "cliente_id": "C052",
+  "nombre": "Corporación Zedillo y Fierro",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-zedillo-y-fierro.example"
+ },
+ {
+  "cliente_id": "C053",
+  "nombre": "Romero-Valdés",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 27300,
+  "correo_compras": "compras@romero-valdes.example"
+ },
+ {
+  "cliente_id": "C054",
+  "nombre": "Prieto, Rosado y Acosta",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@prieto-rosado-y-acosta.example"
+ },
+ {
+  "cliente_id": "C055",
+  "nombre": "Grupo Casárez-Angulo",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-casarez-angulo.example"
+ },
+ {
+  "cliente_id": "C056",
+  "nombre": "Club Mireles y Valles",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": -113800,
+  "correo_compras": "compras@club-mireles-y-valles.example"
+ },
+ {
+  "cliente_id": "C057",
+  "nombre": "Laboratorios Villa y Montoya",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-villa-y-montoya.example"
+ },
+ {
+  "cliente_id": "C058",
+  "nombre": "Gracia, Negrete y Olivas",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@gracia-negrete-y-olivas.example"
+ },
+ {
+  "cliente_id": "C059",
+  "nombre": "Corporación Cervántez, Pedraza y Godínez",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 31000,
+  "correo_compras": "compras@corporacion-cervantez-pedraza-y-godinez.example"
+ },
+ {
+  "cliente_id": "C060",
+  "nombre": "Grupo Gollum, Barrera y Niño",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 50900,
+  "correo_compras": "compras@grupo-gollum-barrera-y-nino.example"
+ },
+ {
+  "cliente_id": "C061",
+  "nombre": "Grupo Jaime, Sandoval y Huerta",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 122600,
+  "correo_compras": "compras@grupo-jaime-sandoval-y-huerta.example"
+ },
+ {
+  "cliente_id": "C062",
+  "nombre": "Despacho Garrido, Bustamante y Baeza",
+  "ciudad": "Irapuato",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 27500,
+  "correo_compras": "compras@despacho-garrido-bustamante-y-baeza.example"
+ },
+ {
+  "cliente_id": "C063",
+  "nombre": "Corporación Lozano, Cordero y Bustos",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 24300,
+  "correo_compras": "compras@corporacion-lozano-cordero-y-bustos.example"
+ },
+ {
+  "cliente_id": "C064",
+  "nombre": "Arredondo S.A.",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@arredondo-s-a.example"
+ },
+ {
+  "cliente_id": "C065",
+  "nombre": "Corporación Camarillo-Balderas",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-camarillo-balderas.example"
+ },
+ {
+  "cliente_id": "C066",
+  "nombre": "Despacho de la O, Gil y Preciado",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@despacho-de-la-o-gil-y-preciado.example"
+ },
+ {
+  "cliente_id": "C067",
+  "nombre": "Fajardo-Beltrán",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@fajardo-beltran.example"
+ },
+ {
+  "cliente_id": "C068",
+  "nombre": "Narváez, Márquez y Pichardo",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@narvaez-marquez-y-pichardo.example"
+ },
+ {
+  "cliente_id": "C069",
+  "nombre": "Proyectos Bustamante, Barrios y Bonilla",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-bustamante-barrios-y-bonilla.example"
+ },
+ {
+  "cliente_id": "C070",
+  "nombre": "Laboratorios Altamirano-Rivas",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-altamirano-rivas.example"
+ },
+ {
+  "cliente_id": "C071",
+  "nombre": "Corporación Alcala y Monroy",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-alcala-y-monroy.example"
+ },
+ {
+  "cliente_id": "C072",
+  "nombre": "Corporación Jaimes y Arellano",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-jaimes-y-arellano.example"
+ },
+ {
+  "cliente_id": "C073",
+  "nombre": "Grupo Anguiano y Ríos",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 52700,
+  "correo_compras": "compras@grupo-anguiano-y-rios.example"
+ },
+ {
+  "cliente_id": "C074",
+  "nombre": "Proyectos Tamayo y Dávila",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 300000,
+  "saldo_mxn": 121100,
+  "correo_compras": "compras@proyectos-tamayo-y-davila.example"
+ },
+ {
+  "cliente_id": "C075",
+  "nombre": "Corporación Meza y Tórrez",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-meza-y-torrez.example"
+ },
+ {
+  "cliente_id": "C076",
+  "nombre": "Soliz-Lozada S.A.",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@soliz-lozada-s-a.example"
+ },
+ {
+  "cliente_id": "C077",
+  "nombre": "Portillo-Villaseñor",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 86900,
+  "correo_compras": "compras@portillo-villasenor.example"
+ },
+ {
+  "cliente_id": "C078",
+  "nombre": "Abreu-Alba",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@abreu-alba.example"
+ },
+ {
+  "cliente_id": "C079",
+  "nombre": "Ramírez-Gil S.A.",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 13900,
+  "correo_compras": "compras@ramirez-gil-s-a.example"
+ },
+ {
+  "cliente_id": "C080",
+  "nombre": "Corporación Matías y del Valle",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-matias-y-del-valle.example"
+ },
+ {
+  "cliente_id": "C081",
+  "nombre": "Pantoja-Pacheco",
+  "ciudad": "Celaya",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 66800,
+  "correo_compras": "compras@pantoja-pacheco.example"
+ },
+ {
+  "cliente_id": "C082",
+  "nombre": "Despacho Saldivar y Lerma",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@despacho-saldivar-y-lerma.example"
+ },
+ {
+  "cliente_id": "C083",
+  "nombre": "Grupo Verduzco, Campos y Peña",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-verduzco-campos-y-pena.example"
+ },
+ {
+  "cliente_id": "C084",
+  "nombre": "Grupo Gamboa, Ceballos y Palomo",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-gamboa-ceballos-y-palomo.example"
+ },
+ {
+  "cliente_id": "C085",
+  "nombre": "Grupo Lemus y Salgado",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-lemus-y-salgado.example"
+ },
+ {
+  "cliente_id": "C086",
+  "nombre": "Club Alcántar y Arellano",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@club-alcantar-y-arellano.example"
+ },
+ {
+  "cliente_id": "C087",
+  "nombre": "Corporación Niño-Elizondo",
+  "ciudad": "Celaya",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 300000,
+  "saldo_mxn": 152900,
+  "correo_compras": "compras@corporacion-nino-elizondo.example"
+ },
+ {
+  "cliente_id": "C088",
+  "nombre": "Proyectos García-Marroquín",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-garcia-marroquin.example"
+ },
+ {
+  "cliente_id": "C089",
+  "nombre": "Romo e Hijos",
+  "ciudad": "Celaya",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 52800,
+  "correo_compras": "compras@romo-e-hijos.example"
+ },
+ {
+  "cliente_id": "C090",
+  "nombre": "Orta, Perales y de la Fuente",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 26600,
+  "correo_compras": "compras@orta-perales-y-de-la-fuente.example"
+ },
+ {
+  "cliente_id": "C091",
+  "nombre": "Burgos-Villa S.C.",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 80900,
+  "correo_compras": "compras@burgos-villa-s-c.example"
+ },
+ {
+  "cliente_id": "C092",
+  "nombre": "Olivo e Hijos",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@olivo-e-hijos.example"
+ },
+ {
+  "cliente_id": "C093",
+  "nombre": "Grupo Garrido y Cintrón",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-garrido-y-cintron.example"
+ },
+ {
+  "cliente_id": "C094",
+  "nombre": "Proyectos Solís, Jaime y Gaitán",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-solis-jaime-y-gaitan.example"
+ },
+ {
+  "cliente_id": "C095",
+  "nombre": "Despacho Gutiérrez y Montalvo",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@despacho-gutierrez-y-montalvo.example"
+ },
+ {
+  "cliente_id": "C096",
+  "nombre": "Corporación Padrón y Castillo",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@corporacion-padron-y-castillo.example"
+ },
+ {
+  "cliente_id": "C097",
+  "nombre": "Proyectos Cortez y Almaraz",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-cortez-y-almaraz.example"
+ },
+ {
+  "cliente_id": "C098",
+  "nombre": "Sánchez-Lerma e Hijos",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@sanchez-lerma-e-hijos.example"
+ },
+ {
+  "cliente_id": "C099",
+  "nombre": "Crespo-Granado S.A.",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@crespo-granado-s-a.example"
+ },
+ {
+  "cliente_id": "C100",
+  "nombre": "Guardado y Tejada S. R.L. de C.V.",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@guardado-y-tejada-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C101",
+  "nombre": "Galindo-Zúñiga",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@galindo-zuniga.example"
+ },
+ {
+  "cliente_id": "C102",
+  "nombre": "Club Alemán, Patiño y Irizarry",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@club-aleman-patino-y-irizarry.example"
+ },
+ {
+  "cliente_id": "C103",
+  "nombre": "Méndez-Tello",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 300000,
+  "saldo_mxn": 146800,
+  "correo_compras": "compras@mendez-tello.example"
+ },
+ {
+  "cliente_id": "C104",
+  "nombre": "Proyectos Ybarra, Gallardo y Ledesma",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-ybarra-gallardo-y-ledesma.example"
+ },
+ {
+  "cliente_id": "C105",
+  "nombre": "Negrete-Collado",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@negrete-collado.example"
+ },
+ {
+  "cliente_id": "C106",
+  "nombre": "Corporación Prieto, Villalobos y del Río",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 26600,
+  "correo_compras": "compras@corporacion-prieto-villalobos-y-del-rio.example"
+ },
+ {
+  "cliente_id": "C107",
+  "nombre": "Grupo Hurtado, Verduzco y Galarza",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-hurtado-verduzco-y-galarza.example"
+ },
+ {
+  "cliente_id": "C108",
+  "nombre": "Laboratorios Vanegas, Tapia y Tamez",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-vanegas-tapia-y-tamez.example"
+ },
+ {
+  "cliente_id": "C109",
+  "nombre": "Acevedo e Hijos",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 16000,
+  "correo_compras": "compras@acevedo-e-hijos.example"
+ },
+ {
+  "cliente_id": "C110",
+  "nombre": "Laboratorios Llamas, Santacruz y Rodríguez",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-llamas-santacruz-y-rodriguez.example"
+ },
+ {
+  "cliente_id": "C111",
+  "nombre": "Posada-Urbina S. R.L. de C.V.",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@posada-urbina-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C112",
+  "nombre": "Estrada, Nájera y Benavídez",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@estrada-najera-y-benavidez.example"
+ },
+ {
+  "cliente_id": "C113",
+  "nombre": "Benavides-Palomino S.A.",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@benavides-palomino-s-a.example"
+ },
+ {
+  "cliente_id": "C114",
+  "nombre": "Figueroa-Balderas y Asociados",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@figueroa-balderas-y-asociados.example"
+ },
+ {
+  "cliente_id": "C115",
+  "nombre": "Laboratorios Villarreal y Sepúlveda",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laboratorios-villarreal-y-sepulveda.example"
+ },
+ {
+  "cliente_id": "C116",
+  "nombre": "Gonzales S. R.L. de C.V.",
+  "ciudad": "Celaya",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@gonzales-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C117",
+  "nombre": "Madrigal y de la O S.C.",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras.madrigal-y-de-la-o-s-c.example"
+ },
+ {
+  "cliente_id": "C118",
+  "nombre": "Mojica-Longoria",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@mojica-longoria.example"
+ },
+ {
+  "cliente_id": "C119",
+  "nombre": "Laureano-Cadena",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@laureano-cadena.example"
+ },
+ {
+  "cliente_id": "C120",
+  "nombre": "Club Zedillo, Carbajal y Zúñiga",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@club-zedillo-carbajal-y-zuniga.example"
+ },
+ {
+  "cliente_id": "C121",
+  "nombre": "Feliciano, Villalobos y Narváez",
+  "ciudad": "León",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 22300,
+  "correo_compras": "compras@feliciano-villalobos-y-narvaez.example"
+ },
+ {
+  "cliente_id": "C122",
+  "nombre": "Salas, Aponte y Olivera",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@salas-aponte-y-olivera.example"
+ },
+ {
+  "cliente_id": "C123",
+  "nombre": "Gálvez-Marroquín",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@galvez-marroquin.example"
+ },
+ {
+  "cliente_id": "C124",
+  "nombre": "Salcido S. R.L. de C.V.",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@salcido-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C125",
+  "nombre": "Rosario, Franco y Pantoja",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@rosario-franco-y-pantoja.example"
+ },
+ {
+  "cliente_id": "C126",
+  "nombre": "Cardona-Gamez S. R.L. de C.V.",
+  "ciudad": "León",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@cardona-gamez-s-r-l-de-c-v.example"
+ },
+ {
+  "cliente_id": "C127",
+  "nombre": "Abreu y Rosario A.C.",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@abreu-y-rosario-a-c.example"
+ },
+ {
+  "cliente_id": "C128",
+  "nombre": "Chapa, Alarcón y Vásquez",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@chapa-alarcon-y-vasquez.example"
+ },
+ {
+  "cliente_id": "C129",
+  "nombre": "Jasso S.A. de C.V.",
+  "ciudad": "Celaya",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 43100,
+  "correo_compras": "compras@jasso-s-a-de-c-v.example"
+ },
+ {
+  "cliente_id": "C130",
+  "nombre": "Grupo Ozuna, Matos y Véliz",
+  "ciudad": "Irapuato",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-ozuna-matos-y-veliz.example"
+ },
+ {
+  "cliente_id": "C131",
+  "nombre": "Proyectos Girón y Rosales",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@proyectos-giron-y-rosales.example"
+ },
+ {
+  "cliente_id": "C132",
+  "nombre": "Molina S.A.",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@molina-s-a.example"
+ },
+ {
+  "cliente_id": "C133",
+  "nombre": "Elizondo-Rojas",
+  "ciudad": "Querétaro",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@elizondo-rojas.example"
+ },
+ {
+  "cliente_id": "C134",
+  "nombre": "Proyectos Montez, Alonzo y Gaona",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 50000,
+  "saldo_mxn": 32800,
+  "correo_compras": "compras@proyectos-montez-alonzo-y-gaona.example"
+ },
+ {
+  "cliente_id": "C135",
+  "nombre": "Grupo Vigil y Saldivar",
+  "ciudad": "Aguascalientes",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@grupo-vigil-y-saldivar.example"
+ },
+ {
+  "cliente_id": "C136",
+  "nombre": "Industrias Terrazas-Padilla",
+  "ciudad": "Silao",
+  "condicion_pago": "contado",
+  "limite_credito_mxn": 0,
+  "saldo_mxn": 0,
+  "correo_compras": "compras@industrias-terrazas-padilla.example"
+ },
+ {
+  "cliente_id": "C137",
+  "nombre": "Industrias Matías, Aguayo y Navarro",
+  "ciudad": "Querétaro",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 51800,
+  "correo_compras": "compras@industrias-matias-aguayo-y-navarro.example"
+ },
+ {
+  "cliente_id": "C138",
+  "nombre": "Limón-Carreón",
+  "ciudad": "San Luis Potosí",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 80000,
+  "saldo_mxn": 18100,
+  "correo_compras": "compras@limon-carreon.example"
+ },
+ {
+  "cliente_id": "C139",
+  "nombre": "Grupo Chavarría-Gollum",
+  "ciudad": "Silao",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 200000,
+  "saldo_mxn": 65200,
+  "correo_compras": "compras@grupo-chavarria-gollum.example"
+ },
+ {
+  "cliente_id": "C140",
+  "nombre": "Proyectos Valenzuela y Fajardo",
+  "ciudad": "Irapuato",
+  "condicion_pago": "crédito",
+  "limite_credito_mxn": 120000,
+  "saldo_mxn": 85600,
+  "correo_compras": "compras@proyectos-valenzuela-y-fajardo.example"
+ }
+]

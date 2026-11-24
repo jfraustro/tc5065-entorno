@@ -1,0 +1,126 @@
+# Entorno del curso TC5065. Automatización y orquestación de flujos de trabajo
+#
+#   docker compose up -d              levantar (la primera vez descarga las imágenes)
+#   docker compose ps                 ver qué está corriendo
+#   docker compose logs -f n8n        ver el registro de un servicio
+#   docker compose restart n8n        reiniciar un servicio
+#   docker compose down               apagar (tus flujos se conservan)
+#   docker compose down -v            apagar y BORRAR los datos de n8n y Prefect
+#
+# Después, abre la página de estado: http://localhost:8080
+#
+# Los puertos son los habituales de cada herramienta. Si alguno ya está ocupado en tu equipo,
+# crea un archivo .env junto a este con, por ejemplo, PUERTO_N8N=5679 (ver README).
+# Solo se publican en 127.0.0.1: nadie más en tu red puede abrirlos.
+# Versiones congeladas el 10 oct 2026 para la impartición de enero de 2027: no las cambies.
+name: tc5065
+
+# Las imágenes propias se publican ya construidas en GHCR (.github/workflows/imagenes.yml);
+# `build` queda para quien mantiene el entorno: docker compose build.
+x-servicios: &servicios
+  build: ./servicios
+  image: ghcr.io/jfraustro/tc5065-servicios:2026.1
+  pull_policy: missing
+  restart: unless-stopped
+
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:2.35.3
+    ports: ["127.0.0.1:${PUERTO_N8N:-5678}:5678"]
+    environment:
+      # Llave con que n8n cifra tus credenciales. Es la misma para todo el grupo porque tu n8n
+      # solo existe en tu equipo; en un servidor real sería un secreto propio.
+      - N8N_ENCRYPTION_KEY=entorno-tc5065-2027
+      - N8N_SECURE_COOKIE=false
+      # URL pública de n8n: localhost en Docker local; en Codespaces la calcula .devcontainer/arranque.sh
+      - WEBHOOK_URL=${WEBHOOK_URL:-http://localhost:${PUERTO_N8N:-5678}/}
+      - N8N_EDITOR_BASE_URL=${WEBHOOK_URL:-http://localhost:${PUERTO_N8N:-5678}/}
+      - N8N_PROXY_HOPS=${N8N_PROXY_HOPS:-0}
+      - N8N_DIAGNOSTICS_ENABLED=false
+      - GENERIC_TIMEZONE=America/Mexico_City
+      - TZ=America/Mexico_City
+      # Python nativo en el nodo Code: solo con runners externos (n8n >= 2.0)
+      - N8N_RUNNERS_MODE=external
+      - N8N_RUNNERS_BROKER_LISTEN_ADDRESS=0.0.0.0
+      - N8N_RUNNERS_AUTH_TOKEN=entorno-tc5065-runners
+      - N8N_NATIVE_PYTHON_RUNNER=true
+    volumes:
+      - n8n_data:/home/node/.n8n
+    restart: unless-stopped
+
+  runners:
+    image: n8nio/runners:2.35.3  # debe coincidir con la versión de n8n
+    volumes:  # por defecto el Python del nodo Code no puede importar ni 're'; aquí se amplía
+      - ./servicios/n8n-task-runners.json:/etc/n8n-task-runners.json:ro
+    environment:
+      - N8N_RUNNERS_TASK_BROKER_URI=http://n8n:5679
+      - N8N_RUNNERS_AUTH_TOKEN=entorno-tc5065-runners
+      - TZ=America/Mexico_City
+    depends_on: [n8n]
+    restart: unless-stopped
+
+  prefect:
+    image: prefecthq/prefect:3.8.8-python3.12
+    command: prefect server start --host 0.0.0.0
+    ports: ["127.0.0.1:${PUERTO_PREFECT:-4200}:4200"]
+    environment:
+      - PREFECT_UI_API_URL=${PREFECT_UI_API_URL:-http://localhost:${PUERTO_PREFECT:-4200}/api}
+      - TZ=America/Mexico_City
+    volumes:
+      - prefect_data:/root/.prefect
+    restart: unless-stopped
+
+  simulados:  # ERP, CRM, pasarela de pagos y modelo de lenguaje simulado de Refacciones del Bajío
+    <<: *servicios
+    command: uvicorn simulados:app --host 0.0.0.0 --port 8000
+    ports: ["127.0.0.1:${PUERTO_SIMULADOS:-8000}:8000"]
+    # N8N_INTERNO: la pasarela acepta la URL del webhook como la muestra n8n (localhost o Codespaces)
+    environment: [TZ=America/Mexico_City, N8N_INTERNO=http://n8n:5678]
+    networks:
+      default:
+        aliases: [erp, crm, pasarela, modelo]
+
+  mcp:  # servidor MCP del caso (módulo 3)
+    <<: *servicios
+    command: python mcp_server.py
+    ports: ["127.0.0.1:${PUERTO_MCP:-8100}:8100"]
+    environment: [MCP_PORT=8100]
+
+  workspace:  # JupyterLab, libretas, el servicio y los pipelines del alumno
+    build: ./workspace
+    image: ghcr.io/jfraustro/tc5065-workspace:2026.1
+    pull_policy: missing
+    # Sin contraseña porque solo se publica en 127.0.0.1 (en Codespaces, el puerto es privado)
+    command: >-
+      jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --ServerApp.root_dir=/entorno
+      --IdentityProvider.token= --ServerApp.password= --ServerApp.allow_remote_access=true
+    user: "${UID:-1000}:${GID:-1000}"  # los archivos que crees quedan a tu nombre
+    # 8001: el servicio del Lab 3 (n8n lo llama como http://workspace:8000; tú abres localhost:8001/docs)
+    ports: ["127.0.0.1:${PUERTO_JUPYTER:-8888}:8888", "127.0.0.1:${PUERTO_SERVICIO:-8001}:8000"]
+    environment:
+      - PREFECT_API_URL=http://prefect:4200/api
+      - TZ=America/Mexico_City
+    volumes:
+      - ./:/entorno          # esta carpeta; tu trabajo va en trabajo/ y el repositorio de tu equipo en equipo/
+      - config:/config:ro    # llave de API de tu n8n, que crea la página de estado
+    restart: unless-stopped
+
+  estado:  # página de estado: http://localhost:8080
+    <<: *servicios
+    command: uvicorn estado:app --host 0.0.0.0 --port 8080
+    ports: ["127.0.0.1:${PUERTO_ESTADO:-8080}:8080"]
+    environment:
+      - PUERTO_N8N=${PUERTO_N8N:-5678}
+      - PUERTO_PREFECT=${PUERTO_PREFECT:-4200}
+      - PUERTO_SIMULADOS=${PUERTO_SIMULADOS:-8000}
+      - PUERTO_JUPYTER=${PUERTO_JUPYTER:-8888}
+      - PUERTO_SERVICIO=${PUERTO_SERVICIO:-8001}
+      - PUERTO_ESTADO=${PUERTO_ESTADO:-8080}
+      - TZ=America/Mexico_City
+    volumes:
+      - config:/config
+
+volumes:
+  n8n_data:
+  prefect_data:
+  config:

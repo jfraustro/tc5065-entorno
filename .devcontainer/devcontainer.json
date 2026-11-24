@@ -1,0 +1,17 @@
+{
+  "//": "universal:2 ya trae Docker y Python y está en caché en Codespaces (prototipo-stack, prueba del 10 oct 2026).",
+  "name": "Entorno del curso TC5065",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "hostRequirements": { "cpus": 2, "memory": "8gb" },
+  "forwardPorts": [8080, 5678, 4200, 8000, 8100, 8888, 8001],
+  "portsAttributes": {
+    "8080": { "label": "Página de estado", "onAutoForward": "openBrowser" },
+    "5678": { "label": "n8n" },
+    "4200": { "label": "Prefect" },
+    "8000": { "label": "Sistemas simulados" },
+    "8100": { "label": "Servidor MCP" },
+    "8888": { "label": "JupyterLab" },
+    "8001": { "label": "Tu servicio (Lab 3)" }
+  },
+  "postStartCommand": "bash .devcontainer/arranque.sh"
+}

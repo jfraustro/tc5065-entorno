@@ -1,0 +1,6586 @@
+{
+ "periodo": [
+  "2026-03-01",
+  "2026-03-31"
+ ],
+ "precargadas": [
+  "2026-03-01",
+  "2026-03-02",
+  "2026-03-03",
+  "2026-03-04",
+  "2026-03-05",
+  "2026-03-06",
+  "2026-03-07",
+  "2026-03-08",
+  "2026-03-09",
+  "2026-03-10",
+  "2026-03-11",
+  "2026-03-12",
+  "2026-03-13",
+  "2026-03-14",
+  "2026-03-15",
+  "2026-03-16",
+  "2026-03-17",
+  "2026-03-18",
+  "2026-03-19",
+  "2026-03-20",
+  "2026-03-21",
+  "2026-03-22",
+  "2026-03-23",
+  "2026-03-24"
+ ],
+ "liquidaciones": {
+  "2026-03-01": [
+   {
+    "pago_id": "PAG-20260301-001",
+    "referencia": "P26-0584",
+    "monto_mxn": 11147.44,
+    "recibido": "2026-03-01T00:37:17"
+   },
+   {
+    "pago_id": "PAG-20260301-002",
+    "referencia": "P26-0485",
+    "monto_mxn": 49558.17,
+    "recibido": "2026-03-01T04:27:33"
+   },
+   {
+    "pago_id": "PAG-20260301-003",
+    "referencia": "P26-0561",
+    "monto_mxn": 37540.61,
+    "recibido": "2026-03-01T07:20:34"
+   },
+   {
+    "pago_id": "PAG-20260301-004",
+    "referencia": "P26-0371",
+    "monto_mxn": 12032.38,
+    "recibido": "2026-03-01T18:01:16"
+   }
+  ],
+  "2026-03-02": [
+   {
+    "pago_id": "PAG-20260302-001",
+    "referencia": "P26-0424",
+    "monto_mxn": 18920.47,
+    "recibido": "2026-03-02T06:54:18"
+   },
+   {
+    "pago_id": "PAG-20260302-002",
+    "referencia": "P26-0576",
+    "monto_mxn": 18597.07,
+    "recibido": "2026-03-02T08:28:11"
+   },
+   {
+    "pago_id": "PAG-20260302-003",
+    "referencia": "P26-0571",
+    "monto_mxn": 27403.84,
+    "recibido": "2026-03-02T08:43:08"
+   },
+   {
+    "pago_id": "PAG-20260302-004",
+    "referencia": "P26-0583",
+    "monto_mxn": 21623.29,
+    "recibido": "2026-03-02T09:16:06"
+   },
+   {
+    "pago_id": "PAG-20260302-005",
+    "referencia": "P26-1013",
+    "monto_mxn": 48499.88,
+    "recibido": "2026-03-02T10:37:13"
+   },
+   {
+    "pago_id": "PAG-20260302-006",
+    "referencia": "P26-1012",
+    "monto_mxn": 42162.61,
+    "recibido": "2026-03-02T11:01:03"
+   },
+   {
+    "pago_id": "PAG-20260302-007",
+    "referencia": "P26-1011",
+    "monto_mxn": 7322.95,
+    "recibido": "2026-03-02T11:16:02"
+   },
+   {
+    "pago_id": "PAG-20260302-008",
+    "referencia": "P26-1017",
+    "monto_mxn": 8253.1,
+    "recibido": "2026-03-02T12:10:06"
+   },
+   {
+    "pago_id": "PAG-20260302-009",
+    "referencia": "P26-0469",
+    "monto_mxn": 8200.67,
+    "recibido": "2026-03-02T12:48:16"
+   },
+   {
+    "pago_id": "PAG-20260302-010",
+    "referencia": "P26-1022",
+    "monto_mxn": 4195.66,
+    "recibido": "2026-03-02T12:56:31"
+   },
+   {
+    "pago_id": "PAG-20260302-011",
+    "referencia": "P26-1021",
+    "monto_mxn": 8312.56,
+    "recibido": "2026-03-02T13:09:22"
+   },
+   {
+    "pago_id": "PAG-20260302-012",
+    "referencia": "P26-1018",
+    "monto_mxn": 13691.71,
+    "recibido": "2026-03-02T13:15:47"
+   },
+   {
+    "pago_id": "PAG-20260302-013",
+    "referencia": "P26-1019",
+    "monto_mxn": 12408.62,
+    "recibido": "2026-03-02T13:21:43"
+   },
+   {
+    "pago_id": "PAG-20260302-014",
+    "referencia": "P26-1015",
+    "monto_mxn": 27546.09,
+    "recibido": "2026-03-02T13:24:53"
+   },
+   {
+    "pago_id": "PAG-20260302-015",
+    "referencia": "P26-1026",
+    "monto_mxn": 16183.08,
+    "recibido": "2026-03-02T13:30:49"
+   },
+   {
+    "pago_id": "PAG-20260302-016",
+    "referencia": "P26-1023",
+    "monto_mxn": 4425.48,
+    "recibido": "2026-03-02T13:51:57"
+   },
+   {
+    "pago_id": "PAG-20260302-017",
+    "referencia": "P26-1025",
+    "monto_mxn": 21218.99,
+    "recibido": "2026-03-02T14:28:56"
+   },
+   {
+    "pago_id": "PAG-20260302-018",
+    "referencia": "P26-1027",
+    "monto_mxn": 4390.63,
+    "recibido": "2026-03-02T14:55:53"
+   },
+   {
+    "pago_id": "PAG-20260302-019",
+    "referencia": "P26-1020",
+    "monto_mxn": 16525.37,
+    "recibido": "2026-03-02T15:02:01"
+   },
+   {
+    "pago_id": "PAG-20260302-020",
+    "referencia": "P26-0499",
+    "monto_mxn": 7326.11,
+    "recibido": "2026-03-02T15:47:56"
+   },
+   {
+    "pago_id": "PAG-20260302-021",
+    "referencia": "P26-0600",
+    "monto_mxn": 14192.7,
+    "recibido": "2026-03-02T16:17:06"
+   },
+   {
+    "pago_id": "PAG-20260302-022",
+    "referencia": "P26-1029",
+    "monto_mxn": 19824.48,
+    "recibido": "2026-03-02T17:11:08"
+   },
+   {
+    "pago_id": "PAG-20260302-023",
+    "referencia": "P26-0549",
+    "monto_mxn": 11378.25,
+    "recibido": "2026-03-02T17:22:37"
+   },
+   {
+    "pago_id": "PAG-20260302-024",
+    "referencia": "P26-1033",
+    "monto_mxn": 20531.91,
+    "recibido": "2026-03-02T17:43:39"
+   },
+   {
+    "pago_id": "PAG-20260302-025",
+    "referencia": "P26-1030",
+    "monto_mxn": 10433.83,
+    "recibido": "2026-03-02T18:29:11"
+   },
+   {
+    "pago_id": "PAG-20260302-026",
+    "referencia": "P26-1034",
+    "monto_mxn": 11845.53,
+    "recibido": "2026-03-02T19:03:42"
+   },
+   {
+    "pago_id": "PAG-20260302-027",
+    "referencia": "P26-1038",
+    "monto_mxn": 24648.48,
+    "recibido": "2026-03-02T19:40:45"
+   },
+   {
+    "pago_id": "PAG-20260302-028",
+    "referencia": "P26-1035",
+    "monto_mxn": 11229.26,
+    "recibido": "2026-03-02T20:31:56"
+   },
+   {
+    "pago_id": "PAG-20260302-029",
+    "referencia": "P26-1037",
+    "monto_mxn": 7040.76,
+    "recibido": "2026-03-02T20:39:26"
+   }
+  ],
+  "2026-03-03": [
+   {
+    "pago_id": "PAG-20260303-001",
+    "referencia": "P26-0480",
+    "monto_mxn": 6066.13,
+    "recibido": "2026-03-03T02:32:41"
+   },
+   {
+    "pago_id": "PAG-20260303-002",
+    "referencia": "P26-0518",
+    "monto_mxn": 40701.34,
+    "recibido": "2026-03-03T04:45:16"
+   },
+   {
+    "pago_id": "PAG-20260303-003",
+    "referencia": "P26-0408",
+    "monto_mxn": 16563.81,
+    "recibido": "2026-03-03T08:45:27"
+   },
+   {
+    "pago_id": "PAG-20260303-004",
+    "referencia": "P26-0610",
+    "monto_mxn": 8701.69,
+    "recibido": "2026-03-03T09:39:35"
+   },
+   {
+    "pago_id": "PAG-20260303-005",
+    "referencia": "P26-1044",
+    "monto_mxn": 14390.98,
+    "recibido": "2026-03-03T11:56:02"
+   },
+   {
+    "pago_id": "PAG-20260303-006",
+    "referencia": "P26-1043",
+    "monto_mxn": 69743.76,
+    "recibido": "2026-03-03T12:23:35"
+   },
+   {
+    "pago_id": "PAG-20260303-007",
+    "referencia": "P26-0462",
+    "monto_mxn": 32702.86,
+    "recibido": "2026-03-03T13:02:45"
+   },
+   {
+    "pago_id": "PAG-20260303-008",
+    "referencia": "P26-0467",
+    "monto_mxn": 51095.99,
+    "recibido": "2026-03-03T13:23:45"
+   },
+   {
+    "pago_id": "PAG-20260303-009",
+    "referencia": "P26-1050",
+    "monto_mxn": 49107.16,
+    "recibido": "2026-03-03T13:47:46"
+   },
+   {
+    "pago_id": "PAG-20260303-010",
+    "referencia": "P26-1051",
+    "monto_mxn": 6261.19,
+    "recibido": "2026-03-03T14:47:56"
+   },
+   {
+    "pago_id": "PAG-20260303-011",
+    "referencia": "P26-1045",
+    "monto_mxn": 34371.3,
+    "recibido": "2026-03-03T14:55:09"
+   },
+   {
+    "pago_id": "PAG-20260303-012",
+    "referencia": "P26-1041",
+    "monto_mxn": 7600.24,
+    "recibido": "2026-03-03T15:02:12"
+   },
+   {
+    "pago_id": "PAG-20260303-013",
+    "referencia": "P26-1049",
+    "monto_mxn": 13109.6,
+    "recibido": "2026-03-03T16:07:38"
+   },
+   {
+    "pago_id": "PAG-20260303-014",
+    "referencia": "P26-1055",
+    "monto_mxn": 27203.36,
+    "recibido": "2026-03-03T17:01:28"
+   },
+   {
+    "pago_id": "PAG-20260303-015",
+    "referencia": "P26-1054",
+    "monto_mxn": 9137.9,
+    "recibido": "2026-03-03T17:46:41"
+   },
+   {
+    "pago_id": "PAG-20260303-016",
+    "referencia": "P26-1056",
+    "monto_mxn": 9188.09,
+    "recibido": "2026-03-03T18:41:22"
+   },
+   {
+    "pago_id": "PAG-20260303-017",
+    "referencia": "P26-1059",
+    "monto_mxn": 17768.69,
+    "recibido": "2026-03-03T19:27:38"
+   },
+   {
+    "pago_id": "PAG-20260303-018",
+    "referencia": "P26-1058",
+    "monto_mxn": 6075.65,
+    "recibido": "2026-03-03T19:31:44"
+   },
+   {
+    "pago_id": "PAG-20260303-019",
+    "referencia": "P26-1064",
+    "monto_mxn": 26453.72,
+    "recibido": "2026-03-03T20:27:04"
+   },
+   {
+    "pago_id": "PAG-20260303-020",
+    "referencia": "P26-0579",
+    "monto_mxn": 5964.22,
+    "recibido": "2026-03-03T21:24:05"
+   },
+   {
+    "pago_id": "PAG-20260303-021",
+    "referencia": "P26-1062",
+    "monto_mxn": 8499.89,
+    "recibido": "2026-03-03T21:24:43"
+   },
+   {
+    "pago_id": "PAG-20260303-022",
+    "referencia": "P26-1061",
+    "monto_mxn": 26138.94,
+    "recibido": "2026-03-03T21:36:06"
+   }
+  ],
+  "2026-03-04": [
+   {
+    "pago_id": "PAG-20260304-001",
+    "referencia": "P26-0511",
+    "monto_mxn": 26152.59,
+    "recibido": "2026-03-04T06:02:28"
+   },
+   {
+    "pago_id": "PAG-20260304-002",
+    "referencia": "P26-0403",
+    "monto_mxn": 3829.29,
+    "recibido": "2026-03-04T06:40:44"
+   },
+   {
+    "pago_id": "PAG-20260304-003",
+    "referencia": "P26-0537",
+    "monto_mxn": 5225.49,
+    "recibido": "2026-03-04T08:00:58"
+   },
+   {
+    "pago_id": "PAG-20260304-004",
+    "referencia": "P26-0617",
+    "monto_mxn": 39371.08,
+    "recibido": "2026-03-04T08:18:38"
+   },
+   {
+    "pago_id": "PAG-20260304-005",
+    "referencia": "P26-1067",
+    "monto_mxn": 42816.79,
+    "recibido": "2026-03-04T10:20:33"
+   },
+   {
+    "pago_id": "PAG-20260304-006",
+    "referencia": "P26-0692",
+    "monto_mxn": 5647.17,
+    "recibido": "2026-03-04T10:20:50"
+   },
+   {
+    "pago_id": "PAG-20260304-007",
+    "referencia": "P26-1065",
+    "monto_mxn": 15840.65,
+    "recibido": "2026-03-04T12:23:54"
+   },
+   {
+    "pago_id": "PAG-20260304-008",
+    "referencia": "P26-1070",
+    "monto_mxn": 7786.1,
+    "recibido": "2026-03-04T12:42:09"
+   },
+   {
+    "pago_id": "PAG-20260304-009",
+    "referencia": "P26-1073",
+    "monto_mxn": 16657.63,
+    "recibido": "2026-03-04T14:25:30"
+   },
+   {
+    "pago_id": "PAG-20260304-010",
+    "referencia": "P26-1069",
+    "monto_mxn": 52203.23,
+    "recibido": "2026-03-04T15:00:41"
+   },
+   {
+    "pago_id": "PAG-20260304-011",
+    "referencia": "P26-1071",
+    "monto_mxn": 10498.05,
+    "recibido": "2026-03-04T15:11:50"
+   },
+   {
+    "pago_id": "PAG-20260304-012",
+    "referencia": "P26-1068",
+    "monto_mxn": 45224.03,
+    "recibido": "2026-03-04T15:17:39"
+   },
+   {
+    "pago_id": "PAG-20260304-013",
+    "referencia": "P26-0573",
+    "monto_mxn": 20215.29,
+    "recibido": "2026-03-04T15:19:06"
+   },
+   {
+    "pago_id": "PAG-20260304-014",
+    "referencia": "P26-1075",
+    "monto_mxn": 18811.91,
+    "recibido": "2026-03-04T15:27:56"
+   },
+   {
+    "pago_id": "PAG-20260304-015",
+    "referencia": "P26-1072",
+    "monto_mxn": 3193.4,
+    "recibido": "2026-03-04T16:22:46"
+   },
+   {
+    "pago_id": "PAG-20260304-016",
+    "referencia": "P26-1080",
+    "monto_mxn": 27768.11,
+    "recibido": "2026-03-04T17:31:43"
+   },
+   {
+    "pago_id": "PAG-20260304-017",
+    "referencia": "P26-1081",
+    "monto_mxn": 17653.55,
+    "recibido": "2026-03-04T18:01:24"
+   },
+   {
+    "pago_id": "PAG-20260304-018",
+    "referencia": "P26-1078",
+    "monto_mxn": 29675.0,
+    "recibido": "2026-03-04T18:01:27"
+   },
+   {
+    "pago_id": "PAG-20260304-019",
+    "referencia": "P26-1089",
+    "monto_mxn": 20941.81,
+    "recibido": "2026-03-04T18:06:56"
+   },
+   {
+    "pago_id": "PAG-20260304-020",
+    "referencia": "P26-1090",
+    "monto_mxn": 7392.89,
+    "recibido": "2026-03-04T18:34:23"
+   },
+   {
+    "pago_id": "PAG-20260304-021",
+    "referencia": "P26-1088",
+    "monto_mxn": 28480.77,
+    "recibido": "2026-03-04T18:51:38"
+   },
+   {
+    "pago_id": "PAG-20260304-022",
+    "referencia": "P26-1079",
+    "monto_mxn": 43441.75,
+    "recibido": "2026-03-04T19:01:14"
+   },
+   {
+    "pago_id": "PAG-20260304-023",
+    "referencia": "P26-1076",
+    "monto_mxn": 3229.92,
+    "recibido": "2026-03-04T19:05:13"
+   },
+   {
+    "pago_id": "PAG-20260304-024",
+    "referencia": "P26-1086",
+    "monto_mxn": 21295.19,
+    "recibido": "2026-03-04T19:18:33"
+   },
+   {
+    "pago_id": "PAG-20260304-025",
+    "referencia": "P26-1083",
+    "monto_mxn": 7928.64,
+    "recibido": "2026-03-04T19:25:12"
+   },
+   {
+    "pago_id": "PAG-20260304-026",
+    "referencia": "P26-1087",
+    "monto_mxn": 20372.94,
+    "recibido": "2026-03-04T20:47:21"
+   }
+  ],
+  "2026-03-05": [
+   {
+    "pago_id": "PAG-20260305-001",
+    "referencia": "P26-0535",
+    "monto_mxn": 23540.55,
+    "recibido": "2026-03-05T03:06:09"
+   },
+   {
+    "pago_id": "PAG-20260305-002",
+    "referencia": "P26-0629",
+    "monto_mxn": 34785.56,
+    "recibido": "2026-03-05T04:27:18"
+   },
+   {
+    "pago_id": "PAG-20260305-003",
+    "referencia": "P26-0481",
+    "monto_mxn": 11713.7,
+    "recibido": "2026-03-05T07:49:42"
+   },
+   {
+    "pago_id": "PAG-20260305-004",
+    "referencia": "P26-0497",
+    "monto_mxn": 2517.57,
+    "recibido": "2026-03-05T11:03:32"
+   },
+   {
+    "pago_id": "PAG-20260305-005",
+    "referencia": "P26-0625",
+    "monto_mxn": 3081.37,
+    "recibido": "2026-03-05T11:30:33"
+   },
+   {
+    "pago_id": "PAG-20260305-006",
+    "referencia": "P26-1098",
+    "monto_mxn": 16502.68,
+    "recibido": "2026-03-05T13:43:03"
+   },
+   {
+    "pago_id": "PAG-20260305-007",
+    "referencia": "P26-1097",
+    "monto_mxn": 29108.08,
+    "recibido": "2026-03-05T13:49:45"
+   },
+   {
+    "pago_id": "PAG-20260305-008",
+    "referencia": "P26-1100",
+    "monto_mxn": 17250.42,
+    "recibido": "2026-03-05T14:07:36"
+   },
+   {
+    "pago_id": "PAG-20260305-009",
+    "referencia": "P26-1101",
+    "monto_mxn": 46214.7,
+    "recibido": "2026-03-05T14:15:40"
+   },
+   {
+    "pago_id": "PAG-20260305-010",
+    "referencia": "P26-1103",
+    "monto_mxn": 6002.97,
+    "recibido": "2026-03-05T14:29:17"
+   },
+   {
+    "pago_id": "PAG-20260305-011",
+    "referencia": "P26-1099",
+    "monto_mxn": 25645.22,
+    "recibido": "2026-03-05T14:39:03"
+   },
+   {
+    "pago_id": "PAG-20260305-012",
+    "referencia": "P26-1097",
+    "monto_mxn": 29108.08,
+    "recibido": "2026-03-05T14:42:34"
+   },
+   {
+    "pago_id": "PAG-20260305-013",
+    "referencia": "P26-0507",
+    "monto_mxn": 34626.6,
+    "recibido": "2026-03-05T16:06:46"
+   },
+   {
+    "pago_id": "PAG-20260305-014",
+    "referencia": "P26-1104",
+    "monto_mxn": 89683.95,
+    "recibido": "2026-03-05T16:15:19"
+   },
+   {
+    "pago_id": "PAG-20260305-015",
+    "referencia": "P26-0711",
+    "monto_mxn": 15428.5,
+    "recibido": "2026-03-05T16:17:00"
+   },
+   {
+    "pago_id": "PAG-20260305-016",
+    "referencia": "P26-1102",
+    "monto_mxn": 28017.51,
+    "recibido": "2026-03-05T16:22:48"
+   },
+   {
+    "pago_id": "PAG-20260305-017",
+    "referencia": "P26-1108",
+    "monto_mxn": 7868.92,
+    "recibido": "2026-03-05T16:31:56"
+   },
+   {
+    "pago_id": "PAG-20260305-018",
+    "referencia": "P26-1106",
+    "monto_mxn": 33951.0,
+    "recibido": "2026-03-05T16:35:52"
+   },
+   {
+    "pago_id": "PAG-20260305-019",
+    "referencia": "P26-1110",
+    "monto_mxn": 36735.41,
+    "recibido": "2026-03-05T17:59:47"
+   },
+   {
+    "pago_id": "PAG-20260305-020",
+    "referencia": "P26-0446",
+    "monto_mxn": 29431.18,
+    "recibido": "2026-03-05T18:09:23"
+   },
+   {
+    "pago_id": "PAG-20260305-021",
+    "referencia": "P26-1109",
+    "monto_mxn": 48201.54,
+    "recibido": "2026-03-05T18:12:15"
+   },
+   {
+    "pago_id": "PAG-20260305-022",
+    "referencia": "P26-0516",
+    "monto_mxn": 12764.24,
+    "recibido": "2026-03-05T19:52:52"
+   },
+   {
+    "pago_id": "PAG-20260305-023",
+    "referencia": "P26-0616",
+    "monto_mxn": 7509.29,
+    "recibido": "2026-03-05T23:48:21"
+   }
+  ],
+  "2026-03-06": [
+   {
+    "pago_id": "PAG-20260306-001",
+    "referencia": "P26-0547",
+    "monto_mxn": 8845.76,
+    "recibido": "2026-03-06T03:54:53"
+   },
+   {
+    "pago_id": "PAG-20260306-002",
+    "referencia": "P26-0470",
+    "monto_mxn": 12095.2,
+    "recibido": "2026-03-06T07:02:02"
+   },
+   {
+    "pago_id": "PAG-20260306-003",
+    "referencia": "P26-0623",
+    "monto_mxn": 7954.44,
+    "recibido": "2026-03-06T08:16:53"
+   },
+   {
+    "pago_id": "PAG-20260306-004",
+    "referencia": "P26-1117",
+    "monto_mxn": 11764.09,
+    "recibido": "2026-03-06T10:02:27"
+   },
+   {
+    "pago_id": "PAG-20260306-005",
+    "referencia": "P26-1119",
+    "monto_mxn": 23061.68,
+    "recibido": "2026-03-06T10:47:10"
+   },
+   {
+    "pago_id": "PAG-20260306-006",
+    "referencia": "P26-0428",
+    "monto_mxn": 19516.82,
+    "recibido": "2026-03-06T11:00:18"
+   },
+   {
+    "pago_id": "PAG-20260306-007",
+    "referencia": "P26-0533",
+    "monto_mxn": 6433.37,
+    "recibido": "2026-03-06T11:03:25"
+   },
+   {
+    "pago_id": "PAG-20260306-008",
+    "referencia": "P26-1114",
+    "monto_mxn": 13702.98,
+    "recibido": "2026-03-06T11:26:39"
+   },
+   {
+    "pago_id": "PAG-20260306-009",
+    "referencia": "P26-1112",
+    "monto_mxn": 28639.44,
+    "recibido": "2026-03-06T12:19:05"
+   },
+   {
+    "pago_id": "PAG-20260306-010",
+    "referencia": "P26-1118",
+    "monto_mxn": 9010.86,
+    "recibido": "2026-03-06T13:31:33"
+   },
+   {
+    "pago_id": "PAG-20260306-011",
+    "referencia": "P26-1131",
+    "monto_mxn": 10382.96,
+    "recibido": "2026-03-06T14:51:46"
+   },
+   {
+    "pago_id": "PAG-20260306-012",
+    "referencia": "P26-1129",
+    "monto_mxn": 23561.1,
+    "recibido": "2026-03-06T15:23:28"
+   },
+   {
+    "pago_id": "PAG-20260306-013",
+    "referencia": "P26-1125",
+    "monto_mxn": 28832.77,
+    "recibido": "2026-03-06T15:30:19"
+   },
+   {
+    "pago_id": "PAG-20260306-014",
+    "referencia": "P26-1134",
+    "monto_mxn": 25356.6,
+    "recibido": "2026-03-06T15:46:32"
+   },
+   {
+    "pago_id": "PAG-20260306-015",
+    "referencia": "P26-1133",
+    "monto_mxn": 5392.98,
+    "recibido": "2026-03-06T15:56:52"
+   },
+   {
+    "pago_id": "PAG-20260306-016",
+    "referencia": "P26-1127",
+    "monto_mxn": 27526.21,
+    "recibido": "2026-03-06T16:43:19"
+   },
+   {
+    "pago_id": "PAG-20260306-017",
+    "referencia": "P26-1130",
+    "monto_mxn": 59817.8,
+    "recibido": "2026-03-06T17:09:44"
+   },
+   {
+    "pago_id": "PAG-20260306-018",
+    "referencia": "P26-1143",
+    "monto_mxn": 9350.95,
+    "recibido": "2026-03-06T17:53:09"
+   },
+   {
+    "pago_id": "PAG-20260306-019",
+    "referencia": "P26-0489",
+    "monto_mxn": 27759.22,
+    "recibido": "2026-03-06T18:06:50"
+   },
+   {
+    "pago_id": "PAG-20260306-020",
+    "referencia": "P26-1144",
+    "monto_mxn": 12462.23,
+    "recibido": "2026-03-06T18:40:47"
+   },
+   {
+    "pago_id": "PAG-20260306-021",
+    "referencia": "P26-1141",
+    "monto_mxn": 10176.67,
+    "recibido": "2026-03-06T19:05:33"
+   },
+   {
+    "pago_id": "PAG-20260306-022",
+    "referencia": "P26-1146",
+    "monto_mxn": 27233.8,
+    "recibido": "2026-03-06T19:05:56"
+   },
+   {
+    "pago_id": "PAG-20260306-023",
+    "referencia": "P26-1140",
+    "monto_mxn": 15426.41,
+    "recibido": "2026-03-06T19:06:51"
+   },
+   {
+    "pago_id": "PAG-20260306-024",
+    "referencia": "P26-0575",
+    "monto_mxn": 3898.06,
+    "recibido": "2026-03-06T19:37:55"
+   },
+   {
+    "pago_id": "PAG-20260306-025",
+    "referencia": "P26-1145",
+    "monto_mxn": 1845.85,
+    "recibido": "2026-03-06T19:53:52"
+   },
+   {
+    "pago_id": "PAG-20260306-026",
+    "referencia": "P26-1139",
+    "monto_mxn": 5129.64,
+    "recibido": "2026-03-06T20:00:08"
+   }
+  ],
+  "2026-03-07": [
+   {
+    "pago_id": "PAG-20260307-001",
+    "referencia": "P26-0528",
+    "monto_mxn": 25344.87,
+    "recibido": "2026-03-07T06:51:34"
+   },
+   {
+    "pago_id": "PAG-20260307-002",
+    "referencia": "P26-0577",
+    "monto_mxn": 15688.3,
+    "recibido": "2026-03-07T09:02:23"
+   },
+   {
+    "pago_id": "PAG-20260307-003",
+    "referencia": "P26-0538",
+    "monto_mxn": 11295.9,
+    "recibido": "2026-03-07T14:59:53"
+   },
+   {
+    "pago_id": "PAG-20260307-004",
+    "referencia": "P26-0545",
+    "monto_mxn": 4891.51,
+    "recibido": "2026-03-07T15:22:39"
+   }
+  ],
+  "2026-03-08": [
+   {
+    "pago_id": "PAG-20260308-001",
+    "referencia": "P26-0530",
+    "monto_mxn": 15976.75,
+    "recibido": "2026-03-08T03:21:19"
+   },
+   {
+    "pago_id": "PAG-20260308-002",
+    "referencia": "P26-0543",
+    "monto_mxn": 26383.93,
+    "recibido": "2026-03-08T03:35:47"
+   },
+   {
+    "pago_id": "PAG-20260308-003",
+    "referencia": "P26-0624",
+    "monto_mxn": 21397.02,
+    "recibido": "2026-03-08T17:10:47"
+   },
+   {
+    "pago_id": "PAG-20260308-004",
+    "referencia": "P26-0658",
+    "monto_mxn": 20101.66,
+    "recibido": "2026-03-08T20:13:59"
+   }
+  ],
+  "2026-03-09": [
+   {
+    "pago_id": "PAG-20260309-001",
+    "referencia": "P26-0509",
+    "monto_mxn": 20690.39,
+    "recibido": "2026-03-09T03:16:00"
+   },
+   {
+    "pago_id": "PAG-20260309-002",
+    "referencia": "P26-0593",
+    "monto_mxn": 47142.35,
+    "recibido": "2026-03-09T05:37:03"
+   },
+   {
+    "pago_id": "PAG-20260309-003",
+    "referencia": "P26-1149",
+    "monto_mxn": 39493.91,
+    "recibido": "2026-03-09T13:01:33"
+   },
+   {
+    "pago_id": "PAG-20260309-004",
+    "referencia": "P26-1147",
+    "monto_mxn": 37078.65,
+    "recibido": "2026-03-09T13:02:34"
+   },
+   {
+    "pago_id": "PAG-20260309-005",
+    "referencia": "P26-1156",
+    "monto_mxn": 13761.66,
+    "recibido": "2026-03-09T13:32:51"
+   },
+   {
+    "pago_id": "PAG-20260309-006",
+    "referencia": "P26-1160",
+    "monto_mxn": 33105.98,
+    "recibido": "2026-03-09T13:44:13"
+   },
+   {
+    "pago_id": "PAG-20260309-007",
+    "referencia": "P26-1150",
+    "monto_mxn": 45152.0,
+    "recibido": "2026-03-09T13:47:27"
+   },
+   {
+    "pago_id": "PAG-20260309-008",
+    "referencia": "P26-0684",
+    "monto_mxn": 14552.11,
+    "recibido": "2026-03-09T13:51:29"
+   },
+   {
+    "pago_id": "PAG-20260309-009",
+    "referencia": "P26-1152",
+    "monto_mxn": 27367.24,
+    "recibido": "2026-03-09T13:59:29"
+   },
+   {
+    "pago_id": "PAG-20260309-010",
+    "referencia": "P26-1151",
+    "monto_mxn": 13207.45,
+    "recibido": "2026-03-09T13:59:47"
+   },
+   {
+    "pago_id": "PAG-20260309-011",
+    "referencia": "P26-1155",
+    "monto_mxn": 2668.36,
+    "recibido": "2026-03-09T14:06:51"
+   },
+   {
+    "pago_id": "PAG-20260309-012",
+    "referencia": "P26-1166",
+    "monto_mxn": 5492.35,
+    "recibido": "2026-03-09T14:45:37"
+   },
+   {
+    "pago_id": "PAG-20260309-013",
+    "referencia": "P26-1165",
+    "monto_mxn": 22752.5,
+    "recibido": "2026-03-09T14:58:49"
+   },
+   {
+    "pago_id": "PAG-20260309-014",
+    "referencia": "P26-1168",
+    "monto_mxn": 30233.76,
+    "recibido": "2026-03-09T15:49:15"
+   },
+   {
+    "pago_id": "PAG-20260309-015",
+    "referencia": "P26-1163",
+    "monto_mxn": 26726.07,
+    "recibido": "2026-03-09T16:01:11"
+   },
+   {
+    "pago_id": "PAG-20260309-016",
+    "referencia": "P26-0595",
+    "monto_mxn": 11897.6,
+    "recibido": "2026-03-09T16:39:24"
+   },
+   {
+    "pago_id": "PAG-20260309-017",
+    "referencia": "P26-1164",
+    "monto_mxn": 10866.74,
+    "recibido": "2026-03-09T16:39:48"
+   },
+   {
+    "pago_id": "PAG-20260309-018",
+    "referencia": "P26-1162",
+    "monto_mxn": 17972.1,
+    "recibido": "2026-03-09T17:04:26"
+   },
+   {
+    "pago_id": "PAG-20260309-019",
+    "referencia": "P26-1176",
+    "monto_mxn": 18115.11,
+    "recibido": "2026-03-09T17:39:32"
+   },
+   {
+    "pago_id": "PAG-20260309-020",
+    "referencia": "P26-1172",
+    "monto_mxn": 7762.9,
+    "recibido": "2026-03-09T17:54:46"
+   },
+   {
+    "pago_id": "PAG-20260309-021",
+    "referencia": "P26-1169",
+    "monto_mxn": 39074.26,
+    "recibido": "2026-03-09T18:45:35"
+   },
+   {
+    "pago_id": "PAG-20260309-022",
+    "referencia": "P26-1170",
+    "monto_mxn": 22092.82,
+    "recibido": "2026-03-09T18:55:36"
+   },
+   {
+    "pago_id": "PAG-20260309-023",
+    "referencia": "P26-1179",
+    "monto_mxn": 10695.79,
+    "recibido": "2026-03-09T19:02:26"
+   },
+   {
+    "pago_id": "PAG-20260309-024",
+    "referencia": "P26-1175",
+    "monto_mxn": 10780.98,
+    "recibido": "2026-03-09T19:05:39"
+   },
+   {
+    "pago_id": "PAG-20260309-025",
+    "referencia": "P26-1177",
+    "monto_mxn": 13489.87,
+    "recibido": "2026-03-09T19:06:37"
+   },
+   {
+    "pago_id": "PAG-20260309-026",
+    "referencia": "P26-1172",
+    "monto_mxn": 7762.9,
+    "recibido": "2026-03-09T19:10:49"
+   },
+   {
+    "pago_id": "PAG-20260309-027",
+    "referencia": "P26-1178",
+    "monto_mxn": 22945.44,
+    "recibido": "2026-03-09T19:38:37"
+   },
+   {
+    "pago_id": "PAG-20260309-028",
+    "referencia": "P26-0643",
+    "monto_mxn": 22912.1,
+    "recibido": "2026-03-09T21:09:01"
+   }
+  ],
+  "2026-03-10": [
+   {
+    "pago_id": "PAG-20260310-001",
+    "referencia": "P26-0532",
+    "monto_mxn": 4673.56,
+    "recibido": "2026-03-10T00:49:07"
+   },
+   {
+    "pago_id": "PAG-20260310-002",
+    "referencia": "P26-0557",
+    "monto_mxn": 27006.91,
+    "recibido": "2026-03-10T01:05:57"
+   },
+   {
+    "pago_id": "PAG-20260310-003",
+    "referencia": "P26-0582",
+    "monto_mxn": 16958.63,
+    "recibido": "2026-03-10T04:38:32"
+   },
+   {
+    "pago_id": "PAG-20260310-004",
+    "referencia": "P26-0636",
+    "monto_mxn": 2682.46,
+    "recibido": "2026-03-10T07:41:00"
+   },
+   {
+    "pago_id": "PAG-20260310-005",
+    "referencia": "P26-1185",
+    "monto_mxn": 12411.26,
+    "recibido": "2026-03-10T11:52:50"
+   },
+   {
+    "pago_id": "PAG-20260310-006",
+    "referencia": "P26-1182",
+    "monto_mxn": 20729.03,
+    "recibido": "2026-03-10T11:55:28"
+   },
+   {
+    "pago_id": "PAG-20260310-007",
+    "referencia": "P26-1188",
+    "monto_mxn": 13628.86,
+    "recibido": "2026-03-10T12:35:39"
+   },
+   {
+    "pago_id": "PAG-20260310-008",
+    "referencia": "P26-1196",
+    "monto_mxn": 27522.04,
+    "recibido": "2026-03-10T13:20:40"
+   },
+   {
+    "pago_id": "PAG-20260310-009",
+    "referencia": "P26-1181",
+    "monto_mxn": 28625.82,
+    "recibido": "2026-03-10T13:27:45"
+   },
+   {
+    "pago_id": "PAG-20260310-010",
+    "referencia": "P26-1183",
+    "monto_mxn": 43759.43,
+    "recibido": "2026-03-10T13:39:37"
+   },
+   {
+    "pago_id": "PAG-20260310-011",
+    "referencia": "P26-1192",
+    "monto_mxn": 35806.41,
+    "recibido": "2026-03-10T13:57:04"
+   },
+   {
+    "pago_id": "PAG-20260310-012",
+    "referencia": "P26-1186",
+    "monto_mxn": 35602.7,
+    "recibido": "2026-03-10T14:00:48"
+   },
+   {
+    "pago_id": "PAG-20260310-013",
+    "referencia": "P26-1197",
+    "monto_mxn": 19066.4,
+    "recibido": "2026-03-10T14:02:58"
+   },
+   {
+    "pago_id": "PAG-20260310-014",
+    "referencia": "P26-1193",
+    "monto_mxn": 16440.54,
+    "recibido": "2026-03-10T14:27:17"
+   },
+   {
+    "pago_id": "PAG-20260310-015",
+    "referencia": "P26-1194",
+    "monto_mxn": 4391.85,
+    "recibido": "2026-03-10T14:30:42"
+   },
+   {
+    "pago_id": "PAG-20260310-016",
+    "referencia": "P26-1198",
+    "monto_mxn": 35071.23,
+    "recibido": "2026-03-10T15:43:50"
+   },
+   {
+    "pago_id": "PAG-20260310-017",
+    "referencia": "P26-0562",
+    "monto_mxn": 7099.24,
+    "recibido": "2026-03-10T15:47:09"
+   },
+   {
+    "pago_id": "PAG-20260310-018",
+    "referencia": "P26-1195",
+    "monto_mxn": 31149.31,
+    "recibido": "2026-03-10T16:19:14"
+   },
+   {
+    "pago_id": "PAG-20260310-019",
+    "referencia": "P26-1199",
+    "monto_mxn": 23251.09,
+    "recibido": "2026-03-10T16:50:54"
+   },
+   {
+    "pago_id": "PAG-20260310-020",
+    "referencia": "P26-1209",
+    "monto_mxn": 5117.2,
+    "recibido": "2026-03-10T18:46:47"
+   },
+   {
+    "pago_id": "PAG-20260310-021",
+    "referencia": "P26-1201",
+    "monto_mxn": 37588.82,
+    "recibido": "2026-03-10T18:58:51"
+   },
+   {
+    "pago_id": "PAG-20260310-022",
+    "referencia": "P26-1202",
+    "monto_mxn": 14298.52,
+    "recibido": "2026-03-10T19:04:43"
+   },
+   {
+    "pago_id": "PAG-20260310-023",
+    "referencia": "P26-1203",
+    "monto_mxn": 9743.34,
+    "recibido": "2026-03-10T19:46:24"
+   },
+   {
+    "pago_id": "PAG-20260310-024",
+    "referencia": "P26-1207",
+    "monto_mxn": 31799.65,
+    "recibido": "2026-03-10T20:07:25"
+   },
+   {
+    "pago_id": "PAG-20260310-025",
+    "referencia": "P26-1206",
+    "monto_mxn": 70102.74,
+    "recibido": "2026-03-10T20:30:10"
+   }
+  ],
+  "2026-03-11": [
+   {
+    "pago_id": "PAG-20260311-001",
+    "referencia": "P26-0506",
+    "monto_mxn": 15348.95,
+    "recibido": "2026-03-11T00:31:04"
+   },
+   {
+    "pago_id": "PAG-20260311-002",
+    "referencia": "P26-0738",
+    "monto_mxn": 3373.17,
+    "recibido": "2026-03-11T01:58:53"
+   },
+   {
+    "pago_id": "PAG-20260311-003",
+    "referencia": "P26-0705",
+    "monto_mxn": 3125.42,
+    "recibido": "2026-03-11T02:57:56"
+   },
+   {
+    "pago_id": "PAG-20260311-004",
+    "referencia": "P26-1211",
+    "monto_mxn": 65522.14,
+    "recibido": "2026-03-11T09:19:55"
+   },
+   {
+    "pago_id": "PAG-20260311-005",
+    "referencia": "P26-0688",
+    "monto_mxn": 31336.89,
+    "recibido": "2026-03-11T09:22:48"
+   },
+   {
+    "pago_id": "PAG-20260311-006",
+    "referencia": "P26-0721",
+    "monto_mxn": 8678.86,
+    "recibido": "2026-03-11T09:26:00"
+   },
+   {
+    "pago_id": "PAG-20260311-007",
+    "referencia": "P26-0510",
+    "monto_mxn": 4632.64,
+    "recibido": "2026-03-11T10:29:00"
+   },
+   {
+    "pago_id": "PAG-20260311-008",
+    "referencia": "P26-1221",
+    "monto_mxn": 7170.09,
+    "recibido": "2026-03-11T11:29:58"
+   },
+   {
+    "pago_id": "PAG-20260311-009",
+    "referencia": "P26-1214",
+    "monto_mxn": 4316.46,
+    "recibido": "2026-03-11T11:32:05"
+   },
+   {
+    "pago_id": "PAG-20260311-010",
+    "referencia": "P26-1217",
+    "monto_mxn": 33803.74,
+    "recibido": "2026-03-11T11:42:10"
+   },
+   {
+    "pago_id": "PAG-20260311-011",
+    "referencia": "P26-1216",
+    "monto_mxn": 16878.99,
+    "recibido": "2026-03-11T12:04:59"
+   },
+   {
+    "pago_id": "PAG-20260311-012",
+    "referencia": "P26-1224",
+    "monto_mxn": 22610.59,
+    "recibido": "2026-03-11T12:37:26"
+   },
+   {
+    "pago_id": "PAG-20260311-013",
+    "referencia": "P26-1213",
+    "monto_mxn": 35471.43,
+    "recibido": "2026-03-11T12:46:35"
+   },
+   {
+    "pago_id": "PAG-20260311-014",
+    "referencia": "P26-1223",
+    "monto_mxn": 18003.0,
+    "recibido": "2026-03-11T12:46:39"
+   },
+   {
+    "pago_id": "PAG-20260311-015",
+    "referencia": "P26-1219",
+    "monto_mxn": 20425.47,
+    "recibido": "2026-03-11T12:48:49"
+   },
+   {
+    "pago_id": "PAG-20260311-016",
+    "referencia": "P26-1215",
+    "monto_mxn": 24409.26,
+    "recibido": "2026-03-11T13:06:18"
+   },
+   {
+    "pago_id": "PAG-20260311-017",
+    "referencia": "P26-1220",
+    "monto_mxn": 28530.12,
+    "recibido": "2026-03-11T13:07:18"
+   },
+   {
+    "pago_id": "PAG-20260311-018",
+    "referencia": "P26-1222",
+    "monto_mxn": 8735.64,
+    "recibido": "2026-03-11T13:17:17"
+   },
+   {
+    "pago_id": "PAG-20260311-019",
+    "referencia": "P26-0756",
+    "monto_mxn": 4139.84,
+    "recibido": "2026-03-11T14:05:12"
+   },
+   {
+    "pago_id": "PAG-20260311-020",
+    "referencia": "P26-1225",
+    "monto_mxn": 40193.33,
+    "recibido": "2026-03-11T14:09:50"
+   },
+   {
+    "pago_id": "PAG-20260311-021",
+    "referencia": "P26-0544",
+    "monto_mxn": 26246.47,
+    "recibido": "2026-03-11T16:10:39"
+   },
+   {
+    "pago_id": "PAG-20260311-022",
+    "referencia": "P26-1227",
+    "monto_mxn": 7999.31,
+    "recibido": "2026-03-11T16:17:21"
+   },
+   {
+    "pago_id": "PAG-20260311-023",
+    "referencia": "P26-1230",
+    "monto_mxn": 9942.37,
+    "recibido": "2026-03-11T17:10:51"
+   },
+   {
+    "pago_id": "PAG-20260311-024",
+    "referencia": "P26-1235",
+    "monto_mxn": 3001.11,
+    "recibido": "2026-03-11T17:52:33"
+   },
+   {
+    "pago_id": "PAG-20260311-025",
+    "referencia": "P26-1232",
+    "monto_mxn": 11851.91,
+    "recibido": "2026-03-11T18:20:08"
+   },
+   {
+    "pago_id": "PAG-20260311-026",
+    "referencia": "P26-1239",
+    "monto_mxn": 22638.29,
+    "recibido": "2026-03-11T18:53:35"
+   },
+   {
+    "pago_id": "PAG-20260311-027",
+    "referencia": "P26-0678",
+    "monto_mxn": 14027.81,
+    "recibido": "2026-03-11T19:17:27"
+   },
+   {
+    "pago_id": "PAG-20260311-028",
+    "referencia": "P26-1229",
+    "monto_mxn": 14603.6,
+    "recibido": "2026-03-11T19:37:47"
+   },
+   {
+    "pago_id": "PAG-20260311-029",
+    "referencia": "P26-1238",
+    "monto_mxn": 19408.28,
+    "recibido": "2026-03-11T19:40:40"
+   },
+   {
+    "pago_id": "PAG-20260311-030",
+    "referencia": "P26-0716",
+    "monto_mxn": 56229.33,
+    "recibido": "2026-03-11T22:19:13"
+   }
+  ],
+  "2026-03-12": [
+   {
+    "pago_id": "PAG-20260312-001",
+    "referencia": "P26-0819",
+    "monto_mxn": 27756.39,
+    "recibido": "2026-03-12T00:16:53"
+   },
+   {
+    "pago_id": "PAG-20260312-002",
+    "referencia": "P26-0661",
+    "monto_mxn": 14191.3,
+    "recibido": "2026-03-12T03:47:26"
+   },
+   {
+    "pago_id": "PAG-20260312-003",
+    "referencia": "P26-0599",
+    "monto_mxn": 66326.25,
+    "recibido": "2026-03-12T05:51:03"
+   },
+   {
+    "pago_id": "PAG-20260312-004",
+    "referencia": "P26-0618",
+    "monto_mxn": 9480.58,
+    "recibido": "2026-03-12T08:23:08"
+   },
+   {
+    "pago_id": "PAG-20260312-005",
+    "referencia": "P26-0739",
+    "monto_mxn": 20458.84,
+    "recibido": "2026-03-12T13:31:03"
+   },
+   {
+    "pago_id": "PAG-20260312-006",
+    "referencia": "P26-1241",
+    "monto_mxn": 41802.01,
+    "recibido": "2026-03-12T13:36:38"
+   },
+   {
+    "pago_id": "PAG-20260312-007",
+    "referencia": "P26-1240",
+    "monto_mxn": 20247.0,
+    "recibido": "2026-03-12T14:34:21"
+   },
+   {
+    "pago_id": "PAG-20260312-008",
+    "referencia": "P26-1244",
+    "monto_mxn": 39906.38,
+    "recibido": "2026-03-12T15:17:39"
+   },
+   {
+    "pago_id": "PAG-20260312-009",
+    "referencia": "P26-0665",
+    "monto_mxn": 44843.03,
+    "recibido": "2026-03-12T15:27:39"
+   },
+   {
+    "pago_id": "PAG-20260312-010",
+    "referencia": "P26-0647",
+    "monto_mxn": 19704.06,
+    "recibido": "2026-03-12T15:56:48"
+   },
+   {
+    "pago_id": "PAG-20260312-011",
+    "referencia": "P26-1251",
+    "monto_mxn": 15100.04,
+    "recibido": "2026-03-12T17:12:40"
+   },
+   {
+    "pago_id": "PAG-20260312-012",
+    "referencia": "P26-0740",
+    "monto_mxn": 12281.92,
+    "recibido": "2026-03-12T17:32:11"
+   },
+   {
+    "pago_id": "PAG-20260312-013",
+    "referencia": "P26-0520",
+    "monto_mxn": 48554.16,
+    "recibido": "2026-03-12T18:02:40"
+   },
+   {
+    "pago_id": "PAG-20260312-014",
+    "referencia": "P26-1254",
+    "monto_mxn": 131004.94,
+    "recibido": "2026-03-12T18:07:32"
+   },
+   {
+    "pago_id": "PAG-20260312-015",
+    "referencia": "P26-1252",
+    "monto_mxn": 15943.04,
+    "recibido": "2026-03-12T19:00:35"
+   },
+   {
+    "pago_id": "PAG-20260312-016",
+    "referencia": "P26-1250",
+    "monto_mxn": 52072.8,
+    "recibido": "2026-03-12T19:18:05"
+   },
+   {
+    "pago_id": "PAG-20260312-017",
+    "referencia": "P26-1255",
+    "monto_mxn": 27479.34,
+    "recibido": "2026-03-12T20:39:31"
+   },
+   {
+    "pago_id": "PAG-20260312-018",
+    "referencia": "P26-0558",
+    "monto_mxn": 34570.72,
+    "recibido": "2026-03-12T21:03:15"
+   },
+   {
+    "pago_id": "PAG-20260312-019",
+    "referencia": "P26-0814",
+    "monto_mxn": 15329.59,
+    "recibido": "2026-03-12T21:07:36"
+   },
+   {
+    "pago_id": "PAG-20260312-020",
+    "referencia": "P26-0709",
+    "monto_mxn": 6750.21,
+    "recibido": "2026-03-12T21:51:23"
+   },
+   {
+    "pago_id": "PAG-20260312-021",
+    "referencia": "P26-0686",
+    "monto_mxn": 13158.23,
+    "recibido": "2026-03-12T23:13:03"
+   }
+  ],
+  "2026-03-13": [
+   {
+    "pago_id": "PAG-20260313-001",
+    "referencia": "P26-0673",
+    "monto_mxn": 15872.62,
+    "recibido": "2026-03-13T11:41:07"
+   },
+   {
+    "pago_id": "PAG-20260313-002",
+    "referencia": "P26-1262",
+    "monto_mxn": 8936.53,
+    "recibido": "2026-03-13T12:36:03"
+   },
+   {
+    "pago_id": "PAG-20260313-003",
+    "referencia": "P26-1260",
+    "monto_mxn": 63269.64,
+    "recibido": "2026-03-13T13:14:50"
+   },
+   {
+    "pago_id": "PAG-20260313-004",
+    "referencia": "P26-0777",
+    "monto_mxn": 69885.52,
+    "recibido": "2026-03-13T13:24:39"
+   },
+   {
+    "pago_id": "PAG-20260313-005",
+    "referencia": "P26-1267",
+    "monto_mxn": 46415.39,
+    "recibido": "2026-03-13T13:58:48"
+   },
+   {
+    "pago_id": "PAG-20260313-006",
+    "referencia": "P26-0614",
+    "monto_mxn": 26524.85,
+    "recibido": "2026-03-13T14:39:06"
+   },
+   {
+    "pago_id": "PAG-20260313-007",
+    "referencia": "P26-0662",
+    "monto_mxn": 34191.78,
+    "recibido": "2026-03-13T14:53:32"
+   },
+   {
+    "pago_id": "PAG-20260313-008",
+    "referencia": "P26-1264",
+    "monto_mxn": 22548.44,
+    "recibido": "2026-03-13T15:34:34"
+   },
+   {
+    "pago_id": "PAG-20260313-009",
+    "referencia": "P26-1269",
+    "monto_mxn": 27670.43,
+    "recibido": "2026-03-13T16:09:35"
+   },
+   {
+    "pago_id": "PAG-20260313-010",
+    "referencia": "P26-1271",
+    "monto_mxn": 12467.95,
+    "recibido": "2026-03-13T17:42:38"
+   },
+   {
+    "pago_id": "PAG-20260313-011",
+    "referencia": "P26-0591",
+    "monto_mxn": 62529.83,
+    "recibido": "2026-03-13T19:59:46"
+   }
+  ],
+  "2026-03-14": [
+   {
+    "pago_id": "PAG-20260314-001",
+    "referencia": "P26-0525",
+    "monto_mxn": 5602.33,
+    "recibido": "2026-03-14T01:01:00"
+   },
+   {
+    "pago_id": "PAG-20260314-002",
+    "referencia": "P26-0865",
+    "monto_mxn": 3429.98,
+    "recibido": "2026-03-14T07:20:29"
+   },
+   {
+    "pago_id": "PAG-20260314-003",
+    "referencia": "P26-0648",
+    "monto_mxn": 21649.98,
+    "recibido": "2026-03-14T11:24:20"
+   },
+   {
+    "pago_id": "PAG-20260314-004",
+    "referencia": "P26-0742",
+    "monto_mxn": 23921.28,
+    "recibido": "2026-03-14T12:32:47"
+   },
+   {
+    "pago_id": "PAG-20260314-005",
+    "referencia": "P26-0773",
+    "monto_mxn": 39789.68,
+    "recibido": "2026-03-14T14:04:33"
+   },
+   {
+    "pago_id": "PAG-20260314-006",
+    "referencia": "P26-0768",
+    "monto_mxn": 4189.33,
+    "recibido": "2026-03-14T14:50:12"
+   },
+   {
+    "pago_id": "PAG-20260314-007",
+    "referencia": "P26-0674",
+    "monto_mxn": 15155.38,
+    "recibido": "2026-03-14T23:25:01"
+   }
+  ],
+  "2026-03-15": [
+   {
+    "pago_id": "PAG-20260315-001",
+    "referencia": "P26-0690",
+    "monto_mxn": 27099.82,
+    "recibido": "2026-03-15T01:30:43"
+   },
+   {
+    "pago_id": "PAG-20260315-002",
+    "referencia": "P26-0592",
+    "monto_mxn": 13231.13,
+    "recibido": "2026-03-15T01:32:19"
+   },
+   {
+    "pago_id": "PAG-20260315-003",
+    "referencia": "P26-0638",
+    "monto_mxn": 15848.96,
+    "recibido": "2026-03-15T07:39:41"
+   },
+   {
+    "pago_id": "PAG-20260315-004",
+    "referencia": "P26-0786",
+    "monto_mxn": 43121.93,
+    "recibido": "2026-03-15T16:15:08"
+   },
+   {
+    "pago_id": "PAG-20260315-005",
+    "referencia": "P26-0724",
+    "monto_mxn": 12561.44,
+    "recibido": "2026-03-15T18:12:36"
+   },
+   {
+    "pago_id": "PAG-20260315-006",
+    "referencia": "P26-0744",
+    "monto_mxn": 29913.67,
+    "recibido": "2026-03-15T20:55:14"
+   },
+   {
+    "pago_id": "PAG-20260315-007",
+    "referencia": "P26-0605",
+    "monto_mxn": 7165.75,
+    "recibido": "2026-03-15T23:00:43"
+   }
+  ],
+  "2026-03-16": [
+   {
+    "pago_id": "PAG-20260316-001",
+    "referencia": "P26-0641",
+    "monto_mxn": 51273.61,
+    "recibido": "2026-03-16T01:15:40"
+   },
+   {
+    "pago_id": "PAG-20260316-002",
+    "referencia": "P26-0800",
+    "monto_mxn": 10096.17,
+    "recibido": "2026-03-16T02:49:00"
+   },
+   {
+    "pago_id": "PAG-20260316-003",
+    "referencia": "P26-0766",
+    "monto_mxn": 56445.51,
+    "recibido": "2026-03-16T07:20:22"
+   },
+   {
+    "pago_id": "PAG-20260316-004",
+    "referencia": "P26-0826",
+    "monto_mxn": 6011.92,
+    "recibido": "2026-03-16T12:52:11"
+   },
+   {
+    "pago_id": "PAG-20260316-005",
+    "referencia": "P26-0825",
+    "monto_mxn": 13437.02,
+    "recibido": "2026-03-16T18:06:03"
+   },
+   {
+    "pago_id": "PAG-20260316-006",
+    "referencia": "P26-0529",
+    "monto_mxn": 14046.22,
+    "recibido": "2026-03-16T18:28:22"
+   }
+  ],
+  "2026-03-17": [
+   {
+    "pago_id": "PAG-20260317-001",
+    "referencia": "P26-0775",
+    "monto_mxn": 4676.49,
+    "recibido": "2026-03-17T01:34:11"
+   },
+   {
+    "pago_id": "PAG-20260317-002",
+    "referencia": "P26-1277",
+    "monto_mxn": 6947.84,
+    "recibido": "2026-03-17T13:08:09"
+   },
+   {
+    "pago_id": "PAG-20260317-003",
+    "referencia": "P26-1278",
+    "monto_mxn": 38313.45,
+    "recibido": "2026-03-17T13:51:01"
+   },
+   {
+    "pago_id": "PAG-20260317-004",
+    "referencia": "P26-0820",
+    "monto_mxn": 5822.76,
+    "recibido": "2026-03-17T13:58:28"
+   },
+   {
+    "pago_id": "PAG-20260317-005",
+    "referencia": "P26-1275",
+    "monto_mxn": 19849.16,
+    "recibido": "2026-03-17T14:37:35"
+   },
+   {
+    "pago_id": "PAG-20260317-006",
+    "referencia": "P26-1287",
+    "monto_mxn": 16056.61,
+    "recibido": "2026-03-17T14:44:55"
+   },
+   {
+    "pago_id": "PAG-20260317-007",
+    "referencia": "P26-1276",
+    "monto_mxn": 50830.77,
+    "recibido": "2026-03-17T14:58:27"
+   },
+   {
+    "pago_id": "PAG-20260317-008",
+    "referencia": "P26-0683",
+    "monto_mxn": 5348.92,
+    "recibido": "2026-03-17T16:21:20"
+   },
+   {
+    "pago_id": "PAG-20260317-009",
+    "referencia": "P26-1288",
+    "monto_mxn": 31863.61,
+    "recibido": "2026-03-17T16:35:01"
+   },
+   {
+    "pago_id": "PAG-20260317-010",
+    "referencia": "P26-1285",
+    "monto_mxn": 51527.74,
+    "recibido": "2026-03-17T17:00:38"
+   },
+   {
+    "pago_id": "PAG-20260317-011",
+    "referencia": "P26-1286",
+    "monto_mxn": 13021.56,
+    "recibido": "2026-03-17T17:08:55"
+   },
+   {
+    "pago_id": "PAG-20260317-012",
+    "referencia": "P26-1294",
+    "monto_mxn": 16214.14,
+    "recibido": "2026-03-17T17:49:00"
+   },
+   {
+    "pago_id": "PAG-20260317-013",
+    "referencia": "P26-1291",
+    "monto_mxn": 145016.48,
+    "recibido": "2026-03-17T18:04:00"
+   },
+   {
+    "pago_id": "PAG-20260317-014",
+    "referencia": "P26-1295",
+    "monto_mxn": 51441.31,
+    "recibido": "2026-03-17T18:40:51"
+   },
+   {
+    "pago_id": "PAG-20260317-015",
+    "referencia": "P26-1296",
+    "monto_mxn": 16869.59,
+    "recibido": "2026-03-17T19:43:55"
+   },
+   {
+    "pago_id": "PAG-20260317-016",
+    "referencia": "P26-0866",
+    "monto_mxn": 7706.18,
+    "recibido": "2026-03-17T21:23:16"
+   },
+   {
+    "pago_id": "PAG-20260317-017",
+    "referencia": "P26-0827",
+    "monto_mxn": 28831.0,
+    "recibido": "2026-03-17T23:31:13"
+   }
+  ],
+  "2026-03-18": [
+   {
+    "pago_id": "PAG-20260318-001",
+    "referencia": "P26-0801",
+    "monto_mxn": 26304.62,
+    "recibido": "2026-03-18T00:28:27"
+   },
+   {
+    "pago_id": "PAG-20260318-002",
+    "referencia": "P26-0755",
+    "monto_mxn": 14130.79,
+    "recibido": "2026-03-18T01:03:33"
+   },
+   {
+    "pago_id": "PAG-20260318-003",
+    "referencia": "P26-0836",
+    "monto_mxn": 14540.66,
+    "recibido": "2026-03-18T02:46:43"
+   },
+   {
+    "pago_id": "PAG-20260318-004",
+    "referencia": "P26-0856",
+    "monto_mxn": 22883.6,
+    "recibido": "2026-03-18T03:40:27"
+   },
+   {
+    "pago_id": "PAG-20260318-005",
+    "referencia": "P26-0822",
+    "monto_mxn": 29853.8,
+    "recibido": "2026-03-18T05:41:22"
+   },
+   {
+    "pago_id": "PAG-20260318-006",
+    "referencia": "P26-1298",
+    "monto_mxn": 11935.16,
+    "recibido": "2026-03-18T11:28:29"
+   },
+   {
+    "pago_id": "PAG-20260318-007",
+    "referencia": "P26-1299",
+    "monto_mxn": 14551.84,
+    "recibido": "2026-03-18T11:33:39"
+   },
+   {
+    "pago_id": "PAG-20260318-008",
+    "referencia": "P26-1306",
+    "monto_mxn": 12086.19,
+    "recibido": "2026-03-18T12:33:07"
+   },
+   {
+    "pago_id": "PAG-20260318-009",
+    "referencia": "P26-1305",
+    "monto_mxn": 22343.68,
+    "recibido": "2026-03-18T12:50:36"
+   },
+   {
+    "pago_id": "PAG-20260318-010",
+    "referencia": "P26-1301",
+    "monto_mxn": 22050.73,
+    "recibido": "2026-03-18T13:31:13"
+   },
+   {
+    "pago_id": "PAG-20260318-011",
+    "referencia": "P26-1302",
+    "monto_mxn": 8906.67,
+    "recibido": "2026-03-18T13:48:18"
+   },
+   {
+    "pago_id": "PAG-20260318-012",
+    "referencia": "P26-0708",
+    "monto_mxn": 44480.26,
+    "recibido": "2026-03-18T14:34:09"
+   },
+   {
+    "pago_id": "PAG-20260318-013",
+    "referencia": "P26-1308",
+    "monto_mxn": 29061.98,
+    "recibido": "2026-03-18T15:44:08"
+   },
+   {
+    "pago_id": "PAG-20260318-014",
+    "referencia": "P26-1311",
+    "monto_mxn": 26342.97,
+    "recibido": "2026-03-18T16:16:01"
+   },
+   {
+    "pago_id": "PAG-20260318-015",
+    "referencia": "P26-1314",
+    "monto_mxn": 7826.48,
+    "recibido": "2026-03-18T16:16:39"
+   },
+   {
+    "pago_id": "PAG-20260318-016",
+    "referencia": "P26-1318",
+    "monto_mxn": 61816.59,
+    "recibido": "2026-03-18T16:50:53"
+   },
+   {
+    "pago_id": "PAG-20260318-017",
+    "referencia": "P26-1316",
+    "monto_mxn": 8315.61,
+    "recibido": "2026-03-18T17:35:15"
+   },
+   {
+    "pago_id": "PAG-20260318-018",
+    "referencia": "P26-1313",
+    "monto_mxn": 6117.63,
+    "recibido": "2026-03-18T17:36:29"
+   },
+   {
+    "pago_id": "PAG-20260318-019",
+    "referencia": "P26-1319",
+    "monto_mxn": 22173.38,
+    "recibido": "2026-03-18T18:56:09"
+   },
+   {
+    "pago_id": "PAG-20260318-020",
+    "referencia": "P26-0879",
+    "monto_mxn": 11774.55,
+    "recibido": "2026-03-18T22:06:21"
+   }
+  ],
+  "2026-03-19": [
+   {
+    "pago_id": "PAG-20260319-001",
+    "referencia": "P26-0729",
+    "monto_mxn": 34986.87,
+    "recibido": "2026-03-19T01:39:04"
+   },
+   {
+    "pago_id": "PAG-20260319-002",
+    "referencia": "P26-0734",
+    "monto_mxn": 26557.18,
+    "recibido": "2026-03-19T04:03:32"
+   },
+   {
+    "pago_id": "PAG-20260319-003",
+    "referencia": "P26-0730",
+    "monto_mxn": 13102.12,
+    "recibido": "2026-03-19T06:16:39"
+   },
+   {
+    "pago_id": "PAG-20260319-004",
+    "referencia": "P26-1322",
+    "monto_mxn": 6159.97,
+    "recibido": "2026-03-19T12:36:40"
+   },
+   {
+    "pago_id": "PAG-20260319-005",
+    "referencia": "P26-1330",
+    "monto_mxn": 73856.3,
+    "recibido": "2026-03-19T13:32:48"
+   },
+   {
+    "pago_id": "PAG-20260319-006",
+    "referencia": "P26-1326",
+    "monto_mxn": 10704.39,
+    "recibido": "2026-03-19T13:32:57"
+   },
+   {
+    "pago_id": "PAG-20260319-007",
+    "referencia": "P26-1329",
+    "monto_mxn": 11981.31,
+    "recibido": "2026-03-19T13:57:56"
+   },
+   {
+    "pago_id": "PAG-20260319-008",
+    "referencia": "P26-1333",
+    "monto_mxn": 36913.31,
+    "recibido": "2026-03-19T14:04:21"
+   },
+   {
+    "pago_id": "PAG-20260319-009",
+    "referencia": "P26-1328",
+    "monto_mxn": 20623.43,
+    "recibido": "2026-03-19T14:52:20"
+   },
+   {
+    "pago_id": "PAG-20260319-010",
+    "referencia": "P26-1332",
+    "monto_mxn": 7560.25,
+    "recibido": "2026-03-19T15:45:35"
+   },
+   {
+    "pago_id": "PAG-20260319-011",
+    "referencia": "P26-1327",
+    "monto_mxn": 47208.53,
+    "recibido": "2026-03-19T15:46:31"
+   },
+   {
+    "pago_id": "PAG-20260319-012",
+    "referencia": "P26-1335",
+    "monto_mxn": 2098.96,
+    "recibido": "2026-03-19T16:29:05"
+   },
+   {
+    "pago_id": "PAG-20260319-013",
+    "referencia": "P26-1338",
+    "monto_mxn": 45715.22,
+    "recibido": "2026-03-19T16:57:01"
+   },
+   {
+    "pago_id": "PAG-20260319-014",
+    "referencia": "P26-1344",
+    "monto_mxn": 44091.85,
+    "recibido": "2026-03-19T17:25:23"
+   },
+   {
+    "pago_id": "PAG-20260319-015",
+    "referencia": "P26-1339",
+    "monto_mxn": 12837.59,
+    "recibido": "2026-03-19T17:55:16"
+   },
+   {
+    "pago_id": "PAG-20260319-016",
+    "referencia": "P26-0653",
+    "monto_mxn": 8605.32,
+    "recibido": "2026-03-19T18:17:40"
+   },
+   {
+    "pago_id": "PAG-20260319-017",
+    "referencia": "P26-1334",
+    "monto_mxn": 14238.85,
+    "recibido": "2026-03-19T18:33:05"
+   },
+   {
+    "pago_id": "PAG-20260319-018",
+    "referencia": "P26-1337",
+    "monto_mxn": 4568.18,
+    "recibido": "2026-03-19T18:45:10"
+   },
+   {
+    "pago_id": "PAG-20260319-019",
+    "referencia": "P26-1342",
+    "monto_mxn": 67066.31,
+    "recibido": "2026-03-19T20:30:16"
+   },
+   {
+    "pago_id": "PAG-20260319-020",
+    "referencia": "P26-0943",
+    "monto_mxn": 24978.88,
+    "recibido": "2026-03-19T22:47:08"
+   }
+  ],
+  "2026-03-20": [
+   {
+    "pago_id": "PAG-20260320-001",
+    "referencia": "P26-0898",
+    "monto_mxn": 5143.34,
+    "recibido": "2026-03-20T00:10:30"
+   },
+   {
+    "pago_id": "PAG-20260320-002",
+    "referencia": "P26-0862",
+    "monto_mxn": 12205.15,
+    "recibido": "2026-03-20T01:48:51"
+   },
+   {
+    "pago_id": "PAG-20260320-003",
+    "referencia": "P26-0733",
+    "monto_mxn": 12496.07,
+    "recibido": "2026-03-20T04:50:13"
+   },
+   {
+    "pago_id": "PAG-20260320-004",
+    "referencia": "P26-0926",
+    "monto_mxn": 5713.14,
+    "recibido": "2026-03-20T08:28:30"
+   },
+   {
+    "pago_id": "PAG-20260320-005",
+    "referencia": "P26-1348",
+    "monto_mxn": 7940.12,
+    "recibido": "2026-03-20T11:30:01"
+   },
+   {
+    "pago_id": "PAG-20260320-006",
+    "referencia": "P26-1347",
+    "monto_mxn": 8853.85,
+    "recibido": "2026-03-20T11:39:27"
+   },
+   {
+    "pago_id": "PAG-20260320-007",
+    "referencia": "P26-1352",
+    "monto_mxn": 8171.68,
+    "recibido": "2026-03-20T13:11:13"
+   },
+   {
+    "pago_id": "PAG-20260320-008",
+    "referencia": "P26-0667",
+    "monto_mxn": 10740.45,
+    "recibido": "2026-03-20T13:30:44"
+   },
+   {
+    "pago_id": "PAG-20260320-009",
+    "referencia": "P26-1353",
+    "monto_mxn": 8532.43,
+    "recibido": "2026-03-20T14:21:10"
+   },
+   {
+    "pago_id": "PAG-20260320-010",
+    "referencia": "P26-1354",
+    "monto_mxn": 8611.55,
+    "recibido": "2026-03-20T14:54:24"
+   },
+   {
+    "pago_id": "PAG-20260320-011",
+    "referencia": "P26-1356",
+    "monto_mxn": 2994.42,
+    "recibido": "2026-03-20T16:29:24"
+   },
+   {
+    "pago_id": "PAG-20260320-012",
+    "referencia": "P26-1359",
+    "monto_mxn": 13097.6,
+    "recibido": "2026-03-20T18:36:29"
+   },
+   {
+    "pago_id": "PAG-20260320-013",
+    "referencia": "P26-1358",
+    "monto_mxn": 9591.34,
+    "recibido": "2026-03-20T18:54:18"
+   }
+  ],
+  "2026-03-21": [
+   {
+    "pago_id": "PAG-20260321-001",
+    "referencia": "P26-0844",
+    "monto_mxn": 21765.65,
+    "recibido": "2026-03-21T03:52:07"
+   },
+   {
+    "pago_id": "PAG-20260321-002",
+    "referencia": "P26-0771",
+    "monto_mxn": 31608.21,
+    "recibido": "2026-03-21T09:07:59"
+   },
+   {
+    "pago_id": "PAG-20260321-003",
+    "referencia": "P26-0778",
+    "monto_mxn": 11618.39,
+    "recibido": "2026-03-21T11:10:34"
+   },
+   {
+    "pago_id": "PAG-20260321-004",
+    "referencia": "P26-0932",
+    "monto_mxn": 25162.87,
+    "recibido": "2026-03-21T12:52:23"
+   },
+   {
+    "pago_id": "PAG-20260321-005",
+    "referencia": "P26-0804",
+    "monto_mxn": 8543.65,
+    "recibido": "2026-03-21T20:37:14"
+   },
+   {
+    "pago_id": "PAG-20260321-006",
+    "referencia": "P26-0741",
+    "monto_mxn": 9617.37,
+    "recibido": "2026-03-21T22:11:50"
+   },
+   {
+    "pago_id": "PAG-20260321-007",
+    "referencia": "P26-0682",
+    "monto_mxn": 18643.35,
+    "recibido": "2026-03-21T22:56:43"
+   }
+  ],
+  "2026-03-22": [
+   {
+    "pago_id": "PAG-20260322-001",
+    "referencia": "P26-0985",
+    "monto_mxn": 7204.44,
+    "recibido": "2026-03-22T01:06:03"
+   },
+   {
+    "pago_id": "PAG-20260322-002",
+    "referencia": "P26-0841",
+    "monto_mxn": 22400.87,
+    "recibido": "2026-03-22T04:15:06"
+   },
+   {
+    "pago_id": "PAG-20260322-003",
+    "referencia": "P26-0809",
+    "monto_mxn": 24004.47,
+    "recibido": "2026-03-22T09:12:27"
+   },
+   {
+    "pago_id": "PAG-20260322-004",
+    "referencia": "P26-0817",
+    "monto_mxn": 8048.36,
+    "recibido": "2026-03-22T11:08:21"
+   },
+   {
+    "pago_id": "PAG-20260322-005",
+    "referencia": "P26-0810",
+    "monto_mxn": 7963.22,
+    "recibido": "2026-03-22T13:54:54"
+   },
+   {
+    "pago_id": "PAG-20260322-006",
+    "referencia": "P26-0813",
+    "monto_mxn": 41807.18,
+    "recibido": "2026-03-22T14:36:39"
+   },
+   {
+    "pago_id": "PAG-20260322-007",
+    "referencia": "P26-0842",
+    "monto_mxn": 28299.88,
+    "recibido": "2026-03-22T23:32:49"
+   },
+   {
+    "pago_id": "PAG-20260322-008",
+    "referencia": "P26-0731",
+    "monto_mxn": 110635.15,
+    "recibido": "2026-03-22T23:55:04"
+   }
+  ],
+  "2026-03-23": [
+   {
+    "pago_id": "PAG-20260323-001",
+    "referencia": "P26-0791",
+    "monto_mxn": 5017.64,
+    "recibido": "2026-03-23T04:11:40"
+   },
+   {
+    "pago_id": "PAG-20260323-002",
+    "referencia": "P26-0877",
+    "monto_mxn": 22112.92,
+    "recibido": "2026-03-23T06:11:15"
+   },
+   {
+    "pago_id": "PAG-20260323-003",
+    "referencia": "P26-0874",
+    "monto_mxn": 22500.55,
+    "recibido": "2026-03-23T06:53:17"
+   },
+   {
+    "pago_id": "PAG-20260323-004",
+    "referencia": "P26-1362",
+    "monto_mxn": 9388.5,
+    "recibido": "2026-03-23T11:19:09"
+   },
+   {
+    "pago_id": "PAG-20260323-005",
+    "referencia": "P26-1367",
+    "monto_mxn": 57193.57,
+    "recibido": "2026-03-23T11:54:22"
+   },
+   {
+    "pago_id": "PAG-20260323-006",
+    "referencia": "P26-0751",
+    "monto_mxn": 49106.61,
+    "recibido": "2026-03-23T12:10:18"
+   },
+   {
+    "pago_id": "PAG-20260323-007",
+    "referencia": "P26-1365",
+    "monto_mxn": 10421.53,
+    "recibido": "2026-03-23T12:53:58"
+   },
+   {
+    "pago_id": "PAG-20260323-008",
+    "referencia": "P26-1373",
+    "monto_mxn": 38223.63,
+    "recibido": "2026-03-23T13:27:37"
+   },
+   {
+    "pago_id": "PAG-20260323-009",
+    "referencia": "P26-1379",
+    "monto_mxn": 78188.14,
+    "recibido": "2026-03-23T13:35:03"
+   },
+   {
+    "pago_id": "PAG-20260323-010",
+    "referencia": "P26-1364",
+    "monto_mxn": 9274.6,
+    "recibido": "2026-03-23T14:00:43"
+   },
+   {
+    "pago_id": "PAG-20260323-011",
+    "referencia": "P26-1372",
+    "monto_mxn": 7128.27,
+    "recibido": "2026-03-23T14:09:28"
+   },
+   {
+    "pago_id": "PAG-20260323-012",
+    "referencia": "P26-1369",
+    "monto_mxn": 48496.22,
+    "recibido": "2026-03-23T14:12:48"
+   },
+   {
+    "pago_id": "PAG-20260323-013",
+    "referencia": "P26-1385",
+    "monto_mxn": 6845.59,
+    "recibido": "2026-03-23T14:45:12"
+   },
+   {
+    "pago_id": "PAG-20260323-014",
+    "referencia": "P26-1375",
+    "monto_mxn": 11559.1,
+    "recibido": "2026-03-23T15:31:23"
+   },
+   {
+    "pago_id": "PAG-20260323-015",
+    "referencia": "P26-1386",
+    "monto_mxn": 14082.83,
+    "recibido": "2026-03-23T15:34:04"
+   },
+   {
+    "pago_id": "PAG-20260323-016",
+    "referencia": "P26-1378",
+    "monto_mxn": 44514.57,
+    "recibido": "2026-03-23T15:35:53"
+   },
+   {
+    "pago_id": "PAG-20260323-017",
+    "referencia": "P26-1382",
+    "monto_mxn": 33994.65,
+    "recibido": "2026-03-23T16:24:37"
+   },
+   {
+    "pago_id": "PAG-20260323-018",
+    "referencia": "P26-1383",
+    "monto_mxn": 18016.08,
+    "recibido": "2026-03-23T17:11:00"
+   },
+   {
+    "pago_id": "PAG-20260323-019",
+    "referencia": "P26-1384",
+    "monto_mxn": 25166.68,
+    "recibido": "2026-03-23T17:18:49"
+   },
+   {
+    "pago_id": "PAG-20260323-020",
+    "referencia": "P26-1389",
+    "monto_mxn": 16137.16,
+    "recibido": "2026-03-23T17:24:09"
+   },
+   {
+    "pago_id": "PAG-20260323-021",
+    "referencia": "P26-1391",
+    "monto_mxn": 47405.54,
+    "recibido": "2026-03-23T17:28:45"
+   },
+   {
+    "pago_id": "PAG-20260323-022",
+    "referencia": "P26-1388",
+    "monto_mxn": 30232.59,
+    "recibido": "2026-03-23T19:08:47"
+   },
+   {
+    "pago_id": "PAG-20260323-023",
+    "referencia": "P26-0746",
+    "monto_mxn": 35535.75,
+    "recibido": "2026-03-23T22:50:52"
+   }
+  ],
+  "2026-03-24": [
+   {
+    "pago_id": "PAG-20260324-001",
+    "referencia": "P26-0938",
+    "monto_mxn": 15325.58,
+    "recibido": "2026-03-24T10:31:08"
+   },
+   {
+    "pago_id": "PAG-20260324-002",
+    "referencia": "P26-1398",
+    "monto_mxn": 4449.3,
+    "recibido": "2026-03-24T12:35:34"
+   },
+   {
+    "pago_id": "PAG-20260324-003",
+    "referencia": "P26-0843",
+    "monto_mxn": 12249.74,
+    "recibido": "2026-03-24T12:51:34"
+   },
+   {
+    "pago_id": "PAG-20260324-004",
+    "referencia": "P26-1394",
+    "monto_mxn": 46135.41,
+    "recibido": "2026-03-24T13:01:01"
+   },
+   {
+    "pago_id": "PAG-20260324-005",
+    "referencia": "P26-1406",
+    "monto_mxn": 24660.13,
+    "recibido": "2026-03-24T13:27:08"
+   },
+   {
+    "pago_id": "PAG-20260324-006",
+    "referencia": "P26-1402",
+    "monto_mxn": 15931.71,
+    "recibido": "2026-03-24T13:29:20"
+   },
+   {
+    "pago_id": "PAG-20260324-007",
+    "referencia": "P26-1405",
+    "monto_mxn": 8509.24,
+    "recibido": "2026-03-24T14:02:13"
+   },
+   {
+    "pago_id": "PAG-20260324-008",
+    "referencia": "P26-1404",
+    "monto_mxn": 53204.8,
+    "recibido": "2026-03-24T14:23:18"
+   },
+   {
+    "pago_id": "PAG-20260324-009",
+    "referencia": "P26-1409",
+    "monto_mxn": 17329.63,
+    "recibido": "2026-03-24T15:36:11"
+   },
+   {
+    "pago_id": "PAG-20260324-010",
+    "referencia": "P26-1411",
+    "monto_mxn": 10033.4,
+    "recibido": "2026-03-24T15:56:27"
+   },
+   {
+    "pago_id": "PAG-20260324-011",
+    "referencia": "P26-1408",
+    "monto_mxn": 15782.15,
+    "recibido": "2026-03-24T15:59:29"
+   },
+   {
+    "pago_id": "PAG-20260324-012",
+    "referencia": "P26-1421",
+    "monto_mxn": 113676.67,
+    "recibido": "2026-03-24T16:09:53"
+   },
+   {
+    "pago_id": "PAG-20260324-013",
+    "referencia": "P26-0981",
+    "monto_mxn": 5202.91,
+    "recibido": "2026-03-24T16:16:42"
+   },
+   {
+    "pago_id": "PAG-20260324-014",
+    "referencia": "P26-1413",
+    "monto_mxn": 3638.68,
+    "recibido": "2026-03-24T16:40:49"
+   },
+   {
+    "pago_id": "PAG-20260324-015",
+    "referencia": "P26-1412",
+    "monto_mxn": 16728.78,
+    "recibido": "2026-03-24T17:17:22"
+   },
+   {
+    "pago_id": "PAG-20260324-016",
+    "referencia": "P26-1422",
+    "monto_mxn": 14373.49,
+    "recibido": "2026-03-24T17:22:52"
+   },
+   {
+    "pago_id": "PAG-20260324-017",
+    "referencia": "P26-1415",
+    "monto_mxn": 34709.79,
+    "recibido": "2026-03-24T17:30:29"
+   },
+   {
+    "pago_id": "PAG-20260324-018",
+    "referencia": "P26-1416",
+    "monto_mxn": 27157.81,
+    "recibido": "2026-03-24T17:38:29"
+   },
+   {
+    "pago_id": "PAG-20260324-019",
+    "referencia": "P26-1423",
+    "monto_mxn": 16089.96,
+    "recibido": "2026-03-24T17:41:57"
+   },
+   {
+    "pago_id": "PAG-20260324-020",
+    "referencia": "P26-1418",
+    "monto_mxn": 42273.5,
+    "recibido": "2026-03-24T18:13:35"
+   },
+   {
+    "pago_id": "PAG-20260324-021",
+    "referencia": "P26-1428",
+    "monto_mxn": 16016.98,
+    "recibido": "2026-03-24T20:27:23"
+   },
+   {
+    "pago_id": "PAG-20260324-022",
+    "referencia": "P26-0857",
+    "monto_mxn": 22690.21,
+    "recibido": "2026-03-24T20:56:44"
+   },
+   {
+    "pago_id": "PAG-20260324-023",
+    "referencia": "P26-0702",
+    "monto_mxn": 19558.43,
+    "recibido": "2026-03-24T21:35:49"
+   },
+   {
+    "pago_id": "PAG-20260324-024",
+    "referencia": "P26-0785",
+    "monto_mxn": 40715.15,
+    "recibido": "2026-03-24T22:22:13"
+   }
+  ],
+  "2026-03-25": [
+   {
+    "pago_id": "PAG-20260325-001",
+    "referencia": "P26-1024",
+    "monto_mxn": 50964.1,
+    "recibido": "2026-03-25T02:30:11"
+   },
+   {
+    "pago_id": "PAG-20260325-002",
+    "referencia": "P26-0853",
+    "monto_mxn": 6742.41,
+    "recibido": "2026-03-25T03:21:33"
+   },
+   {
+    "pago_id": "PAG-20260325-003",
+    "referencia": "P26-0807",
+    "monto_mxn": 12920.19,
+    "recibido": "2026-03-25T04:32:28"
+   },
+   {
+    "pago_id": "PAG-20260325-004",
+    "referencia": "P26-1000",
+    "monto_mxn": 15059.88,
+    "recibido": "2026-03-25T06:14:15"
+   },
+   {
+    "pago_id": "PAG-20260325-005",
+    "referencia": "P26-0875",
+    "monto_mxn": 26193.19,
+    "recibido": "2026-03-25T11:34:04"
+   },
+   {
+    "pago_id": "PAG-20260325-006",
+    "referencia": "P26-0955",
+    "monto_mxn": 28163.92,
+    "recibido": "2026-03-25T12:14:39"
+   },
+   {
+    "pago_id": "PAG-20260325-007",
+    "referencia": "P26-1437",
+    "monto_mxn": 33737.6,
+    "recibido": "2026-03-25T12:34:09"
+   },
+   {
+    "pago_id": "PAG-20260325-008",
+    "referencia": "P26-1431",
+    "monto_mxn": 4496.18,
+    "recibido": "2026-03-25T12:51:14"
+   },
+   {
+    "pago_id": "PAG-20260325-009",
+    "referencia": "P26-1435",
+    "monto_mxn": 81502.29,
+    "recibido": "2026-03-25T13:06:57"
+   },
+   {
+    "pago_id": "PAG-20260325-010",
+    "referencia": "P26-1441",
+    "monto_mxn": 50001.36,
+    "recibido": "2026-03-25T14:14:35"
+   },
+   {
+    "pago_id": "PAG-20260325-011",
+    "referencia": "P26-1436",
+    "monto_mxn": 56683.04,
+    "recibido": "2026-03-25T14:15:03"
+   },
+   {
+    "pago_id": "PAG-20260325-012",
+    "referencia": "P26-1443",
+    "monto_mxn": 32417.81,
+    "recibido": "2026-03-25T14:37:55"
+   },
+   {
+    "pago_id": "PAG-20260325-013",
+    "referencia": "P26-1439",
+    "monto_mxn": 59404.64,
+    "recibido": "2026-03-25T14:56:46"
+   },
+   {
+    "pago_id": "PAG-20260325-014",
+    "referencia": "P26-1440",
+    "monto_mxn": 11408.84,
+    "recibido": "2026-03-25T16:09:53"
+   },
+   {
+    "pago_id": "PAG-20260325-015",
+    "referencia": "P26-1442",
+    "monto_mxn": 12658.98,
+    "recibido": "2026-03-25T16:29:02"
+   },
+   {
+    "pago_id": "PAG-20260325-016",
+    "referencia": "P26-0905",
+    "monto_mxn": 11496.44,
+    "recibido": "2026-03-25T16:39:53"
+   },
+   {
+    "pago_id": "PAG-20260325-017",
+    "referencia": "P26-1448",
+    "monto_mxn": 20871.41,
+    "recibido": "2026-03-25T16:55:18"
+   },
+   {
+    "pago_id": "PAG-20260325-018",
+    "referencia": "P26-1454",
+    "monto_mxn": 16756.51,
+    "recibido": "2026-03-25T17:05:43"
+   },
+   {
+    "pago_id": "PAG-20260325-019",
+    "referencia": "P26-1451",
+    "monto_mxn": 26213.69,
+    "recibido": "2026-03-25T17:11:55"
+   },
+   {
+    "pago_id": "PAG-20260325-020",
+    "referencia": "P26-1450",
+    "monto_mxn": 8503.16,
+    "recibido": "2026-03-25T17:15:22"
+   },
+   {
+    "pago_id": "PAG-20260325-021",
+    "referencia": "P26-1452",
+    "monto_mxn": 69053.98,
+    "recibido": "2026-03-25T18:10:15"
+   },
+   {
+    "pago_id": "PAG-20260325-022",
+    "referencia": "P26-1455",
+    "monto_mxn": 10317.54,
+    "recibido": "2026-03-25T18:36:21"
+   },
+   {
+    "pago_id": "PAG-20260325-023",
+    "referencia": "P26-0656",
+    "monto_mxn": 19635.9,
+    "recibido": "2026-03-25T19:40:19"
+   },
+   {
+    "pago_id": "PAG-20260325-024",
+    "referencia": "P26-1453",
+    "monto_mxn": 11880.05,
+    "recibido": "2026-03-25T19:47:49"
+   }
+  ],
+  "2026-03-26": [
+   {
+    "pago_id": "PAG-20260326-001",
+    "referencia": "P26-0908",
+    "monto_mxn": 10149.71,
+    "recibido": "2026-03-26T00:03:22"
+   },
+   {
+    "pago_id": "PAG-20260326-002",
+    "referencia": "P26-1036",
+    "monto_mxn": 10485.44,
+    "recibido": "2026-03-26T00:45:32"
+   },
+   {
+    "pago_id": "PAG-20260326-003",
+    "referencia": "P26-0882",
+    "monto_mxn": 22302.92,
+    "recibido": "2026-03-26T01:28:48"
+   },
+   {
+    "pago_id": "PAG-20260326-004",
+    "referencia": "P26-0835",
+    "monto_mxn": 10259.18,
+    "recibido": "2026-03-26T03:35:11"
+   },
+   {
+    "pago_id": "PAG-20260326-005",
+    "referencia": "P26-1052",
+    "monto_mxn": 37857.77,
+    "recibido": "2026-03-26T06:23:15"
+   },
+   {
+    "pago_id": "PAG-20260326-006",
+    "referencia": "P26-0974",
+    "monto_mxn": 34207.97,
+    "recibido": "2026-03-26T08:49:54"
+   },
+   {
+    "pago_id": "PAG-20260326-007",
+    "referencia": "P26-1464",
+    "monto_mxn": 13289.77,
+    "recibido": "2026-03-26T11:38:17"
+   },
+   {
+    "pago_id": "PAG-20260326-008",
+    "referencia": "P26-1463",
+    "monto_mxn": 7229.36,
+    "recibido": "2026-03-26T12:10:45"
+   },
+   {
+    "pago_id": "PAG-20260326-009",
+    "referencia": "P26-0989",
+    "monto_mxn": 50464.93,
+    "recibido": "2026-03-26T12:13:04"
+   },
+   {
+    "pago_id": "PAG-20260326-010",
+    "referencia": "P26-1465",
+    "monto_mxn": 11581.07,
+    "recibido": "2026-03-26T12:32:04"
+   },
+   {
+    "pago_id": "PAG-20260326-011",
+    "referencia": "P26-1468",
+    "monto_mxn": 18739.08,
+    "recibido": "2026-03-26T12:42:46"
+   },
+   {
+    "pago_id": "PAG-20260326-012",
+    "referencia": "P26-1461",
+    "monto_mxn": 13558.13,
+    "recibido": "2026-03-26T12:46:04"
+   },
+   {
+    "pago_id": "PAG-20260326-013",
+    "referencia": "P26-1469",
+    "monto_mxn": 13230.89,
+    "recibido": "2026-03-26T12:55:17"
+   },
+   {
+    "pago_id": "PAG-20260326-014",
+    "referencia": "P26-1472",
+    "monto_mxn": 40584.75,
+    "recibido": "2026-03-26T12:59:42"
+   },
+   {
+    "pago_id": "PAG-20260326-015",
+    "referencia": "P26-1467",
+    "monto_mxn": 95880.78,
+    "recibido": "2026-03-26T14:51:19"
+   },
+   {
+    "pago_id": "PAG-20260326-016",
+    "referencia": "P26-1477",
+    "monto_mxn": 12482.01,
+    "recibido": "2026-03-26T16:18:55"
+   },
+   {
+    "pago_id": "PAG-20260326-017",
+    "referencia": "P26-0776",
+    "monto_mxn": 14789.74,
+    "recibido": "2026-03-26T17:22:47"
+   },
+   {
+    "pago_id": "PAG-20260326-018",
+    "referencia": "P26-1480",
+    "monto_mxn": 44587.66,
+    "recibido": "2026-03-26T17:34:30"
+   },
+   {
+    "pago_id": "PAG-20260326-019",
+    "referencia": "P26-1476",
+    "monto_mxn": 4319.08,
+    "recibido": "2026-03-26T17:54:02"
+   },
+   {
+    "pago_id": "PAG-20260326-020",
+    "referencia": "P26-1478",
+    "monto_mxn": 33403.02,
+    "recibido": "2026-03-26T18:05:10"
+   },
+   {
+    "pago_id": "PAG-20260326-021",
+    "referencia": "P26-1485",
+    "monto_mxn": 29870.13,
+    "recibido": "2026-03-26T18:35:19"
+   },
+   {
+    "pago_id": "PAG-20260326-022",
+    "referencia": "P26-1475",
+    "monto_mxn": 18865.01,
+    "recibido": "2026-03-26T19:01:11"
+   },
+   {
+    "pago_id": "PAG-20260326-023",
+    "referencia": "P26-1484",
+    "monto_mxn": 51014.23,
+    "recibido": "2026-03-26T19:04:50"
+   },
+   {
+    "pago_id": "PAG-20260326-024",
+    "referencia": "P26-1483",
+    "monto_mxn": 36678.2,
+    "recibido": "2026-03-26T19:45:23"
+   }
+  ],
+  "2026-03-27": [
+   {
+    "pago_id": "PAG-20260327-001",
+    "referencia": "P26-0880",
+    "monto_mxn": 14038.2,
+    "recibido": "2026-03-27T02:07:49"
+   },
+   {
+    "pago_id": "PAG-20260327-002",
+    "referencia": "P26-0859",
+    "monto_mxn": 9569.53,
+    "recibido": "2026-03-27T11:06:10"
+   },
+   {
+    "pago_id": "PAG-20260327-003",
+    "referencia": "P26-1494",
+    "monto_mxn": 16686.29,
+    "recibido": "2026-03-27T11:17:35"
+   },
+   {
+    "pago_id": "PAG-20260327-004",
+    "referencia": "P26-1053",
+    "monto_mxn": 15127.91,
+    "recibido": "2026-03-27T11:54:36"
+   },
+   {
+    "pago_id": "PAG-20260327-005",
+    "referencia": "P26-1491",
+    "monto_mxn": 20825.97,
+    "recibido": "2026-03-27T12:18:32"
+   },
+   {
+    "pago_id": "PAG-20260327-006",
+    "referencia": "P26-1489",
+    "monto_mxn": 107012.36,
+    "recibido": "2026-03-27T12:30:55"
+   },
+   {
+    "pago_id": "PAG-20260327-007",
+    "referencia": "P26-1495",
+    "monto_mxn": 6693.18,
+    "recibido": "2026-03-27T13:07:11"
+   },
+   {
+    "pago_id": "PAG-20260327-008",
+    "referencia": "P26-1490",
+    "monto_mxn": 17065.34,
+    "recibido": "2026-03-27T13:23:46"
+   },
+   {
+    "pago_id": "PAG-20260327-009",
+    "referencia": "P26-1499",
+    "monto_mxn": 125561.61,
+    "recibido": "2026-03-27T13:32:07"
+   },
+   {
+    "pago_id": "PAG-20260327-010",
+    "referencia": "P26-1498",
+    "monto_mxn": 10318.78,
+    "recibido": "2026-03-27T13:49:26"
+   },
+   {
+    "pago_id": "PAG-20260327-011",
+    "referencia": "P26-0995",
+    "monto_mxn": 61112.34,
+    "recibido": "2026-03-27T13:55:30"
+   },
+   {
+    "pago_id": "PAG-20260327-012",
+    "referencia": "P26-1492",
+    "monto_mxn": 21555.12,
+    "recibido": "2026-03-27T14:38:39"
+   },
+   {
+    "pago_id": "PAG-20260327-013",
+    "referencia": "P26-1496",
+    "monto_mxn": 24162.43,
+    "recibido": "2026-03-27T14:58:41"
+   },
+   {
+    "pago_id": "PAG-20260327-014",
+    "referencia": "P26-1501",
+    "monto_mxn": 17650.16,
+    "recibido": "2026-03-27T15:51:20"
+   },
+   {
+    "pago_id": "PAG-20260327-015",
+    "referencia": "P26-1500",
+    "monto_mxn": 18654.17,
+    "recibido": "2026-03-27T16:22:51"
+   },
+   {
+    "pago_id": "PAG-20260327-016",
+    "referencia": "P26-1504",
+    "monto_mxn": 13399.33,
+    "recibido": "2026-03-27T18:08:26"
+   },
+   {
+    "pago_id": "PAG-20260327-017",
+    "referencia": "P26-1503",
+    "monto_mxn": 33678.26,
+    "recibido": "2026-03-27T19:40:46"
+   },
+   {
+    "pago_id": "PAG-20260327-018",
+    "referencia": "P26-1505",
+    "monto_mxn": 58285.54,
+    "recibido": "2026-03-27T19:51:17"
+   },
+   {
+    "pago_id": "PAG-20260327-019",
+    "referencia": "P26-1506",
+    "monto_mxn": 8466.35,
+    "recibido": "2026-03-27T20:24:10"
+   },
+   {
+    "pago_id": "PAG-20260327-020",
+    "referencia": "P26-0896",
+    "monto_mxn": 12997.24,
+    "recibido": "2026-03-27T21:53:00"
+   }
+  ],
+  "2026-03-28": [
+   {
+    "pago_id": "PAG-20260328-001",
+    "referencia": "P26-1016",
+    "monto_mxn": 8078.05,
+    "recibido": "2026-03-28T00:17:48"
+   },
+   {
+    "pago_id": "PAG-20260328-002",
+    "referencia": "P26-0915",
+    "monto_mxn": 7178.38,
+    "recibido": "2026-03-28T05:45:54"
+   },
+   {
+    "pago_id": "PAG-20260328-003",
+    "referencia": "P26-1032",
+    "monto_mxn": 18181.71,
+    "recibido": "2026-03-28T06:22:31"
+   },
+   {
+    "pago_id": "PAG-20260328-004",
+    "referencia": "P26-0993",
+    "monto_mxn": 31671.95,
+    "recibido": "2026-03-28T09:07:30"
+   },
+   {
+    "pago_id": "PAG-20260328-005",
+    "referencia": "P26-0872",
+    "monto_mxn": 28112.07,
+    "recibido": "2026-03-28T15:54:36"
+   },
+   {
+    "pago_id": "PAG-20260328-006",
+    "referencia": "P26-1135",
+    "monto_mxn": 10706.29,
+    "recibido": "2026-03-28T17:10:16"
+   },
+   {
+    "pago_id": "PAG-20260328-007",
+    "referencia": "P26-1014",
+    "monto_mxn": 8668.59,
+    "recibido": "2026-03-28T18:20:54"
+   },
+   {
+    "pago_id": "PAG-20260328-008",
+    "referencia": "P26-0798",
+    "monto_mxn": 7727.65,
+    "recibido": "2026-03-28T18:28:35"
+   }
+  ],
+  "2026-03-29": [
+   {
+    "pago_id": "PAG-20260329-001",
+    "referencia": "P26-0808",
+    "monto_mxn": 15714.24,
+    "recibido": "2026-03-29T00:20:27"
+   },
+   {
+    "pago_id": "PAG-20260329-002",
+    "referencia": "P26-0878",
+    "monto_mxn": 19934.02,
+    "recibido": "2026-03-29T06:41:41"
+   },
+   {
+    "pago_id": "PAG-20260329-003",
+    "referencia": "P26-0923",
+    "monto_mxn": 10840.58,
+    "recibido": "2026-03-29T08:46:08"
+   },
+   {
+    "pago_id": "PAG-20260329-004",
+    "referencia": "P26-0961",
+    "monto_mxn": 9823.3,
+    "recibido": "2026-03-29T09:27:03"
+   },
+   {
+    "pago_id": "PAG-20260329-005",
+    "referencia": "P26-1074",
+    "monto_mxn": 18789.66,
+    "recibido": "2026-03-29T09:29:01"
+   },
+   {
+    "pago_id": "PAG-20260329-006",
+    "referencia": "P26-0806",
+    "monto_mxn": 18200.21,
+    "recibido": "2026-03-29T13:28:38"
+   },
+   {
+    "pago_id": "PAG-20260329-007",
+    "referencia": "P26-1095",
+    "monto_mxn": 21847.24,
+    "recibido": "2026-03-29T15:20:06"
+   },
+   {
+    "pago_id": "PAG-20260329-008",
+    "referencia": "P26-0909",
+    "monto_mxn": 12574.33,
+    "recibido": "2026-03-29T22:49:48"
+   }
+  ],
+  "2026-03-30": [
+   {
+    "pago_id": "PAG-20260330-001",
+    "referencia": "P26-0986",
+    "monto_mxn": 14476.51,
+    "recibido": "2026-03-30T00:30:52"
+   },
+   {
+    "pago_id": "PAG-20260330-002",
+    "referencia": "P26-1066",
+    "monto_mxn": 12766.75,
+    "recibido": "2026-03-30T01:38:02"
+   },
+   {
+    "pago_id": "PAG-20260330-003",
+    "referencia": "P26-1066",
+    "monto_mxn": 12766.75,
+    "recibido": "2026-03-30T02:29:33"
+   },
+   {
+    "pago_id": "PAG-20260330-004",
+    "referencia": "P26-0913",
+    "monto_mxn": 13401.98,
+    "recibido": "2026-03-30T03:14:39"
+   },
+   {
+    "pago_id": "PAG-20260330-005",
+    "referencia": "P26-0968",
+    "monto_mxn": 9610.81,
+    "recibido": "2026-03-30T04:46:54"
+   },
+   {
+    "pago_id": "PAG-20260330-006",
+    "referencia": "P26-0881",
+    "monto_mxn": 17928.95,
+    "recibido": "2026-03-30T05:15:30"
+   },
+   {
+    "pago_id": "PAG-20260330-007",
+    "referencia": "P26-0821",
+    "monto_mxn": 37061.65,
+    "recibido": "2026-03-30T05:56:30"
+   },
+   {
+    "pago_id": "PAG-20260330-008",
+    "referencia": "P26-1039",
+    "monto_mxn": 11492.08,
+    "recibido": "2026-03-30T10:44:58"
+   },
+   {
+    "pago_id": "PAG-20260330-009",
+    "referencia": "P26-1514",
+    "monto_mxn": 10278.12,
+    "recibido": "2026-03-30T12:46:06"
+   },
+   {
+    "pago_id": "PAG-20260330-010",
+    "referencia": "P26-1513",
+    "monto_mxn": 29262.73,
+    "recibido": "2026-03-30T13:19:20"
+   },
+   {
+    "pago_id": "PAG-20260330-011",
+    "referencia": "P26-1509",
+    "monto_mxn": 5398.27,
+    "recibido": "2026-03-30T13:28:55"
+   },
+   {
+    "pago_id": "PAG-20260330-012",
+    "referencia": "P26-1512",
+    "monto_mxn": 34180.44,
+    "recibido": "2026-03-30T13:29:53"
+   },
+   {
+    "pago_id": "PAG-20260330-013",
+    "referencia": "P26-1518",
+    "monto_mxn": 20219.77,
+    "recibido": "2026-03-30T13:53:18"
+   },
+   {
+    "pago_id": "PAG-20260330-014",
+    "referencia": "P26-1520",
+    "monto_mxn": 25152.85,
+    "recibido": "2026-03-30T13:55:12"
+   },
+   {
+    "pago_id": "PAG-20260330-015",
+    "referencia": "P26-1517",
+    "monto_mxn": 15091.44,
+    "recibido": "2026-03-30T14:04:40"
+   },
+   {
+    "pago_id": "PAG-20260330-016",
+    "referencia": "P26-1521",
+    "monto_mxn": 29468.41,
+    "recibido": "2026-03-30T14:35:12"
+   },
+   {
+    "pago_id": "PAG-20260330-017",
+    "referencia": "P26-0951",
+    "monto_mxn": 13162.35,
+    "recibido": "2026-03-30T14:42:16"
+   },
+   {
+    "pago_id": "PAG-20260330-018",
+    "referencia": "P26-1522",
+    "monto_mxn": 26952.69,
+    "recibido": "2026-03-30T15:21:20"
+   },
+   {
+    "pago_id": "PAG-20260330-019",
+    "referencia": "P26-1085",
+    "monto_mxn": 29028.64,
+    "recibido": "2026-03-30T17:08:28"
+   },
+   {
+    "pago_id": "PAG-20260330-020",
+    "referencia": "P26-1527",
+    "monto_mxn": 83813.51,
+    "recibido": "2026-03-30T17:32:16"
+   },
+   {
+    "pago_id": "PAG-20260330-021",
+    "referencia": "P26-1040",
+    "monto_mxn": 8654.44,
+    "recibido": "2026-03-30T18:21:19"
+   },
+   {
+    "pago_id": "PAG-20260330-022",
+    "referencia": "P26-1523",
+    "monto_mxn": 11706.56,
+    "recibido": "2026-03-30T18:28:02"
+   },
+   {
+    "pago_id": "PAG-20260330-023",
+    "referencia": "P26-1529",
+    "monto_mxn": 55161.79,
+    "recibido": "2026-03-30T19:20:10"
+   },
+   {
+    "pago_id": "PAG-20260330-024",
+    "referencia": "P26-1528",
+    "monto_mxn": 30447.01,
+    "recibido": "2026-03-30T19:26:38"
+   },
+   {
+    "pago_id": "PAG-20260330-025",
+    "referencia": "P26-0946",
+    "monto_mxn": 32004.49,
+    "recibido": "2026-03-30T19:48:09"
+   },
+   {
+    "pago_id": "PAG-20260330-026",
+    "referencia": "P26-1525",
+    "monto_mxn": 9854.16,
+    "recibido": "2026-03-30T19:48:47"
+   }
+  ],
+  "2026-03-31": [
+   {
+    "pago_id": "PAG-20260331-001",
+    "referencia": "P26-0940",
+    "monto_mxn": 21196.1,
+    "recibido": "2026-03-31T01:20:18"
+   },
+   {
+    "pago_id": "PAG-20260331-002",
+    "referencia": "P26-0990",
+    "monto_mxn": 26296.06,
+    "recibido": "2026-03-31T01:40:05"
+   },
+   {
+    "pago_id": "PAG-20260331-003",
+    "referencia": "P26-1031",
+    "monto_mxn": 109023.91,
+    "recibido": "2026-03-31T02:53:17"
+   },
+   {
+    "pago_id": "PAG-20260331-004",
+    "referencia": "P26-1047",
+    "monto_mxn": 14319.72,
+    "recibido": "2026-03-31T04:44:34"
+   },
+   {
+    "pago_id": "PAG-20260331-005",
+    "referencia": "P26-0899",
+    "monto_mxn": 74701.26,
+    "recibido": "2026-03-31T09:08:43"
+   },
+   {
+    "pago_id": "PAG-20260331-006",
+    "referencia": "P26-1532",
+    "monto_mxn": 4952.61,
+    "recibido": "2026-03-31T09:54:56"
+   },
+   {
+    "pago_id": "PAG-20260331-007",
+    "referencia": "P26-1531",
+    "monto_mxn": 25783.28,
+    "recibido": "2026-03-31T10:41:30"
+   },
+   {
+    "pago_id": "PAG-20260331-008",
+    "referencia": "P26-1541",
+    "monto_mxn": 33431.42,
+    "recibido": "2026-03-31T14:01:45"
+   },
+   {
+    "pago_id": "PAG-20260331-009",
+    "referencia": "P26-1534",
+    "monto_mxn": 25303.15,
+    "recibido": "2026-03-31T14:04:42"
+   },
+   {
+    "pago_id": "PAG-20260331-010",
+    "referencia": "P26-1544",
+    "monto_mxn": 2902.36,
+    "recibido": "2026-03-31T14:15:39"
+   },
+   {
+    "pago_id": "PAG-20260331-011",
+    "referencia": "P26-1536",
+    "monto_mxn": 9157.24,
+    "recibido": "2026-03-31T15:02:45"
+   },
+   {
+    "pago_id": "PAG-20260331-012",
+    "referencia": "P26-1543",
+    "monto_mxn": 124680.17,
+    "recibido": "2026-03-31T15:29:08"
+   },
+   {
+    "pago_id": "PAG-20260331-013",
+    "referencia": "P26-1540",
+    "monto_mxn": 15749.83,
+    "recibido": "2026-03-31T15:30:41"
+   },
+   {
+    "pago_id": "PAG-20260331-014",
+    "referencia": "P26-1548",
+    "monto_mxn": 5116.43,
+    "recibido": "2026-03-31T16:00:50"
+   },
+   {
+    "pago_id": "PAG-20260331-015",
+    "referencia": "P26-1550",
+    "monto_mxn": 14975.9,
+    "recibido": "2026-03-31T17:03:37"
+   },
+   {
+    "pago_id": "PAG-20260331-016",
+    "referencia": "P26-1553",
+    "monto_mxn": 45186.87,
+    "recibido": "2026-03-31T19:20:23"
+   },
+   {
+    "pago_id": "PAG-20260331-017",
+    "referencia": "P26-1555",
+    "monto_mxn": 22315.95,
+    "recibido": "2026-03-31T20:12:58"
+   },
+   {
+    "pago_id": "PAG-20260331-018",
+    "referencia": "P26-0840",
+    "monto_mxn": 24020.98,
+    "recibido": "2026-03-31T20:19:45"
+   },
+   {
+    "pago_id": "PAG-20260331-019",
+    "referencia": "P26-1552",
+    "monto_mxn": 21566.85,
+    "recibido": "2026-03-31T20:23:53"
+   },
+   {
+    "pago_id": "PAG-20260331-020",
+    "referencia": "P26-1042",
+    "monto_mxn": 17368.08,
+    "recibido": "2026-03-31T21:18:56"
+   },
+   {
+    "pago_id": "PAG-20260331-021",
+    "referencia": "P26-0957",
+    "monto_mxn": 14836.5,
+    "recibido": "2026-03-31T21:45:47"
+   },
+   {
+    "pago_id": "PAG-20260331-022",
+    "referencia": "P26-0891",
+    "monto_mxn": 4782.05,
+    "recibido": "2026-03-31T23:05:29"
+   }
+  ]
+ },
+ "cobranza": {
+  "2026-03-01": [
+   {
+    "pedido_id": "P26-0584",
+    "cliente_id": "C002",
+    "monto_mxn": 11147.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0485",
+    "cliente_id": "C103",
+    "monto_mxn": 49558.17,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0561",
+    "cliente_id": "C001",
+    "monto_mxn": 37540.61,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0371",
+    "cliente_id": "C053",
+    "monto_mxn": 12032.38,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-02": [
+   {
+    "pedido_id": "P26-0424",
+    "cliente_id": "C121",
+    "monto_mxn": 18920.47,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0576",
+    "cliente_id": "C087",
+    "monto_mxn": 18597.07,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0571",
+    "cliente_id": "C001",
+    "monto_mxn": 27403.84,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0583",
+    "cliente_id": "C015",
+    "monto_mxn": 21623.29,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1013",
+    "cliente_id": "C004",
+    "monto_mxn": 48499.88,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1012",
+    "cliente_id": "C016",
+    "monto_mxn": 42162.61,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1011",
+    "cliente_id": "C055",
+    "monto_mxn": 7322.95,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1017",
+    "cliente_id": "C017",
+    "monto_mxn": 8253.1,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0469",
+    "cliente_id": "C002",
+    "monto_mxn": 8200.67,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1022",
+    "cliente_id": "C132",
+    "monto_mxn": 4195.66,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1021",
+    "cliente_id": "C004",
+    "monto_mxn": 8312.56,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1018",
+    "cliente_id": "C010",
+    "monto_mxn": 13691.71,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1019",
+    "cliente_id": "C003",
+    "monto_mxn": 12408.62,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1015",
+    "cliente_id": "C017",
+    "monto_mxn": 27546.09,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1026",
+    "cliente_id": "C004",
+    "monto_mxn": 16183.08,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1023",
+    "cliente_id": "C054",
+    "monto_mxn": 4425.48,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1025",
+    "cliente_id": "C013",
+    "monto_mxn": 21218.99,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1027",
+    "cliente_id": "C034",
+    "monto_mxn": 4390.63,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1020",
+    "cliente_id": "C065",
+    "monto_mxn": 16525.37,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0499",
+    "cliente_id": "C001",
+    "monto_mxn": 7326.11,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0600",
+    "cliente_id": "C001",
+    "monto_mxn": 14192.7,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1029",
+    "cliente_id": "C064",
+    "monto_mxn": 19824.48,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0549",
+    "cliente_id": "C024",
+    "monto_mxn": 11378.25,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1033",
+    "cliente_id": "C046",
+    "monto_mxn": 20531.91,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1030",
+    "cliente_id": "C006",
+    "monto_mxn": 10433.83,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1034",
+    "cliente_id": "C083",
+    "monto_mxn": 11845.53,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1038",
+    "cliente_id": "C008",
+    "monto_mxn": 24648.48,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1035",
+    "cliente_id": "C003",
+    "monto_mxn": 11229.26,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1037",
+    "cliente_id": "C007",
+    "monto_mxn": 7040.76,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-03": [
+   {
+    "pedido_id": "P26-0480",
+    "cliente_id": "C050",
+    "monto_mxn": 6066.13,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0518",
+    "cliente_id": "C001",
+    "monto_mxn": 40701.34,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0408",
+    "cliente_id": "C060",
+    "monto_mxn": 16563.81,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0610",
+    "cliente_id": "C027",
+    "monto_mxn": 8701.69,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1044",
+    "cliente_id": "C009",
+    "monto_mxn": 14390.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1043",
+    "cliente_id": "C004",
+    "monto_mxn": 69743.76,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0462",
+    "cliente_id": "C027",
+    "monto_mxn": 32702.86,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0467",
+    "cliente_id": "C018",
+    "monto_mxn": 51095.99,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1050",
+    "cliente_id": "C004",
+    "monto_mxn": 49107.16,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1051",
+    "cliente_id": "C133",
+    "monto_mxn": 6261.19,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1045",
+    "cliente_id": "C113",
+    "monto_mxn": 34371.3,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1041",
+    "cliente_id": "C003",
+    "monto_mxn": 7600.24,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1049",
+    "cliente_id": "C006",
+    "monto_mxn": 13109.6,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1055",
+    "cliente_id": "C016",
+    "monto_mxn": 27203.36,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1054",
+    "cliente_id": "C097",
+    "monto_mxn": 9137.9,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1056",
+    "cliente_id": "C009",
+    "monto_mxn": 9188.09,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1059",
+    "cliente_id": "C075",
+    "monto_mxn": 17768.69,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1058",
+    "cliente_id": "C049",
+    "monto_mxn": 6075.65,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1064",
+    "cliente_id": "C004",
+    "monto_mxn": 26453.72,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0579",
+    "cliente_id": "C048",
+    "monto_mxn": 5964.22,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1062",
+    "cliente_id": "C078",
+    "monto_mxn": 8499.89,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1061",
+    "cliente_id": "C099",
+    "monto_mxn": 26138.94,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-04": [
+   {
+    "pedido_id": "P26-0511",
+    "cliente_id": "C002",
+    "monto_mxn": 26152.59,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0403",
+    "cliente_id": "C002",
+    "monto_mxn": 3829.29,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0537",
+    "cliente_id": "C087",
+    "monto_mxn": 5225.49,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0617",
+    "cliente_id": "C001",
+    "monto_mxn": 39371.08,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1067",
+    "cliente_id": "C086",
+    "monto_mxn": 42816.79,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0692",
+    "cliente_id": "C001",
+    "monto_mxn": 5647.17,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1065",
+    "cliente_id": "C005",
+    "monto_mxn": 15840.65,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1070",
+    "cliente_id": "C013",
+    "monto_mxn": 7786.1,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1073",
+    "cliente_id": "C034",
+    "monto_mxn": 16657.63,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1069",
+    "cliente_id": "C004",
+    "monto_mxn": 52203.23,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1071",
+    "cliente_id": "C115",
+    "monto_mxn": 10498.05,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1068",
+    "cliente_id": "C008",
+    "monto_mxn": 45224.03,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0573",
+    "cliente_id": "C138",
+    "monto_mxn": 20215.29,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1075",
+    "cliente_id": "C021",
+    "monto_mxn": 18811.91,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1072",
+    "cliente_id": "C003",
+    "monto_mxn": 3193.4,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1080",
+    "cliente_id": "C049",
+    "monto_mxn": 27768.11,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1081",
+    "cliente_id": "C016",
+    "monto_mxn": 17653.55,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1078",
+    "cliente_id": "C095",
+    "monto_mxn": 29675.0,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1089",
+    "cliente_id": "C003",
+    "monto_mxn": 20941.81,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1090",
+    "cliente_id": "C005",
+    "monto_mxn": 7392.89,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1088",
+    "cliente_id": "C055",
+    "monto_mxn": 28480.77,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1079",
+    "cliente_id": "C036",
+    "monto_mxn": 43441.75,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1076",
+    "cliente_id": "C092",
+    "monto_mxn": 3229.92,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1086",
+    "cliente_id": "C006",
+    "monto_mxn": 21295.19,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1083",
+    "cliente_id": "C051",
+    "monto_mxn": 7928.64,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1087",
+    "cliente_id": "C080",
+    "monto_mxn": 20372.94,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-05": [
+   {
+    "pedido_id": "P26-0535",
+    "cliente_id": "C060",
+    "monto_mxn": 23540.55,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0629",
+    "cliente_id": "C023",
+    "monto_mxn": 34785.56,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0481",
+    "cliente_id": "C023",
+    "monto_mxn": 11713.7,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0497",
+    "cliente_id": "C022",
+    "monto_mxn": 2517.57,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0625",
+    "cliente_id": "C028",
+    "monto_mxn": 3081.37,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1098",
+    "cliente_id": "C051",
+    "monto_mxn": 16502.68,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1097",
+    "cliente_id": "C013",
+    "monto_mxn": 29108.08,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1100",
+    "cliente_id": "C071",
+    "monto_mxn": 17250.42,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1101",
+    "cliente_id": "C005",
+    "monto_mxn": 46214.7,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1103",
+    "cliente_id": "C007",
+    "monto_mxn": 6002.97,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1099",
+    "cliente_id": "C035",
+    "monto_mxn": 25645.22,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0507",
+    "cliente_id": "C001",
+    "monto_mxn": 34626.6,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1104",
+    "cliente_id": "C037",
+    "monto_mxn": 89683.95,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0711",
+    "cliente_id": "C109",
+    "monto_mxn": 15428.5,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1102",
+    "cliente_id": "C005",
+    "monto_mxn": 28017.51,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1108",
+    "cliente_id": "C037",
+    "monto_mxn": 7868.92,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1106",
+    "cliente_id": "C003",
+    "monto_mxn": 33951.0,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1110",
+    "cliente_id": "C120",
+    "monto_mxn": 36735.41,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0446",
+    "cliente_id": "C026",
+    "monto_mxn": 29431.18,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1109",
+    "cliente_id": "C067",
+    "monto_mxn": 48201.54,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0516",
+    "cliente_id": "C001",
+    "monto_mxn": 12764.24,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0616",
+    "cliente_id": "C001",
+    "monto_mxn": 7509.29,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-06": [
+   {
+    "pedido_id": "P26-0547",
+    "cliente_id": "C077",
+    "monto_mxn": 8845.76,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0470",
+    "cliente_id": "C002",
+    "monto_mxn": 12095.2,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0623",
+    "cliente_id": "C001",
+    "monto_mxn": 7954.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1117",
+    "cliente_id": "C007",
+    "monto_mxn": 11764.09,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1119",
+    "cliente_id": "C003",
+    "monto_mxn": 23061.68,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0428",
+    "cliente_id": "C014",
+    "monto_mxn": 19516.82,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0533",
+    "cliente_id": "C015",
+    "monto_mxn": 6433.37,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1114",
+    "cliente_id": "C013",
+    "monto_mxn": 13702.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1112",
+    "cliente_id": "C128",
+    "monto_mxn": 28639.44,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1118",
+    "cliente_id": "C110",
+    "monto_mxn": 9010.86,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1131",
+    "cliente_id": "C003",
+    "monto_mxn": 10382.96,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1129",
+    "cliente_id": "C010",
+    "monto_mxn": 23561.1,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1125",
+    "cliente_id": "C016",
+    "monto_mxn": 28832.77,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1134",
+    "cliente_id": "C006",
+    "monto_mxn": 25356.6,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1133",
+    "cliente_id": "C012",
+    "monto_mxn": 5392.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1127",
+    "cliente_id": "C058",
+    "monto_mxn": 27526.21,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1130",
+    "cliente_id": "C017",
+    "monto_mxn": 59817.8,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1143",
+    "cliente_id": "C003",
+    "monto_mxn": 9350.95,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0489",
+    "cliente_id": "C062",
+    "monto_mxn": 27759.22,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1144",
+    "cliente_id": "C127",
+    "monto_mxn": 12462.23,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1141",
+    "cliente_id": "C007",
+    "monto_mxn": 10176.67,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1146",
+    "cliente_id": "C035",
+    "monto_mxn": 27233.8,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1140",
+    "cliente_id": "C086",
+    "monto_mxn": 15426.41,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0575",
+    "cliente_id": "C001",
+    "monto_mxn": 3898.06,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1145",
+    "cliente_id": "C004",
+    "monto_mxn": 1845.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1139",
+    "cliente_id": "C111",
+    "monto_mxn": 5129.64,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-07": [
+   {
+    "pedido_id": "P26-0528",
+    "cliente_id": "C001",
+    "monto_mxn": 25344.87,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0577",
+    "cliente_id": "C001",
+    "monto_mxn": 15688.3,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0538",
+    "cliente_id": "C002",
+    "monto_mxn": 11295.9,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0545",
+    "cliente_id": "C001",
+    "monto_mxn": 4891.51,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-08": [
+   {
+    "pedido_id": "P26-0530",
+    "cliente_id": "C047",
+    "monto_mxn": 15976.75,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0543",
+    "cliente_id": "C002",
+    "monto_mxn": 26383.93,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0624",
+    "cliente_id": "C060",
+    "monto_mxn": 21397.02,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0658",
+    "cliente_id": "C077",
+    "monto_mxn": 20101.66,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-09": [
+   {
+    "pedido_id": "P26-0509",
+    "cliente_id": "C002",
+    "monto_mxn": 20690.39,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0593",
+    "cliente_id": "C061",
+    "monto_mxn": 47142.35,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1149",
+    "cliente_id": "C004",
+    "monto_mxn": 39493.91,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1147",
+    "cliente_id": "C057",
+    "monto_mxn": 37078.65,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1156",
+    "cliente_id": "C003",
+    "monto_mxn": 13761.66,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1160",
+    "cliente_id": "C037",
+    "monto_mxn": 33105.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1150",
+    "cliente_id": "C030",
+    "monto_mxn": 45152.0,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0684",
+    "cliente_id": "C063",
+    "monto_mxn": 14552.11,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1152",
+    "cliente_id": "C041",
+    "monto_mxn": 27367.24,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1151",
+    "cliente_id": "C009",
+    "monto_mxn": 13207.45,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1155",
+    "cliente_id": "C010",
+    "monto_mxn": 2668.36,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1166",
+    "cliente_id": "C041",
+    "monto_mxn": 5492.35,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1165",
+    "cliente_id": "C064",
+    "monto_mxn": 22752.5,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1168",
+    "cliente_id": "C041",
+    "monto_mxn": 30233.76,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1163",
+    "cliente_id": "C005",
+    "monto_mxn": 26726.07,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0595",
+    "cliente_id": "C001",
+    "monto_mxn": 11897.6,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1164",
+    "cliente_id": "C003",
+    "monto_mxn": 10866.74,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1162",
+    "cliente_id": "C017",
+    "monto_mxn": 17972.1,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1176",
+    "cliente_id": "C043",
+    "monto_mxn": 18115.11,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1172",
+    "cliente_id": "C044",
+    "monto_mxn": 7762.9,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1169",
+    "cliente_id": "C006",
+    "monto_mxn": 39074.26,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1170",
+    "cliente_id": "C120",
+    "monto_mxn": 22092.82,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1179",
+    "cliente_id": "C021",
+    "monto_mxn": 10695.79,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1175",
+    "cliente_id": "C044",
+    "monto_mxn": 10780.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1177",
+    "cliente_id": "C095",
+    "monto_mxn": 13489.87,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1178",
+    "cliente_id": "C111",
+    "monto_mxn": 22945.44,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0643",
+    "cliente_id": "C020",
+    "monto_mxn": 22912.1,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-10": [
+   {
+    "pedido_id": "P26-0532",
+    "cliente_id": "C001",
+    "monto_mxn": 4673.56,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0557",
+    "cliente_id": "C029",
+    "monto_mxn": 27006.91,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0582",
+    "cliente_id": "C129",
+    "monto_mxn": 16958.63,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0636",
+    "cliente_id": "C001",
+    "monto_mxn": 2682.46,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1185",
+    "cliente_id": "C011",
+    "monto_mxn": 12411.26,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1182",
+    "cliente_id": "C041",
+    "monto_mxn": 20729.03,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1188",
+    "cliente_id": "C036",
+    "monto_mxn": 13628.86,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1196",
+    "cliente_id": "C065",
+    "monto_mxn": 27522.04,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1181",
+    "cliente_id": "C009",
+    "monto_mxn": 28625.82,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1183",
+    "cliente_id": "C082",
+    "monto_mxn": 43759.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1192",
+    "cliente_id": "C035",
+    "monto_mxn": 35806.41,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1186",
+    "cliente_id": "C006",
+    "monto_mxn": 35602.7,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1197",
+    "cliente_id": "C016",
+    "monto_mxn": 19066.4,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1193",
+    "cliente_id": "C008",
+    "monto_mxn": 16440.54,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1194",
+    "cliente_id": "C011",
+    "monto_mxn": 4391.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1198",
+    "cliente_id": "C011",
+    "monto_mxn": 35071.23,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0562",
+    "cliente_id": "C024",
+    "monto_mxn": 7099.24,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1195",
+    "cliente_id": "C043",
+    "monto_mxn": 31149.31,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1199",
+    "cliente_id": "C009",
+    "monto_mxn": 23251.09,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1209",
+    "cliente_id": "C003",
+    "monto_mxn": 5117.2,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1201",
+    "cliente_id": "C086",
+    "monto_mxn": 37588.82,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1202",
+    "cliente_id": "C007",
+    "monto_mxn": 14298.52,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1203",
+    "cliente_id": "C016",
+    "monto_mxn": 9743.34,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1207",
+    "cliente_id": "C043",
+    "monto_mxn": 31799.65,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1206",
+    "cliente_id": "C111",
+    "monto_mxn": 70102.74,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-11": [
+   {
+    "pedido_id": "P26-0506",
+    "cliente_id": "C002",
+    "monto_mxn": 15348.95,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0738",
+    "cliente_id": "C063",
+    "monto_mxn": 3373.17,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0705",
+    "cliente_id": "C020",
+    "monto_mxn": 3125.42,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1211",
+    "cliente_id": "C110",
+    "monto_mxn": 65522.14,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0688",
+    "cliente_id": "C001",
+    "monto_mxn": 31336.89,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0721",
+    "cliente_id": "C140",
+    "monto_mxn": 8678.86,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0510",
+    "cliente_id": "C137",
+    "monto_mxn": 4632.64,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1221",
+    "cliente_id": "C036",
+    "monto_mxn": 7170.09,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1214",
+    "cliente_id": "C102",
+    "monto_mxn": 4316.46,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1217",
+    "cliente_id": "C080",
+    "monto_mxn": 33803.74,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1216",
+    "cliente_id": "C034",
+    "monto_mxn": 16878.99,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1224",
+    "cliente_id": "C005",
+    "monto_mxn": 22610.59,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1213",
+    "cliente_id": "C008",
+    "monto_mxn": 35471.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1223",
+    "cliente_id": "C008",
+    "monto_mxn": 18003.0,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1219",
+    "cliente_id": "C006",
+    "monto_mxn": 20425.47,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1215",
+    "cliente_id": "C086",
+    "monto_mxn": 24409.26,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1220",
+    "cliente_id": "C005",
+    "monto_mxn": 28530.12,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1222",
+    "cliente_id": "C092",
+    "monto_mxn": 8735.64,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0756",
+    "cliente_id": "C015",
+    "monto_mxn": 4139.84,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1225",
+    "cliente_id": "C003",
+    "monto_mxn": 40193.33,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0544",
+    "cliente_id": "C137",
+    "monto_mxn": 26246.47,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1227",
+    "cliente_id": "C094",
+    "monto_mxn": 7999.31,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1230",
+    "cliente_id": "C116",
+    "monto_mxn": 9942.37,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1235",
+    "cliente_id": "C104",
+    "monto_mxn": 3001.11,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1232",
+    "cliente_id": "C007",
+    "monto_mxn": 11851.91,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1239",
+    "cliente_id": "C115",
+    "monto_mxn": 22638.29,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0678",
+    "cliente_id": "C047",
+    "monto_mxn": 14027.81,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1229",
+    "cliente_id": "C003",
+    "monto_mxn": 14603.6,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1238",
+    "cliente_id": "C124",
+    "monto_mxn": 19408.28,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0716",
+    "cliente_id": "C015",
+    "monto_mxn": 56229.33,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-12": [
+   {
+    "pedido_id": "P26-0819",
+    "cliente_id": "C022",
+    "monto_mxn": 27756.39,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0661",
+    "cliente_id": "C138",
+    "monto_mxn": 14191.3,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0599",
+    "cliente_id": "C028",
+    "monto_mxn": 66326.25,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0618",
+    "cliente_id": "C001",
+    "monto_mxn": 9480.58,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0739",
+    "cliente_id": "C001",
+    "monto_mxn": 20458.84,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1241",
+    "cliente_id": "C076",
+    "monto_mxn": 41802.01,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1240",
+    "cliente_id": "C098",
+    "monto_mxn": 20247.0,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1244",
+    "cliente_id": "C008",
+    "monto_mxn": 39906.38,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0665",
+    "cliente_id": "C048",
+    "monto_mxn": 44843.03,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0647",
+    "cliente_id": "C002",
+    "monto_mxn": 19704.06,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1251",
+    "cliente_id": "C051",
+    "monto_mxn": 15100.04,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0740",
+    "cliente_id": "C001",
+    "monto_mxn": 12281.92,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0520",
+    "cliente_id": "C001",
+    "monto_mxn": 48554.16,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1254",
+    "cliente_id": "C054",
+    "monto_mxn": 131004.94,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1252",
+    "cliente_id": "C005",
+    "monto_mxn": 15943.04,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1250",
+    "cliente_id": "C083",
+    "monto_mxn": 52072.8,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1255",
+    "cliente_id": "C003",
+    "monto_mxn": 27479.34,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0558",
+    "cliente_id": "C087",
+    "monto_mxn": 34570.72,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0814",
+    "cliente_id": "C002",
+    "monto_mxn": 15329.59,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0709",
+    "cliente_id": "C002",
+    "monto_mxn": 6750.21,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0686",
+    "cliente_id": "C025",
+    "monto_mxn": 13158.23,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-13": [
+   {
+    "pedido_id": "P26-0673",
+    "cliente_id": "C062",
+    "monto_mxn": 15872.62,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1262",
+    "cliente_id": "C003",
+    "monto_mxn": 8936.53,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1260",
+    "cliente_id": "C086",
+    "monto_mxn": 63269.64,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0777",
+    "cliente_id": "C023",
+    "monto_mxn": 69885.52,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1267",
+    "cliente_id": "C096",
+    "monto_mxn": 46415.39,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0614",
+    "cliente_id": "C002",
+    "monto_mxn": 26524.85,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0662",
+    "cliente_id": "C001",
+    "monto_mxn": 34191.78,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1264",
+    "cliente_id": "C003",
+    "monto_mxn": 22548.44,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1269",
+    "cliente_id": "C082",
+    "monto_mxn": 27670.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1271",
+    "cliente_id": "C003",
+    "monto_mxn": 12467.95,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0591",
+    "cliente_id": "C018",
+    "monto_mxn": 62529.83,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-14": [
+   {
+    "pedido_id": "P26-0525",
+    "cliente_id": "C026",
+    "monto_mxn": 5602.33,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0865",
+    "cliente_id": "C001",
+    "monto_mxn": 3429.98,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0648",
+    "cliente_id": "C001",
+    "monto_mxn": 21649.98,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0742",
+    "cliente_id": "C014",
+    "monto_mxn": 23921.28,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0773",
+    "cliente_id": "C024",
+    "monto_mxn": 39789.68,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0768",
+    "cliente_id": "C001",
+    "monto_mxn": 4189.33,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0674",
+    "cliente_id": "C022",
+    "monto_mxn": 15155.38,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-15": [
+   {
+    "pedido_id": "P26-0690",
+    "cliente_id": "C048",
+    "monto_mxn": 27099.82,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0592",
+    "cliente_id": "C090",
+    "monto_mxn": 13231.13,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0638",
+    "cliente_id": "C001",
+    "monto_mxn": 15848.96,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0786",
+    "cliente_id": "C015",
+    "monto_mxn": 43121.93,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0724",
+    "cliente_id": "C038",
+    "monto_mxn": 12561.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0744",
+    "cliente_id": "C023",
+    "monto_mxn": 29913.67,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0605",
+    "cliente_id": "C129",
+    "monto_mxn": 7165.75,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-16": [
+   {
+    "pedido_id": "P26-0641",
+    "cliente_id": "C020",
+    "monto_mxn": 51273.61,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0800",
+    "cliente_id": "C001",
+    "monto_mxn": 10096.17,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0766",
+    "cliente_id": "C001",
+    "monto_mxn": 56445.51,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0826",
+    "cliente_id": "C002",
+    "monto_mxn": 6011.92,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0825",
+    "cliente_id": "C002",
+    "monto_mxn": 13437.02,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0529",
+    "cliente_id": "C029",
+    "monto_mxn": 14046.22,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-17": [
+   {
+    "pedido_id": "P26-0775",
+    "cliente_id": "C001",
+    "monto_mxn": 4676.49,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1277",
+    "cliente_id": "C012",
+    "monto_mxn": 6947.84,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1278",
+    "cliente_id": "C111",
+    "monto_mxn": 38313.45,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0820",
+    "cliente_id": "C002",
+    "monto_mxn": 5822.76,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1275",
+    "cliente_id": "C017",
+    "monto_mxn": 19849.16,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1287",
+    "cliente_id": "C033",
+    "monto_mxn": 16056.61,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1276",
+    "cliente_id": "C110",
+    "monto_mxn": 50830.77,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0683",
+    "cliente_id": "C001",
+    "monto_mxn": 5348.92,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1288",
+    "cliente_id": "C033",
+    "monto_mxn": 31863.61,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1285",
+    "cliente_id": "C004",
+    "monto_mxn": 51527.74,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1286",
+    "cliente_id": "C031",
+    "monto_mxn": 13021.56,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1294",
+    "cliente_id": "C009",
+    "monto_mxn": 16214.14,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1291",
+    "cliente_id": "C104",
+    "monto_mxn": 145016.48,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1295",
+    "cliente_id": "C042",
+    "monto_mxn": 51441.31,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1296",
+    "cliente_id": "C005",
+    "monto_mxn": 16869.59,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0866",
+    "cliente_id": "C060",
+    "monto_mxn": 7706.18,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0827",
+    "cliente_id": "C026",
+    "monto_mxn": 28831.0,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-18": [
+   {
+    "pedido_id": "P26-0801",
+    "cliente_id": "C001",
+    "monto_mxn": 26304.62,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0755",
+    "cliente_id": "C029",
+    "monto_mxn": 14130.79,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0836",
+    "cliente_id": "C091",
+    "monto_mxn": 14540.66,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0856",
+    "cliente_id": "C001",
+    "monto_mxn": 22883.6,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0822",
+    "cliente_id": "C081",
+    "monto_mxn": 29853.8,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1298",
+    "cliente_id": "C098",
+    "monto_mxn": 11935.16,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1299",
+    "cliente_id": "C035",
+    "monto_mxn": 14551.84,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1306",
+    "cliente_id": "C101",
+    "monto_mxn": 12086.19,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1305",
+    "cliente_id": "C054",
+    "monto_mxn": 22343.68,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1301",
+    "cliente_id": "C049",
+    "monto_mxn": 22050.73,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1302",
+    "cliente_id": "C044",
+    "monto_mxn": 8906.67,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0708",
+    "cliente_id": "C077",
+    "monto_mxn": 44480.26,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1308",
+    "cliente_id": "C084",
+    "monto_mxn": 29061.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1311",
+    "cliente_id": "C004",
+    "monto_mxn": 26342.97,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1314",
+    "cliente_id": "C006",
+    "monto_mxn": 7826.48,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1318",
+    "cliente_id": "C007",
+    "monto_mxn": 61816.59,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1316",
+    "cliente_id": "C072",
+    "monto_mxn": 8315.61,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1313",
+    "cliente_id": "C136",
+    "monto_mxn": 6117.63,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1319",
+    "cliente_id": "C017",
+    "monto_mxn": 22173.38,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0879",
+    "cliente_id": "C048",
+    "monto_mxn": 11774.55,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-19": [
+   {
+    "pedido_id": "P26-0729",
+    "cliente_id": "C061",
+    "monto_mxn": 34986.87,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0734",
+    "cliente_id": "C026",
+    "monto_mxn": 26557.18,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0730",
+    "cliente_id": "C024",
+    "monto_mxn": 13102.12,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1322",
+    "cliente_id": "C005",
+    "monto_mxn": 6159.97,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1330",
+    "cliente_id": "C004",
+    "monto_mxn": 73856.3,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1326",
+    "cliente_id": "C067",
+    "monto_mxn": 10704.39,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1329",
+    "cliente_id": "C006",
+    "monto_mxn": 11981.31,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1333",
+    "cliente_id": "C009",
+    "monto_mxn": 36913.31,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1328",
+    "cliente_id": "C005",
+    "monto_mxn": 20623.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1332",
+    "cliente_id": "C010",
+    "monto_mxn": 7560.25,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1327",
+    "cliente_id": "C075",
+    "monto_mxn": 47208.53,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1335",
+    "cliente_id": "C004",
+    "monto_mxn": 2098.96,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1338",
+    "cliente_id": "C033",
+    "monto_mxn": 45715.22,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1344",
+    "cliente_id": "C012",
+    "monto_mxn": 44091.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1339",
+    "cliente_id": "C111",
+    "monto_mxn": 12837.59,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0653",
+    "cliente_id": "C024",
+    "monto_mxn": 8605.32,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1334",
+    "cliente_id": "C006",
+    "monto_mxn": 14238.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1337",
+    "cliente_id": "C031",
+    "monto_mxn": 4568.18,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1342",
+    "cliente_id": "C006",
+    "monto_mxn": 67066.31,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0943",
+    "cliente_id": "C001",
+    "monto_mxn": 24978.88,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-20": [
+   {
+    "pedido_id": "P26-0898",
+    "cliente_id": "C001",
+    "monto_mxn": 5143.34,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0862",
+    "cliente_id": "C001",
+    "monto_mxn": 12205.15,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0733",
+    "cliente_id": "C001",
+    "monto_mxn": 12496.07,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0926",
+    "cliente_id": "C001",
+    "monto_mxn": 5713.14,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1348",
+    "cliente_id": "C030",
+    "monto_mxn": 7940.12,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1347",
+    "cliente_id": "C030",
+    "monto_mxn": 8853.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1352",
+    "cliente_id": "C003",
+    "monto_mxn": 8171.68,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0667",
+    "cliente_id": "C138",
+    "monto_mxn": 10740.45,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1353",
+    "cliente_id": "C085",
+    "monto_mxn": 8532.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1354",
+    "cliente_id": "C008",
+    "monto_mxn": 8611.55,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1356",
+    "cliente_id": "C072",
+    "monto_mxn": 2994.42,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1359",
+    "cliente_id": "C101",
+    "monto_mxn": 13097.6,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1358",
+    "cliente_id": "C005",
+    "monto_mxn": 9591.34,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-21": [
+   {
+    "pedido_id": "P26-0844",
+    "cliente_id": "C022",
+    "monto_mxn": 21765.65,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0771",
+    "cliente_id": "C038",
+    "monto_mxn": 31608.21,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0778",
+    "cliente_id": "C001",
+    "monto_mxn": 11618.39,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0932",
+    "cliente_id": "C079",
+    "monto_mxn": 25162.87,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0804",
+    "cliente_id": "C028",
+    "monto_mxn": 8543.65,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0741",
+    "cliente_id": "C001",
+    "monto_mxn": 9617.37,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0682",
+    "cliente_id": "C047",
+    "monto_mxn": 18643.35,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-22": [
+   {
+    "pedido_id": "P26-0985",
+    "cliente_id": "C038",
+    "monto_mxn": 7204.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0841",
+    "cliente_id": "C060",
+    "monto_mxn": 22400.87,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0809",
+    "cliente_id": "C001",
+    "monto_mxn": 24004.47,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0817",
+    "cliente_id": "C024",
+    "monto_mxn": 8048.36,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0810",
+    "cliente_id": "C002",
+    "monto_mxn": 7963.22,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0813",
+    "cliente_id": "C129",
+    "monto_mxn": 41807.18,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0842",
+    "cliente_id": "C050",
+    "monto_mxn": 28299.88,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0731",
+    "cliente_id": "C002",
+    "monto_mxn": 110635.15,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-23": [
+   {
+    "pedido_id": "P26-0791",
+    "cliente_id": "C023",
+    "monto_mxn": 5017.64,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0877",
+    "cliente_id": "C001",
+    "monto_mxn": 22112.92,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0874",
+    "cliente_id": "C028",
+    "monto_mxn": 22500.55,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1362",
+    "cliente_id": "C105",
+    "monto_mxn": 9388.5,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1367",
+    "cliente_id": "C004",
+    "monto_mxn": 57193.57,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0751",
+    "cliente_id": "C027",
+    "monto_mxn": 49106.61,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1365",
+    "cliente_id": "C006",
+    "monto_mxn": 10421.53,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1373",
+    "cliente_id": "C035",
+    "monto_mxn": 38223.63,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1379",
+    "cliente_id": "C012",
+    "monto_mxn": 78188.14,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1364",
+    "cliente_id": "C067",
+    "monto_mxn": 9274.6,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1372",
+    "cliente_id": "C108",
+    "monto_mxn": 7128.27,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1369",
+    "cliente_id": "C004",
+    "monto_mxn": 48496.22,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1385",
+    "cliente_id": "C021",
+    "monto_mxn": 6845.59,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1375",
+    "cliente_id": "C007",
+    "monto_mxn": 11559.1,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1386",
+    "cliente_id": "C009",
+    "monto_mxn": 14082.83,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1378",
+    "cliente_id": "C003",
+    "monto_mxn": 44514.57,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1382",
+    "cliente_id": "C006",
+    "monto_mxn": 33994.65,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1383",
+    "cliente_id": "C003",
+    "monto_mxn": 18016.08,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1384",
+    "cliente_id": "C005",
+    "monto_mxn": 25166.68,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1389",
+    "cliente_id": "C046",
+    "monto_mxn": 16137.16,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1391",
+    "cliente_id": "C008",
+    "monto_mxn": 47405.54,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1388",
+    "cliente_id": "C004",
+    "monto_mxn": 30232.59,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0746",
+    "cliente_id": "C038",
+    "monto_mxn": 35535.75,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-24": [
+   {
+    "pedido_id": "P26-0938",
+    "cliente_id": "C002",
+    "monto_mxn": 15325.58,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1398",
+    "cliente_id": "C092",
+    "monto_mxn": 4449.3,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0843",
+    "cliente_id": "C002",
+    "monto_mxn": 12249.74,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1394",
+    "cliente_id": "C010",
+    "monto_mxn": 46135.41,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1406",
+    "cliente_id": "C136",
+    "monto_mxn": 24660.13,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1402",
+    "cliente_id": "C037",
+    "monto_mxn": 15931.71,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1405",
+    "cliente_id": "C099",
+    "monto_mxn": 8509.24,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1404",
+    "cliente_id": "C008",
+    "monto_mxn": 53204.8,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1409",
+    "cliente_id": "C004",
+    "monto_mxn": 17329.63,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1411",
+    "cliente_id": "C058",
+    "monto_mxn": 10033.4,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1408",
+    "cliente_id": "C078",
+    "monto_mxn": 15782.15,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1421",
+    "cliente_id": "C004",
+    "monto_mxn": 113676.67,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0981",
+    "cliente_id": "C029",
+    "monto_mxn": 5202.91,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1413",
+    "cliente_id": "C008",
+    "monto_mxn": 3638.68,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1412",
+    "cliente_id": "C007",
+    "monto_mxn": 16728.78,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1422",
+    "cliente_id": "C132",
+    "monto_mxn": 14373.49,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1415",
+    "cliente_id": "C069",
+    "monto_mxn": 34709.79,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1416",
+    "cliente_id": "C006",
+    "monto_mxn": 27157.81,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1423",
+    "cliente_id": "C084",
+    "monto_mxn": 16089.96,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1418",
+    "cliente_id": "C041",
+    "monto_mxn": 42273.5,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1428",
+    "cliente_id": "C007",
+    "monto_mxn": 16016.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0857",
+    "cliente_id": "C001",
+    "monto_mxn": 22690.21,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0702",
+    "cliente_id": "C001",
+    "monto_mxn": 19558.43,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0785",
+    "cliente_id": "C026",
+    "monto_mxn": 40715.15,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-25": [
+   {
+    "pedido_id": "P26-1024",
+    "cliente_id": "C001",
+    "monto_mxn": 50964.1,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0853",
+    "cliente_id": "C020",
+    "monto_mxn": 6742.41,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0807",
+    "cliente_id": "C032",
+    "monto_mxn": 12920.19,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1000",
+    "cliente_id": "C079",
+    "monto_mxn": 15059.88,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0875",
+    "cliente_id": "C002",
+    "monto_mxn": 26193.19,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0955",
+    "cliente_id": "C020",
+    "monto_mxn": 28163.92,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1437",
+    "cliente_id": "C043",
+    "monto_mxn": 33737.6,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1431",
+    "cliente_id": "C003",
+    "monto_mxn": 4496.18,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1435",
+    "cliente_id": "C013",
+    "monto_mxn": 81502.29,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1441",
+    "cliente_id": "C013",
+    "monto_mxn": 50001.36,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1436",
+    "cliente_id": "C017",
+    "monto_mxn": 56683.04,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1443",
+    "cliente_id": "C004",
+    "monto_mxn": 32417.81,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1439",
+    "cliente_id": "C003",
+    "monto_mxn": 59404.64,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1440",
+    "cliente_id": "C096",
+    "monto_mxn": 11408.84,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1442",
+    "cliente_id": "C041",
+    "monto_mxn": 12658.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0905",
+    "cliente_id": "C028",
+    "monto_mxn": 11496.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1448",
+    "cliente_id": "C010",
+    "monto_mxn": 20871.41,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1454",
+    "cliente_id": "C007",
+    "monto_mxn": 16756.51,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1451",
+    "cliente_id": "C003",
+    "monto_mxn": 26213.69,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1450",
+    "cliente_id": "C005",
+    "monto_mxn": 8503.16,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1452",
+    "cliente_id": "C055",
+    "monto_mxn": 69053.98,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1455",
+    "cliente_id": "C118",
+    "monto_mxn": 10317.54,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0656",
+    "cliente_id": "C001",
+    "monto_mxn": 19635.9,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1453",
+    "cliente_id": "C036",
+    "monto_mxn": 11880.05,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-26": [
+   {
+    "pedido_id": "P26-0908",
+    "cliente_id": "C001",
+    "monto_mxn": 10149.71,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1036",
+    "cliente_id": "C081",
+    "monto_mxn": 10485.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0882",
+    "cliente_id": "C073",
+    "monto_mxn": 22302.92,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0835",
+    "cliente_id": "C001",
+    "monto_mxn": 10259.18,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1052",
+    "cliente_id": "C087",
+    "monto_mxn": 37857.77,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0974",
+    "cliente_id": "C001",
+    "monto_mxn": 34207.97,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1464",
+    "cliente_id": "C080",
+    "monto_mxn": 13289.77,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1463",
+    "cliente_id": "C007",
+    "monto_mxn": 7229.36,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0989",
+    "cliente_id": "C028",
+    "monto_mxn": 50464.93,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1465",
+    "cliente_id": "C011",
+    "monto_mxn": 11581.07,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1468",
+    "cliente_id": "C011",
+    "monto_mxn": 18739.08,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1461",
+    "cliente_id": "C005",
+    "monto_mxn": 13558.13,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1469",
+    "cliente_id": "C021",
+    "monto_mxn": 13230.89,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1472",
+    "cliente_id": "C130",
+    "monto_mxn": 40584.75,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1467",
+    "cliente_id": "C124",
+    "monto_mxn": 95880.78,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1477",
+    "cliente_id": "C007",
+    "monto_mxn": 12482.01,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0776",
+    "cliente_id": "C001",
+    "monto_mxn": 14789.74,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1480",
+    "cliente_id": "C052",
+    "monto_mxn": 44587.66,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1476",
+    "cliente_id": "C005",
+    "monto_mxn": 4319.08,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1478",
+    "cliente_id": "C044",
+    "monto_mxn": 33403.02,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1485",
+    "cliente_id": "C003",
+    "monto_mxn": 29870.13,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1475",
+    "cliente_id": "C128",
+    "monto_mxn": 18865.01,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1484",
+    "cliente_id": "C010",
+    "monto_mxn": 51014.23,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1483",
+    "cliente_id": "C100",
+    "monto_mxn": 36678.2,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-27": [
+   {
+    "pedido_id": "P26-0880",
+    "cliente_id": "C053",
+    "monto_mxn": 14038.2,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0859",
+    "cliente_id": "C019",
+    "monto_mxn": 9569.53,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1494",
+    "cliente_id": "C068",
+    "monto_mxn": 16686.29,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1053",
+    "cliente_id": "C014",
+    "monto_mxn": 15127.91,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1491",
+    "cliente_id": "C049",
+    "monto_mxn": 20825.97,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1489",
+    "cliente_id": "C117",
+    "monto_mxn": 107012.36,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1495",
+    "cliente_id": "C099",
+    "monto_mxn": 6693.18,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1490",
+    "cliente_id": "C035",
+    "monto_mxn": 17065.34,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1499",
+    "cliente_id": "C012",
+    "monto_mxn": 125561.61,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1498",
+    "cliente_id": "C008",
+    "monto_mxn": 10318.78,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0995",
+    "cliente_id": "C015",
+    "monto_mxn": 61112.34,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1492",
+    "cliente_id": "C046",
+    "monto_mxn": 21555.12,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1496",
+    "cliente_id": "C017",
+    "monto_mxn": 24162.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1501",
+    "cliente_id": "C071",
+    "monto_mxn": 17650.16,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1500",
+    "cliente_id": "C005",
+    "monto_mxn": 18654.17,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1504",
+    "cliente_id": "C007",
+    "monto_mxn": 13399.33,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1503",
+    "cliente_id": "C086",
+    "monto_mxn": 33678.26,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1505",
+    "cliente_id": "C049",
+    "monto_mxn": 58285.54,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1506",
+    "cliente_id": "C036",
+    "monto_mxn": 8466.35,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0896",
+    "cliente_id": "C001",
+    "monto_mxn": 12997.24,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-28": [
+   {
+    "pedido_id": "P26-1016",
+    "cliente_id": "C002",
+    "monto_mxn": 8078.05,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0915",
+    "cliente_id": "C121",
+    "monto_mxn": 7178.38,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1032",
+    "cliente_id": "C001",
+    "monto_mxn": 18181.71,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0993",
+    "cliente_id": "C074",
+    "monto_mxn": 31671.95,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0872",
+    "cliente_id": "C001",
+    "monto_mxn": 28112.07,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1135",
+    "cliente_id": "C001",
+    "monto_mxn": 10706.29,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1014",
+    "cliente_id": "C001",
+    "monto_mxn": 8668.59,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0798",
+    "cliente_id": "C020",
+    "monto_mxn": 7727.65,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-29": [
+   {
+    "pedido_id": "P26-0808",
+    "cliente_id": "C024",
+    "monto_mxn": 15714.24,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0878",
+    "cliente_id": "C038",
+    "monto_mxn": 19934.02,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0923",
+    "cliente_id": "C001",
+    "monto_mxn": 10840.58,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0961",
+    "cliente_id": "C062",
+    "monto_mxn": 9823.3,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1074",
+    "cliente_id": "C001",
+    "monto_mxn": 18789.66,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0806",
+    "cliente_id": "C047",
+    "monto_mxn": 18200.21,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1095",
+    "cliente_id": "C048",
+    "monto_mxn": 21847.24,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0909",
+    "cliente_id": "C001",
+    "monto_mxn": 12574.33,
+    "condicion_pago": "crédito"
+   }
+  ],
+  "2026-03-30": [
+   {
+    "pedido_id": "P26-0986",
+    "cliente_id": "C001",
+    "monto_mxn": 14476.51,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1066",
+    "cliente_id": "C001",
+    "monto_mxn": 12766.75,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0913",
+    "cliente_id": "C062",
+    "monto_mxn": 13401.98,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0968",
+    "cliente_id": "C025",
+    "monto_mxn": 9610.81,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0881",
+    "cliente_id": "C001",
+    "monto_mxn": 17928.95,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0821",
+    "cliente_id": "C050",
+    "monto_mxn": 37061.65,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1039",
+    "cliente_id": "C087",
+    "monto_mxn": 11492.08,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1514",
+    "cliente_id": "C017",
+    "monto_mxn": 10278.12,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1513",
+    "cliente_id": "C011",
+    "monto_mxn": 29262.73,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1509",
+    "cliente_id": "C003",
+    "monto_mxn": 5398.27,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1512",
+    "cliente_id": "C097",
+    "monto_mxn": 34180.44,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1518",
+    "cliente_id": "C030",
+    "monto_mxn": 20219.77,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1520",
+    "cliente_id": "C052",
+    "monto_mxn": 25152.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1517",
+    "cliente_id": "C003",
+    "monto_mxn": 15091.44,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1521",
+    "cliente_id": "C069",
+    "monto_mxn": 29468.41,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0951",
+    "cliente_id": "C001",
+    "monto_mxn": 13162.35,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1522",
+    "cliente_id": "C065",
+    "monto_mxn": 26952.69,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1085",
+    "cliente_id": "C028",
+    "monto_mxn": 29028.64,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1527",
+    "cliente_id": "C136",
+    "monto_mxn": 83813.51,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1040",
+    "cliente_id": "C001",
+    "monto_mxn": 8654.44,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1523",
+    "cliente_id": "C040",
+    "monto_mxn": 11706.56,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1529",
+    "cliente_id": "C009",
+    "monto_mxn": 55161.79,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1528",
+    "cliente_id": "C088",
+    "monto_mxn": 30447.01,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0946",
+    "cliente_id": "C023",
+    "monto_mxn": 32004.49,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1525",
+    "cliente_id": "C067",
+    "monto_mxn": 9854.16,
+    "condicion_pago": "contado"
+   }
+  ],
+  "2026-03-31": [
+   {
+    "pedido_id": "P26-0940",
+    "cliente_id": "C002",
+    "monto_mxn": 21196.1,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0990",
+    "cliente_id": "C002",
+    "monto_mxn": 26296.06,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1031",
+    "cliente_id": "C002",
+    "monto_mxn": 109023.91,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1047",
+    "cliente_id": "C038",
+    "monto_mxn": 14319.72,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0899",
+    "cliente_id": "C140",
+    "monto_mxn": 74701.26,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1532",
+    "cliente_id": "C041",
+    "monto_mxn": 4952.61,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1531",
+    "cliente_id": "C043",
+    "monto_mxn": 25783.28,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1541",
+    "cliente_id": "C054",
+    "monto_mxn": 33431.42,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1534",
+    "cliente_id": "C006",
+    "monto_mxn": 25303.15,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1544",
+    "cliente_id": "C065",
+    "monto_mxn": 2902.36,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1536",
+    "cliente_id": "C097",
+    "monto_mxn": 9157.24,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1543",
+    "cliente_id": "C033",
+    "monto_mxn": 124680.17,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1540",
+    "cliente_id": "C058",
+    "monto_mxn": 15749.83,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1548",
+    "cliente_id": "C070",
+    "monto_mxn": 5116.43,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1550",
+    "cliente_id": "C033",
+    "monto_mxn": 14975.9,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1553",
+    "cliente_id": "C005",
+    "monto_mxn": 45186.87,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1555",
+    "cliente_id": "C054",
+    "monto_mxn": 22315.95,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-0840",
+    "cliente_id": "C002",
+    "monto_mxn": 24020.98,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-1552",
+    "cliente_id": "C031",
+    "monto_mxn": 21566.85,
+    "condicion_pago": "contado"
+   },
+   {
+    "pedido_id": "P26-1042",
+    "cliente_id": "C015",
+    "monto_mxn": 17368.08,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0957",
+    "cliente_id": "C001",
+    "monto_mxn": 14836.5,
+    "condicion_pago": "crédito"
+   },
+   {
+    "pedido_id": "P26-0891",
+    "cliente_id": "C063",
+    "monto_mxn": 4782.05,
+    "condicion_pago": "crédito"
+   }
+  ]
+ }
+}

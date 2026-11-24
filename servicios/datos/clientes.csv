@@ -1,0 +1,141 @@
+cliente_id,nombre,ciudad,condicion_pago,limite_credito_mxn,saldo_mxn,correo_compras
+C001,Cano e Hijos,Aguascalientes,crédito,100000,46700,compras@cano-e-hijos.example
+C002,Rubio-de la Fuente,Querétaro,crédito,400000,193100,compras@rubio-de-la-fuente.example
+C003,Saiz y Rojo S.C.,Aguascalientes,contado,0,0,compras@saiz-y-rojo-s-c.example
+C004,Serrano S. R.L. de C.V.,Irapuato,contado,0,0,compras@serrano-s-r-l-de-c-v.example
+C005,"Medrano, Romero y Sotelo",León,contado,0,0,compras@medrano-romero-y-sotelo.example
+C006,Ontiveros S.C.,León,contado,0,0,compras@ontiveros-s-c.example
+C007,Ceballos-Serna,León,contado,0,0,compras@ceballos-serna.example
+C008,Grupo Leyva-Guerra,San Luis Potosí,contado,0,0,compras@grupo-leyva-guerra.example
+C009,Grupo Martínez-Marrero,León,contado,0,0,compras@grupo-martinez-marrero.example
+C010,Proyectos del Valle y Villalpando,Celaya,contado,0,0,compras@proyectos-del-valle-y-villalpando.example
+C011,"Proyectos Quintero, Cardenas y Enríquez",Silao,contado,0,0,compras@proyectos-quintero-cardenas-y-enriquez.example
+C012,Cervántez-Collado,Querétaro,contado,0,0,compras@cervantez-collado.example
+C013,Manzanares S. R.L. de C.V.,León,contado,0,0,compras@manzanares-s-r-l-de-c-v.example
+C014,"Rosales, Salgado y Ojeda",León,crédito,240000,179100,compras@rosales-salgado-y-ojeda.example
+C015,Huerta-Durán A.C.,Silao,crédito,600000,233900,compras@huerta-duran-a-c.example
+C016,Flores-Muñiz,León,contado,0,0,compras@flores-muniz.example
+C017,Corporación Guevara y Jiménez,Irapuato,contado,0,0,compras@corporacion-guevara-y-jimenez.example
+C018,Grupo Carrero y Esquibel,Silao,crédito,200000,144800,compras@grupo-carrero-y-esquibel.example
+C019,Montalvo-Trujillo e Hijos,Irapuato,crédito,200000,149300,compras@montalvo-trujillo-e-hijos.example
+C020,"Corporación Ramos, Caldera y Alejandro",Silao,crédito,200000,80600,compras@corporacion-ramos-caldera-y-alejandro.example
+C021,Laboratorios Ruiz-Cantú,León,contado,0,0,compras@laboratorios-ruiz-cantu.example
+C022,Robles-Irizarry,Silao,crédito,200000,138600,compras@robles-irizarry.example
+C023,Castañeda-Lebrón,Querétaro,crédito,300000,77400,compras@castaneda-lebron.example
+C024,Industrias Padrón y Villanueva,Querétaro,crédito,80000,47300,compras@industrias-padron-y-villanueva.example
+C025,Esparza y Narváez S.A. de C.V.,Querétaro,crédito,200000,71800,compras@esparza-y-narvaez-s-a-de-c-v.example
+C026,Gamez y Negrete e Hijos,Querétaro,crédito,50000,17900,compras@gamez-y-negrete-e-hijos.example
+C027,Cordero-Orta,Silao,crédito,80000,17700,compras@cordero-orta.example
+C028,Industrias Bahena-Ocasio,Celaya,crédito,200000,61100,compras@industrias-bahena-ocasio.example
+C029,Proyectos Portillo-de Jesús,León,crédito,120000,61000,compras@proyectos-portillo-de-jesus.example
+C030,"Club Caraballo, Carrillo y Godoy",San Luis Potosí,contado,0,0,compras@club-caraballo-carrillo-y-godoy.example
+C031,Industrias Cervantes-Negrón,Querétaro,contado,0,0,compras@industrias-cervantes-negron.example
+C032,"Grupo Gil, Ochoa y Salas",Silao,crédito,50000,22200,compras@grupo-gil-ochoa-y-salas.example
+C033,Lomeli y Arellano S.C.,Querétaro,contado,0,0,compras@lomeli-y-arellano-s-c.example
+C034,Ibarra-Soria y Asociados,León,contado,0,0,compras@ibarra-soria-y-asociados.example
+C035,Marín-Lomeli,Celaya,contado,0,0,compras@marin-lomeli.example
+C036,Proyectos de la Rosa y Salazar,Irapuato,contado,0,0,compras@proyectos-de-la-rosa-y-salazar.example
+C037,Lara S.C.,Celaya,contado,0,0,compras@lara-s-c.example
+C038,"Corporación Peralta, Aponte y Espinosa",Irapuato,crédito,120000,66100,compras@corporacion-peralta-aponte-y-espinosa.example
+C039,Palomo y Alva S.A. de C.V.,Aguascalientes,crédito,200000,101300,compras@palomo-y-alva-s-a-de-c-v.example
+C040,Valencia S.A.,Querétaro,contado,0,0,compras@valencia-s-a.example
+C041,Corporación Palomino-Cardona,San Luis Potosí,contado,0,0,compras@corporacion-palomino-cardona.example
+C042,"Ledesma, Peres y Noriega",Irapuato,contado,0,0,compras@ledesma-peres-y-noriega.example
+C043,"Carmona, Corrales y Arevalo",Irapuato,contado,0,0,compras@carmona-corrales-y-arevalo.example
+C044,Anguiano y Quintanilla S.C.,Celaya,contado,0,0,compras@anguiano-y-quintanilla-s-c.example
+C045,Montemayor-Ochoa S. R.L. de C.V.,León,contado,0,0,compras@montemayor-ochoa-s-r-l-de-c-v.example
+C046,Sevilla-Armenta,León,contado,0,0,compras@sevilla-armenta.example
+C047,"Sanches, Saldivar y Gutiérrez",León,crédito,80000,29300,compras@sanches-saldivar-y-gutierrez.example
+C048,Toro-Pichardo,Irapuato,crédito,50000,11300,compras@toro-pichardo.example
+C049,"López, Orosco y Gamez",León,contado,0,0,compras@lopez-orosco-y-gamez.example
+C050,Montero S.A.,Irapuato,crédito,50000,12000,compras@montero-s-a.example
+C051,Laboratorios Vargas y Barrera,Querétaro,contado,0,0,compras@laboratorios-vargas-y-barrera.example
+C052,Corporación Zedillo y Fierro,San Luis Potosí,contado,0,0,compras@corporacion-zedillo-y-fierro.example
+C053,Romero-Valdés,Silao,crédito,50000,27300,compras@romero-valdes.example
+C054,"Prieto, Rosado y Acosta",León,contado,0,0,compras@prieto-rosado-y-acosta.example
+C055,Grupo Casárez-Angulo,León,contado,0,0,compras@grupo-casarez-angulo.example
+C056,Club Mireles y Valles,León,crédito,200000,113800,compras@club-mireles-y-valles.example
+C057,Laboratorios Villa y Montoya,León,contado,0,0,compras@laboratorios-villa-y-montoya.example
+C058,"Gracia, Negrete y Olivas",San Luis Potosí,contado,0,0,compras@gracia-negrete-y-olivas.example
+C059,"Corporación Cervántez, Pedraza y Godínez",Querétaro,crédito,50000,31000,compras@corporacion-cervantez-pedraza-y-godinez.example
+C060,"Grupo Gollum, Barrera y Niño",León,crédito,120000,50900,compras@grupo-gollum-barrera-y-nino.example
+C061,"Grupo Jaime, Sandoval y Huerta",León,crédito,200000,122600,compras@grupo-jaime-sandoval-y-huerta.example
+C062,"Despacho Garrido, Bustamante y Baeza",Irapuato,crédito,50000,27500,compras@despacho-garrido-bustamante-y-baeza.example
+C063,"Corporación Lozano, Cordero y Bustos",Querétaro,crédito,80000,24300,compras@corporacion-lozano-cordero-y-bustos.example
+C064,Arredondo S.A.,Aguascalientes,contado,0,0,compras@arredondo-s-a.example
+C065,Corporación Camarillo-Balderas,San Luis Potosí,contado,0,0,compras@corporacion-camarillo-balderas.example
+C066,"Despacho de la O, Gil y Preciado",León,contado,0,0,compras@despacho-de-la-o-gil-y-preciado.example
+C067,Fajardo-Beltrán,Irapuato,contado,0,0,compras@fajardo-beltran.example
+C068,"Narváez, Márquez y Pichardo",Querétaro,contado,0,0,compras@narvaez-marquez-y-pichardo.example
+C069,"Proyectos Bustamante, Barrios y Bonilla",Irapuato,contado,0,0,compras@proyectos-bustamante-barrios-y-bonilla.example
+C070,Laboratorios Altamirano-Rivas,Aguascalientes,contado,0,0,compras@laboratorios-altamirano-rivas.example
+C071,Corporación Alcala y Monroy,León,contado,0,0,compras@corporacion-alcala-y-monroy.example
+C072,Corporación Jaimes y Arellano,Irapuato,contado,0,0,compras@corporacion-jaimes-y-arellano.example
+C073,Grupo Anguiano y Ríos,San Luis Potosí,crédito,80000,52700,compras@grupo-anguiano-y-rios.example
+C074,Proyectos Tamayo y Dávila,León,crédito,300000,121100,compras@proyectos-tamayo-y-davila.example
+C075,Corporación Meza y Tórrez,San Luis Potosí,contado,0,0,compras@corporacion-meza-y-torrez.example
+C076,Soliz-Lozada S.A.,León,contado,0,0,compras@soliz-lozada-s-a.example
+C077,Portillo-Villaseñor,León,crédito,120000,86900,compras@portillo-villasenor.example
+C078,Abreu-Alba,Celaya,contado,0,0,compras@abreu-alba.example
+C079,Ramírez-Gil S.A.,Querétaro,crédito,50000,13900,compras@ramirez-gil-s-a.example
+C080,Corporación Matías y del Valle,Aguascalientes,contado,0,0,compras@corporacion-matias-y-del-valle.example
+C081,Pantoja-Pacheco,Celaya,crédito,120000,66800,compras@pantoja-pacheco.example
+C082,Despacho Saldivar y Lerma,Irapuato,contado,0,0,compras@despacho-saldivar-y-lerma.example
+C083,"Grupo Verduzco, Campos y Peña",Irapuato,contado,0,0,compras@grupo-verduzco-campos-y-pena.example
+C084,"Grupo Gamboa, Ceballos y Palomo",Querétaro,contado,0,0,compras@grupo-gamboa-ceballos-y-palomo.example
+C085,Grupo Lemus y Salgado,León,contado,0,0,compras@grupo-lemus-y-salgado.example
+C086,Club Alcántar y Arellano,Celaya,contado,0,0,compras@club-alcantar-y-arellano.example
+C087,Corporación Niño-Elizondo,Celaya,crédito,300000,152900,compras@corporacion-nino-elizondo.example
+C088,Proyectos García-Marroquín,León,contado,0,0,compras@proyectos-garcia-marroquin.example
+C089,Romo e Hijos,Celaya,crédito,200000,52800,compras@romo-e-hijos.example
+C090,"Orta, Perales y de la Fuente",Querétaro,crédito,50000,26600,compras@orta-perales-y-de-la-fuente.example
+C091,Burgos-Villa S.C.,Aguascalientes,crédito,120000,80900,compras@burgos-villa-s-c.example
+C092,Olivo e Hijos,Aguascalientes,contado,0,0,compras@olivo-e-hijos.example
+C093,Grupo Garrido y Cintrón,Querétaro,contado,0,0,compras@grupo-garrido-y-cintron.example
+C094,"Proyectos Solís, Jaime y Gaitán",Celaya,contado,0,0,compras@proyectos-solis-jaime-y-gaitan.example
+C095,Despacho Gutiérrez y Montalvo,Aguascalientes,contado,0,0,compras@despacho-gutierrez-y-montalvo.example
+C096,Corporación Padrón y Castillo,Querétaro,contado,0,0,compras@corporacion-padron-y-castillo.example
+C097,Proyectos Cortez y Almaraz,León,contado,0,0,compras@proyectos-cortez-y-almaraz.example
+C098,Sánchez-Lerma e Hijos,León,contado,0,0,compras@sanchez-lerma-e-hijos.example
+C099,Crespo-Granado S.A.,Silao,contado,0,0,compras@crespo-granado-s-a.example
+C100,Guardado y Tejada S. R.L. de C.V.,León,contado,0,0,compras@guardado-y-tejada-s-r-l-de-c-v.example
+C101,Galindo-Zúñiga,Aguascalientes,contado,0,0,compras@galindo-zuniga.example
+C102,"Club Alemán, Patiño y Irizarry",Silao,contado,0,0,compras@club-aleman-patino-y-irizarry.example
+C103,Méndez-Tello,Querétaro,crédito,300000,146800,compras@mendez-tello.example
+C104,"Proyectos Ybarra, Gallardo y Ledesma",Silao,contado,0,0,compras@proyectos-ybarra-gallardo-y-ledesma.example
+C105,Negrete-Collado,León,contado,0,0,compras@negrete-collado.example
+C106,"Corporación Prieto, Villalobos y del Río",León,crédito,80000,26600,compras@corporacion-prieto-villalobos-y-del-rio.example
+C107,"Grupo Hurtado, Verduzco y Galarza",Querétaro,contado,0,0,compras@grupo-hurtado-verduzco-y-galarza.example
+C108,"Laboratorios Vanegas, Tapia y Tamez",Irapuato,contado,0,0,compras@laboratorios-vanegas-tapia-y-tamez.example
+C109,Acevedo e Hijos,Aguascalientes,crédito,80000,16000,compras@acevedo-e-hijos.example
+C110,"Laboratorios Llamas, Santacruz y Rodríguez",León,contado,0,0,compras@laboratorios-llamas-santacruz-y-rodriguez.example
+C111,Posada-Urbina S. R.L. de C.V.,Irapuato,contado,0,0,compras@posada-urbina-s-r-l-de-c-v.example
+C112,"Estrada, Nájera y Benavídez",Aguascalientes,contado,0,0,compras@estrada-najera-y-benavidez.example
+C113,Benavides-Palomino S.A.,San Luis Potosí,contado,0,0,compras@benavides-palomino-s-a.example
+C114,Figueroa-Balderas y Asociados,Celaya,contado,0,0,compras@figueroa-balderas-y-asociados.example
+C115,Laboratorios Villarreal y Sepúlveda,Aguascalientes,contado,0,0,compras@laboratorios-villarreal-y-sepulveda.example
+C116,Gonzales S. R.L. de C.V.,Celaya,contado,0,0,compras@gonzales-s-r-l-de-c-v.example
+C117,Madrigal y de la O S.C.,Silao,contado,0,0,compras@madrigal-y-de-la-o-s-c.example
+C118,Mojica-Longoria,León,contado,0,0,compras@mojica-longoria.example
+C119,Laureano-Cadena,San Luis Potosí,contado,0,0,compras@laureano-cadena.example
+C120,"Club Zedillo, Carbajal y Zúñiga",León,contado,0,0,compras@club-zedillo-carbajal-y-zuniga.example
+C121,"Feliciano, Villalobos y Narváez",León,crédito,80000,22300,compras@feliciano-villalobos-y-narvaez.example
+C122,"Salas, Aponte y Olivera",León,contado,0,0,compras@salas-aponte-y-olivera.example
+C123,Gálvez-Marroquín,San Luis Potosí,contado,0,0,compras@galvez-marroquin.example
+C124,Salcido S. R.L. de C.V.,San Luis Potosí,contado,0,0,compras@salcido-s-r-l-de-c-v.example
+C125,"Rosario, Franco y Pantoja",Querétaro,contado,0,0,compras@rosario-franco-y-pantoja.example
+C126,Cardona-Gamez S. R.L. de C.V.,León,contado,0,0,compras@cardona-gamez-s-r-l-de-c-v.example
+C127,Abreu y Rosario A.C.,Silao,contado,0,0,compras@abreu-y-rosario-a-c.example
+C128,"Chapa, Alarcón y Vásquez",Aguascalientes,contado,0,0,compras@chapa-alarcon-y-vasquez.example
+C129,Jasso S.A. de C.V.,Celaya,crédito,80000,43100,compras@jasso-s-a-de-c-v.example
+C130,"Grupo Ozuna, Matos y Véliz",Irapuato,contado,0,0,compras@grupo-ozuna-matos-y-veliz.example
+C131,Proyectos Girón y Rosales,Querétaro,contado,0,0,compras@proyectos-giron-y-rosales.example
+C132,Molina S.A.,San Luis Potosí,contado,0,0,compras@molina-s-a.example
+C133,Elizondo-Rojas,Querétaro,contado,0,0,compras@elizondo-rojas.example
+C134,"Proyectos Montez, Alonzo y Gaona",Silao,crédito,50000,32800,compras@proyectos-montez-alonzo-y-gaona.example
+C135,Grupo Vigil y Saldivar,Aguascalientes,contado,0,0,compras@grupo-vigil-y-saldivar.example
+C136,Industrias Terrazas-Padilla,Silao,contado,0,0,compras@industrias-terrazas-padilla.example
+C137,"Industrias Matías, Aguayo y Navarro",Querétaro,crédito,80000,51800,compras@industrias-matias-aguayo-y-navarro.example
+C138,Limón-Carreón,San Luis Potosí,crédito,80000,18100,compras@limon-carreon.example
+C139,Grupo Chavarría-Gollum,Silao,crédito,200000,65200,compras@grupo-chavarria-gollum.example
+C140,Proyectos Valenzuela y Fajardo,Irapuato,crédito,120000,85600,compras@proyectos-valenzuela-y-fajardo.example

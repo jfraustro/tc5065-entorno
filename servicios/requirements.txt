@@ -1,0 +1,7 @@
+# Versiones congeladas el 10 oct 2026 (mapa-alineacion.md §3.2)
+fastapi==0.143.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+httpx==0.28.1
+mcp==2.3.0
+jsonschema==4.26.0  # ya venía con mcp; se fija porque el ERP valida con ella (plan-bloque-2.md, E11)

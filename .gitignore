@@ -1,0 +1,10 @@
+# Configuración local: puertos propios y, en Codespaces, las URLs públicas
+.env
+# Tu trabajo y el repositorio de tu equipo son tuyos: no se suben a este repositorio
+trabajo/*
+!trabajo/.gitkeep
+equipo/*
+!equipo/.gitkeep
+# Python
+__pycache__/
+.ipynb_checkpoints/

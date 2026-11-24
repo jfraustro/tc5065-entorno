@@ -1,0 +1,160 @@
+{
+ "pedido": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://refacciones-del-bajio.example/esquemas/pedido",
+  "title": "Pedido del ERP",
+  "description": "Cada renglón de GET /erp/orders. Quien consume puede recibir campos que aquí no aparecen: el ERP puede agregar campos sin avisar, pero no quitar ni cambiar los que sí.",
+  "type": "object",
+  "required": [
+   "order_id",
+   "fecha",
+   "cliente_id",
+   "canal",
+   "condicion_pago",
+   "monto_mxn",
+   "moneda",
+   "estado"
+  ],
+  "properties": {
+   "order_id": {
+    "type": "string",
+    "pattern": "^P26-[0-9]{4}$",
+    "description": "Folio del pedido"
+   },
+   "fecha": {
+    "type": "string",
+    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+    "description": "Fecha de registro, AAAA-MM-DD"
+   },
+   "cliente_id": {
+    "type": "string",
+    "pattern": "^C[0-9]{3}$"
+   },
+   "cliente": {
+    "type": "string"
+   },
+   "ciudad": {
+    "type": "string"
+   },
+   "canal": {
+    "enum": [
+     "correo",
+     "formulario"
+    ]
+   },
+   "condicion_pago": {
+    "enum": [
+     "contado",
+     "crédito"
+    ]
+   },
+   "monto_mxn": {
+    "type": "number",
+    "exclusiveMinimum": 0
+   },
+   "moneda": {
+    "const": "MXN"
+   },
+   "estado": {
+    "enum": [
+     "capturado",
+     "en_credito",
+     "confirmado",
+     "rechazado"
+    ]
+   }
+  }
+ },
+ "pedido-nuevo": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://refacciones-del-bajio.example/esquemas/pedido-nuevo",
+  "title": "Pedido nuevo para el ERP",
+  "description": "Cuerpo de POST /erp/orders. Si no lo cumple, el ERP responde 422 con la lista de errores.",
+  "type": "object",
+  "required": [
+   "cliente_id",
+   "partidas",
+   "monto_mxn"
+  ],
+  "properties": {
+   "cliente_id": {
+    "type": "string",
+    "pattern": "^C[0-9]{3}$"
+   },
+   "partidas": {
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "type": "object",
+     "required": [
+      "clave",
+      "cantidad"
+     ],
+     "properties": {
+      "clave": {
+       "type": "string",
+       "minLength": 1
+      },
+      "cantidad": {
+       "type": "integer",
+       "minimum": 1
+      }
+     }
+    }
+   },
+   "monto_mxn": {
+    "type": "number",
+    "exclusiveMinimum": 0
+   }
+  }
+ },
+ "cliente": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://refacciones-del-bajio.example/esquemas/cliente",
+  "title": "Cliente del padrón del ERP",
+  "description": "Cada renglón de GET /erp/clientes. Como en los pedidos, el ERP puede agregar campos sin avisar.",
+  "type": "object",
+  "required": [
+   "cliente_id",
+   "nombre",
+   "ciudad",
+   "condicion_pago",
+   "limite_credito_mxn",
+   "saldo_mxn",
+   "correo_compras"
+  ],
+  "properties": {
+   "cliente_id": {
+    "type": "string",
+    "pattern": "^C[0-9]{3}$"
+   },
+   "nombre": {
+    "type": "string",
+    "minLength": 1
+   },
+   "ciudad": {
+    "type": "string",
+    "minLength": 1
+   },
+   "condicion_pago": {
+    "enum": [
+     "contado",
+     "crédito"
+    ]
+   },
+   "limite_credito_mxn": {
+    "type": "integer",
+    "minimum": 0
+   },
+   "saldo_mxn": {
+    "type": "integer",
+    "minimum": 0,
+    "description": "Lo que el cliente debe hoy"
+   },
+   "correo_compras": {
+    "type": "string",
+    "pattern": "^[^@\\s]+@[^@\\s]+$"
+   }
+  }
+ }
+}
